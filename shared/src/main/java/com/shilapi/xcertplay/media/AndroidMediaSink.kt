@@ -246,7 +246,10 @@ class AndroidMediaSink(
     private val mtkDecoderTuningEnabled: Boolean = false,
     /** Opt-in (#946): navigation prompts request duckable focus while the iPhone ducks audio. Needs [audioFocusEnabled]. */
     navigationPromptAudioFocus: Boolean = false,
+    /** On BYD, give the full-screen camera headroom instead of decoding to a parking surface. */
+    private val yieldHiddenMainVideo: Boolean = false,
 ) : MediaSink {
+    @Volatile private var mainDetached = false
     // Each downlink publishes its own reference; a mic must match that stream and sample rate.
     private val callEchoReferences = ConcurrentHashMap<AudioStreamId, EchoReference>()
     private val appContext = context?.applicationContext
@@ -378,6 +381,7 @@ class AndroidMediaSink(
             countVideoOutputAttached(type)
             surfaces[type] = surface
             videoDecoders[type]?.setSurface(surface)
+            if (type == MAIN_SCREEN_TYPE) mainDetached = false
         }
     }
 
@@ -391,7 +395,7 @@ class AndroidMediaSink(
      * Starts moving every decoder of this sink off [surface], which a SurfaceHolder destroy callback must
      * not return before. Each worker decides from the surface its codec actually renders to, after any
      * surface change queued before this: one already elsewhere has nothing to do. With [parkMain] the
-     * main-screen decoder moves to an offscreen consumer it owns and keeps its state (smooth video, so the
+     * main-screen decoder normally moves to an offscreen consumer and keeps its state (smooth video, so the
      * picture can return at once); other decoders are released. Decoders closed earlier whose workers have
      * not exited yet are waited for too. [SurfaceDetach.await] returns the result.
      */
@@ -400,10 +404,13 @@ class AndroidMediaSink(
         val requests = ArrayList<SurfaceDetachRequest>()
         val steps = ArrayList<() -> Boolean>()
         synchronized(videoOwnershipLock) {
+            if (yieldHiddenMainVideo && (surfaces[MAIN_SCREEN_TYPE] ?: defaultSurface) === surface) {
+                mainDetached = true
+            }
             surfaces.entries.removeIf { it.value === surface } // future workers must not start on it
             if (defaultSurface === surface) defaultSurface = null
             for ((type, decoder) in videoDecoders.entries.toList()) {
-                val request = decoder.requestDetach(surface, park = parkMain && type == MAIN_SCREEN_TYPE)
+                val request = decoder.requestDetach(surface, park = parkMain && !mainDetached && type == MAIN_SCREEN_TYPE)
                 requests += request
                 steps += { settleDetach(type, decoder, request, deadline) }
             }
@@ -551,19 +558,17 @@ class AndroidMediaSink(
     }
 
     override fun onVideoFrame(type: Int, naluBytes: ByteArray) {
-        if (type == MAIN_SCREEN_TYPE) mainVideoReceived = true
-        synchronized(videoOwnershipLock) {
-            if (videoClosed) return
-            videoDecoder(type).submit(naluBytes)
-            mirrorDecoders(type).forEach { it.submit(naluBytes) }
-        }
+        onVideoFrame(type, naluBytes, 0L, 0L)
     }
 
     override fun onVideoFrame(type: Int, naluBytes: ByteArray, senderNanos: Long, arrivalNanos: Long) {
         if (type == MAIN_SCREEN_TYPE) mainVideoReceived = true
         synchronized(videoOwnershipLock) {
             if (videoClosed) return
-            videoDecoder(type).submit(naluBytes, senderNanos, arrivalNanos)
+            // Keep receiving the stream and its configuration. Reattachment requests a fresh keyframe.
+            if (type != MAIN_SCREEN_TYPE || !mainDetached) {
+                videoDecoder(type).submit(naluBytes, senderNanos, arrivalNanos)
+            }
             mirrorDecoders(type).forEach { it.submit(naluBytes) }
         }
     }
@@ -782,6 +787,7 @@ class AndroidMediaSink(
         operatingRate = videoOperatingRate(type, statsLabel, mainVideoFrameRate),
         vendorLowLatency = vendorLowLatencyDecoder,
         dedicatedOutputThread = vendorLowLatencyDecoder,
+        mainDetached = { mainDetached },
         framesAtOnce = type == MAIN_SCREEN_TYPE && statsLabel == null && videoPacingDelayMillis > 0,
         // Keep the experimental MTK mode on the main CarPlay picture only. Mirrors and the
         // cluster have separate timing and must retain their established decoder configuration.
@@ -994,6 +1000,7 @@ private class VideoDecoder(
      * next comes back from its queue or from feeding: a frame is shown as soon as it is decoded.
      */
     dedicatedOutputThread: Boolean = false,
+    private val mainDetached: () -> Boolean,
     /**
      * The main screen with smooth video: for H.264, try a low-latency decoder first ([lowLatencyDecoderName]) and
      * ask decoders that list it for [PICTURE_ORDER_PARAMETER], so each frame leaves the decoder as soon as it can.
@@ -1138,7 +1145,9 @@ private class VideoDecoder(
     private fun run() {
         try {
             while (running) {
-                val job = queue.poll(5)
+                // New jobs wake poll immediately. Only a worker draining its own codec needs short polls.
+                val canSleep = mainDetached() && (outputThread != null || decoder == null)
+                val job = queue.poll(if (canSleep) BACKGROUND_POLL_MS else 5L)
                 outputFailure?.let { failure ->
                     outputFailure = null
                     onJobFailure("output", failure)
@@ -1221,7 +1230,9 @@ private class VideoDecoder(
             val codec = synchronized(outputLock) {
                 val current = decoder
                 if (current == null || outputFailure != null) {
-                    try { outputLock.wait(OUTPUT_IDLE_WAIT_MS) } catch (_: InterruptedException) { return }
+                    // Configuration notifies this lock; shutdown interrupts the waiting thread.
+                    val waitMs = if (current == null && mainDetached()) 0L else OUTPUT_IDLE_WAIT_MS
+                    try { outputLock.wait(waitMs) } catch (_: InterruptedException) { return }
                     null
                 } else {
                     dequeuing = current
@@ -1231,7 +1242,8 @@ private class VideoDecoder(
             var index = MediaCodec.INFO_TRY_AGAIN_LATER
             var failure: Exception? = null
             try {
-                index = codec.dequeueOutputBuffer(info, OUTPUT_TIMEOUT_US)
+                // Keep the dashboard live but avoid repeated timeouts between its 30 fps frames.
+                index = codec.dequeueOutputBuffer(info, if (mainDetached()) BACKGROUND_OUTPUT_TIMEOUT_US else OUTPUT_TIMEOUT_US)
             } catch (error: Exception) {
                 failure = error
             }
@@ -1802,6 +1814,8 @@ private class VideoDecoder(
         const val MAX_INPUT_SIZE = 8 * 1024 * 1024
         // The output thread's wait for a decoded frame; a release waits at most this long for it to return.
         const val OUTPUT_TIMEOUT_US = 10_000L
+        const val BACKGROUND_OUTPUT_TIMEOUT_US = 35_000L
+        const val BACKGROUND_POLL_MS = 50L
         const val OUTPUT_IDLE_WAIT_MS = 10L
         const val OUTPUT_EXIT_WAIT_MS = 500L
         const val INPUT_TIMEOUT_US = 10_000L
