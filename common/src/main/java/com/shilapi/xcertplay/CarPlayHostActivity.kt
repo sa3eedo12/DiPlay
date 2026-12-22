@@ -880,7 +880,7 @@ open class CarPlayHostActivity : ComponentActivity() {
             // The SurfaceHolder contract: nothing may render to the surface once this returns. Every decoder
             // is asked at once, then waited for against one deadline; each confirms once it has moved,
             // parked or released its codec, and closing decoders count once their workers exit. With
-            // smooth video the live session's main decoder parks off screen and keeps its state.
+            // smooth video the live decoder normally parks, except on BYD where the camera needs headroom.
             val live = sink
             val detaches = (listOfNotNull(live) + retiringSinks).distinct()
                 .map { owner -> owner.beginSurfaceDetach(surface, parkMain = smoothVideo && owner === live) }
@@ -5452,6 +5452,7 @@ open class CarPlayHostActivity : ComponentActivity() {
             videoPacingDelayMillis = if (smoothVideo) smoothVideoDelayMillis(fps) else 0,
             mainVideoFrameRate = fps,
             vendorLowLatencyDecoder = AirPlayPersistence.loadLowLatencyDecoder(this),
+            yieldHiddenMainVideo = CarHotspotSetup.isBydHeadUnit(this),
             mtkDecoderTuningEnabled = AirPlayPersistence.loadMtkDecoderTuning(this),
             navigationPromptAudioFocus = AirPlayPersistence.loadNavigationPromptAudioFocus(this),
         )

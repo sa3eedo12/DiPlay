@@ -78,6 +78,45 @@ class VideoOutputThreadTest {
         assertFalse(reports.toString(), reports.any { it.startsWith("decoder failed") })
     }
 
+    @Test fun hiddenMainYieldsItsCodecWhileTheDashboardKeepsRenderingAndMainCanResume() {
+        val sink = AndroidMediaSink(vendorLowLatencyDecoder = true, yieldHiddenMainVideo = true)
+        val main = Surface(SurfaceTexture(0))
+        val dashboard = Surface(SurfaceTexture(0))
+        val first = CountDownLatch(1)
+        val mapFrame = CountDownLatch(1)
+        val resumed = CountDownLatch(1)
+        val refresh = CountDownLatch(1)
+        try {
+            sink.setVideoDiagnosticHandler(MAIN) { if (it == "first frame rendered") first.countDown() }
+            sink.setSurface(MAIN, main)
+            sink.setSurface(111, dashboard)
+            sink.onVideoConfig(MAIN, avcC)
+            sink.onVideoFrame(MAIN, idr)
+            assertTrue(first.await(5, TimeUnit.SECONDS))
+            assertTrue(sink.beginSurfaceDetach(main, parkMain = true).await())
+            assertNull(mainDecoder(sink).field<MediaCodec?>("decoder"))
+            sink.onVideoFrame(MAIN, idr)
+            sink.onVideoFrame(MAIN, idr, 1L, 2L)
+            assertEquals(1L, sink.liveVideoCounters()?.received)
+
+            sink.setVideoDiagnosticHandler(111) { if (it == "first frame rendered") mapFrame.countDown() }
+            sink.onVideoConfig(111, avcC)
+            sink.onVideoFrame(111, idr)
+            assertTrue(mapFrame.await(5, TimeUnit.SECONDS))
+
+            sink.setVideoDiagnosticHandler(MAIN) { if (it == "first frame rendered") resumed.countDown() }
+            sink.setVideoRecoveryHandler(MAIN) { refresh.countDown() }
+            sink.setSurface(MAIN, Surface(SurfaceTexture(0)))
+            sink.refreshPicture(MAIN)
+            assertTrue(refresh.await(5, TimeUnit.SECONDS))
+            sink.onVideoFrame(MAIN, idr)
+            assertTrue(resumed.await(5, TimeUnit.SECONDS))
+        } finally {
+            sink.close()
+            assertTrue(sink.awaitVideoReleased(5_000))
+        }
+    }
+
     @Test fun withoutLowLatencyDecodingTheWorkerDrainsItsOwnOutput() {
         val sink = AndroidMediaSink(surface = null)
         try {

@@ -67,6 +67,18 @@ class AndroidMediaSinkVideoOutputTest {
         } finally { sink.close() }
     }
 
+    @Test fun aLateDetachOfAnOldSurfaceDoesNotSuspendItsReplacement() {
+        val old = Surface(SurfaceTexture(0))
+        val sink = AndroidMediaSink(yieldHiddenMainVideo = true)
+        try {
+            sink.setSurface(MAIN, old)
+            sink.setSurface(MAIN, Surface(SurfaceTexture(0)))
+            assertTrue(sink.beginSurfaceDetach(old, parkMain = true).await())
+            sink.onVideoFrame(MAIN, byteArrayOf(1))
+            assertEquals(1L, sink.liveVideoCounters()?.received)
+        } finally { sink.close() }
+    }
+
     @Test fun aMirrorOfTheMainScreenCountsAsOutput() {
         val card = Surface(SurfaceTexture(0))
         val sink = AndroidMediaSink()
