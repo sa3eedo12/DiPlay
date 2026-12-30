@@ -95,14 +95,14 @@ class ClusterSpeedometerSettingsTest {
             fun texts(view: View): List<String> = if (view is android.view.ViewGroup)
                 (0 until view.childCount).flatMap { texts(view.getChildAt(it)) }
                 else if (view is android.widget.TextView) listOf(view.text.toString()) else emptyList()
-            return texts(activity.window.decorView).contains(activity.getString(id))
+            return texts(activity.window.decorView).any { it.startsWith(activity.getString(id)) }
         }
         ReflectionHelpers.callInstanceMethod<Unit>(activity, "render")
         assertFalse(hasToggle())
         AirPlayPersistence.saveClusterMapEnabled(context, true)
         ReflectionHelpers.callInstanceMethod<Unit>(activity, "render")
         assertTrue(hasToggle())
-        val colorSetting = com.shilapi.xcertplay.host.R.string.settings_cluster_speedometer_album_color
+        val colorSetting = com.shilapi.xcertplay.host.R.string.settings_speedometer_background
         assertFalse(hasToggle(colorSetting))
         AirPlayPersistence.saveClusterSpeedometerEnabled(context, true)
         ReflectionHelpers.callInstanceMethod<Unit>(activity, "render")
@@ -231,17 +231,16 @@ class ClusterSpeedometerSettingsTest {
                 else -> emptyList()
             }
             val rows = (0 until card.childCount).map { labels(card.getChildAt(it)) }
-            val solidLabel = activity.getString(R.string.settings_cluster_speedometer_album_color)
-            val gradientLabel = activity.getString(R.string.settings_cluster_speedometer_artwork)
+            val background = activity.getString(R.string.settings_speedometer_background) + " · " + activity.getString(
+                if (gradient) R.string.settings_speedometer_background_gradient else R.string.settings_speedometer_background_black)
             val motionLabel = activity.getString(R.string.settings_cluster_speedometer_artwork_motion)
-            assertEquals(!gradient, rows.flatten().contains(solidLabel))
+            assertTrue(rows[1].contains(background))
             assertEquals(gradient, rows.flatten().contains(motionLabel))
-            assertTrue(rows[if (gradient) 1 else 2].contains(gradientLabel))
             val px = (width * context.resources.displayMetrics.density).toInt()
             card.measure(View.MeasureSpec.makeMeasureSpec(px, View.MeasureSpec.EXACTLY),
                 View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED))
             card.layout(0, 0, card.measuredWidth, card.measuredHeight)
-            assertEquals(7, card.childCount)
+            assertEquals(if (gradient) 8 else 7, card.childCount)
             for (i in 0 until card.childCount) assertTrue(card.getChildAt(i).height > 0)
             val bitmap = Bitmap.createBitmap(card.width, card.height, Bitmap.Config.ARGB_8888)
             card.draw(Canvas(bitmap))

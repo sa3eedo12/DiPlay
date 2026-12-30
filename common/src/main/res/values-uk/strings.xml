@@ -15,7 +15,6 @@
     <string name="wifi_direct_channel_description">У режимі «Авто» канал вибирається автоматично. Доступність ручних каналів залежить від автомобіля. Зміни застосовуються під час наступного підключення Wi-Fi Direct.</string>
     <string name="settings_wifi_direct_auto_band">Авто · %1$s</string>
     <string name="settings_wifi_direct_band_note">«Авто · 5 ГГц» і «Авто · 2,4 ГГц» залишають Wi-Fi Direct у цьому діапазоні, а канал вибирає автомобіль. Якщо автомобіль не може використати цей діапазон, підключення зупиняється з повідомленням, а не переходить в інший діапазон.</string>
-    <string name="built_in_car_hotspot">Вбудована точка доступу автомобіля</string>
     <string name="settings_built_in_car_hotspot_recommended">Вбудована точка доступу автомобіля (рекомендовано)</string>
     <string name="wifi_direct">Wi-Fi Direct</string>
     <string name="hotspot_hint_manual">Вбудована точка доступу · Тримайте точку доступу автомобіля, Bluetooth і Wi-Fi на iPhone увімкненими.</string>
@@ -84,7 +83,6 @@
     <string name="msg_car_hotspot_off">Точку доступу автомобіля «%1$s» вимкнено. Увімкніть її в налаштуваннях автомобіля перед підключенням.</string>
     <string name="home_public_preview">ПУБЛІЧНЕ ПРЕВ’Ю\u0020·\u0020%1$s</string>
     <string name="choose_iphone_prefix">Вибрати iPhone ·\u0020</string>
-    <string name="audio_saved_value">Збережено: %1$d</string>
     <string name="about_public_preview_prefix">Попередня версія\u0020·\u0020%1$s</string>
     <string name="msg_car_hotspot_connect">DiPlay підключається через точку доступу автомобіля «%1$s». Увімкніть її в налаштуваннях автомобіля, а потім підключіться.</string>
     <string name="edit_saved_hotspot_prefix">Змінити збережену точку доступу ·\u0020</string>
@@ -164,7 +162,6 @@
     <string name="choose_iphone">Вибрати iPhone</string>
     <string name="choose_location">Вибрати місце</string>
     <string name="choose_save_location">Вибрати місце збереження</string>
-    <string name="choose_where_to_save_your_report">Виберіть місце збереження звіту. Якщо засіб вибору файлів недоступний, DiPlay збереже його в застосунку.\u0020</string>
     <string name="choose_your_iphone">Виберіть свій iPhone</string>
     <string name="close">Закрити</string>
     <string name="cluster_map_size">Розмір карти на панелі приладів</string>
@@ -192,7 +189,6 @@
     <string name="could_not_start_carplay_return_to_diplay_and_check_app_per">Не вдалося запустити CarPlay. Поверніться до DiPlay та перевірте дозволи застосунку.</string>
     <string name="debug_logs">Журнали налагодження</string>
     <string name="default_icon">Типовий значок</string>
-    <string name="default_placeholder_icon">Типовий значок-заповнювач</string>
     <string name="diagnostic_report_saved">Діагностичний звіт збережено</string>
     <string name="diagnostics">Діагностика</string>
     <string name="diplay">DiPlay</string>
@@ -223,12 +219,10 @@
     <string name="handshake_resolution_waiting_for_display">Роздільна здатність узгодження: очікування екрана</string>
     <string name="hevc_h_265_video_transport">Передавання відео HEVC H.265</string>
     <string name="hevc_software_decoder">Програмний декодер HEVC</string>
-    <string name="hide_bottom_bar">Приховати нижню панель</string>
     <string name="hide_keyboard">Приховати клавіатуру</string>
     <string name="hide_the_car_s_system_bars_while_carplay_is_open">Приховувати вибрану системну панель у DiPlay та CarPlay.</string>
     <string name="hide_the_navigation_bar">Приховати панель навігації</string>
     <string name="hide_the_status_bar">Приховати рядок стану</string>
-    <string name="hide_top_bar">Приховати верхню панель</string>
     <string name="hotspot_name">Назва точки доступу</string>
     <string name="hotspot_password">Пароль точки доступу</string>
     <string name="hotspot_password_contains_u_0000">Пароль точки доступу містить U+0000</string>
@@ -243,7 +237,6 @@
     <string name="i2c_device_path_contains_u_0000">Шлях пристрою I2C містить U+0000</string>
     <string name="i2c_device_path_is_required">Укажіть шлях пристрою I2C</string>
     <string name="image_is_not_ready">Зображення ще не готове</string>
-    <string name="in_carplay_swipe_down_with_three_fingers_to_open_diplay_se">У CarPlay проведіть трьома пальцями вниз, щоб відкрити налаштування DiPlay.</string>
     <string name="instrument_contrast">Контрастність панелі приладів</string>
     <string name="instrument_theme">Тема панелі приладів</string>
     <string name="keep_bluetooth_and_wi_fi_on_your_iphone_pair_with_the_car">Тримайте Bluetooth і Wi-Fi на iPhone увімкненими. Спарте його з Bluetooth автомобіля, а потім виберіть тут. Надайте дозвіл «Пристрої поблизу», коли з’явиться запит.</string>
@@ -265,7 +258,6 @@
     <string name="mfi_authentication_ready">Автентифікація MFi готова</string>
     <string name="mfi_certificate_signing_target">Сертифікат MFi і ціль підписання</string>
     <string name="model">Модель</string>
-    <string name="resolution_native">Рідна</string>
     <string name="navigation_on_hud_and_instrument_cluster">Навігація на HUD і панелі приладів</string>
     <string name="navigation_stream_type">Тип аудіопотоку навігації</string>
     <string name="nearby_devices">Пристрої поблизу</string>
@@ -314,7 +306,6 @@
     <string name="remote_token_contains_u_0000">Віддалений токен містить U+0000</string>
     <string name="report_android_location_to_the_iphone">Передавати геопозицію Android на iPhone</string>
     <string name="report_location_to_iphone">Передавати геопозицію на iPhone</string>
-    <string name="report_saved_open_it_from_your_file_manager_to_share_it">Звіт збережено. Щоб поділитися ним, відкрийте його у файловому менеджері.</string>
     <string name="reports_save_to_downloads_diplay">Звіти зберігаються в Downloads/DiPlay.\u0020</string>
     <string name="requesting_iphone_usb_permission">Запит дозволу на USB-доступ до iPhone</string>
     <string name="requesting_mfi_usb_permission">Запит дозволу на USB-доступ до MFi</string>
@@ -328,9 +319,7 @@
     <string name="review_app_permissions">Перевірити дозволи застосунку</string>
     <string name="right_hand_drive">Кермо праворуч</string>
     <string name="running">Працює</string>
-    <string name="s_0_3x">0.3x</string>
     <string name="s_1000_ms_most_stable">1000 мс · найстабільніше</string>
-    <string name="s_1_0x">1.0x</string>
     <string name="s_1_choose_your_connection">1 · Виберіть спосіб підключення</string>
     <string name="s_1_connect_a_computer_with_adb_installed_to_the_car_using">1. Підключіть до автомобіля комп’ютер з установленим ADB через наявне USB-з’єднання або бездротове налагодження. Якщо автомобіль запитає, дозвольте налагодження.\n\n2. Виконайте цю команду в терміналі комп’ютера:</string>
     <string name="s_1_open_car_hotspot_settings_turn_the_hotspot_on_and_sele">1. Відкрийте налаштування точки доступу автомобіля, увімкніть її та виберіть 5 ГГц, якщо доступно.\n2. Точно скопіюйте її назву й пароль нижче.\n3. Не вимикайте точку доступу під час підключення. DiPlay передасть дані через Bluetooth; iPhone приєднається автоматично.</string>
@@ -345,8 +334,6 @@
     <string name="settings_music_buffer_wired">Буфер музики (USB-кабель)</string>
     <string name="s_5_ghz">5 ГГц</string>
     <string name="s_60_fps_smoother_motion">60 кадрів/с · плавніший рух</string>
-    <string name="s_60_lightest_load" formatted="false">60% · найменше навантаження</string>
-    <string name="s_80_lighter_load" formatted="false">80% · менше навантаження</string>
     <string name="safe_area">Безпечна область</string>
     <string name="safe_area_waiting_for_activity_size">Безпечна область: очікування розміру вікна</string>
     <string name="save">Зберегти</string>
@@ -378,13 +365,10 @@
     <string name="starting_airplay_service">Запуск служби AirPlay</string>
     <string name="starting_wireless_hotspot">Запуск бездротової точки доступу</string>
     <string name="still_waiting_for_usage_access_check_that_the_command_ran">Доступ до даних використання ще не надано. Перевірте, чи команда успішно виконалася для цього автомобіля, і спробуйте знову.</string>
-    <string name="tap_a_number_to_test_14_driver_speaker_on_byd">Торкніться числа для перевірки. 14 = динамік водія в BYD.</string>
     <string name="the_head_unit_couldn_t_start_carplay_wi_fi_check_wi_fi_and">Головний пристрій не зміг запустити Wi-Fi CarPlay. Перевірте Wi-Fi й закрийте інші застосунки проєкції. Повторна спроба…</string>
     <string name="this_ends_the_existing_wi_fi_direct_connection_including_o">Це розірве наявне з’єднання Wi-Fi Direct, зокрема те, що залишилося після перевстановлення. Спочатку закрийте інші застосунки проєкції. Звичайний Wi-Fi автомобіля для інтернету залишиться увімкненим.</string>
     <string name="this_head_unit_cannot_use_the_smaller_size_at_this_resolut">Цей головний пристрій не підтримує менший розмір за такої роздільної здатності. Використовується типовий.</string>
-    <string name="this_head_unit_could_not_open_a_save_location_please_try_s">Головний пристрій не зміг відкрити місце збереження. Спробуйте знову зберегти в «Завантаження».</string>
     <string name="this_head_unit_does_not_support_wi_fi_direct">Цей головний пристрій не підтримує Wi-Fi Direct.</string>
-    <string name="this_head_unit_has_no_available_file_picker_to_save_the_re">На цьому головному пристрої немає доступного файлового менеджера для збереження звіту.</string>
     <string name="this_head_unit_may_not_support_wireless_carplay_try_a_usb">Цей головний пристрій може не підтримувати бездротовий CarPlay. Спробуйте підключитися через USB.</string>
     <string name="token_optional">Токен (необов’язково)</string>
     <string name="transport_error_reconnecting">Помилка передавання; повторне підключення</string>
@@ -402,7 +386,6 @@
     <string name="use_hevc_leave_off_for_the_widest_head_unit_compatibility">Використовувати HEVC. Залиште вимкненим для найширшої сумісності з головними пристроями.</string>
     <string name="use_software_hevc_decoder">Використовувати програмний декодер HEVC</string>
     <string name="use_usage_content_type_routing_instead_of_stream_type">Спрямовувати за призначенням і типом вмісту замість типу потоку</string>
-    <string name="use_your_last_connection_type_and_selected_iphone">Використовувати останній спосіб підключення та вибраний iPhone.</string>
     <string name="vpn_authorization_adb_unusable">Головний пристрій не може відкрити дозвіл VPN, а DiPlay не може використати його ADB через мережу, щоб дозволити VPN самостійно.</string>
     <string name="vpn_authorization_adb_not_approved">Головний пристрій не може відкрити дозвіл VPN, а його ADB ще не авторизував DiPlay, тому DiPlay не може дозволити VPN самостійно.</string>
     <string name="vpn_authorization_adb_did_not_allow">Головний пристрій не може відкрити дозвіл VPN, а дозволити VPN через його ADB не вдалося.</string>
@@ -476,8 +459,6 @@
     <string name="adb_checking_may_ask">Перевірка доступу ADB… Якщо автомобіль запитає, дозвольте DiPlay та позначте «Завжди дозволяти».</string>
     <string name="adb_check_failed">Не вдалося перевірити доступ ADB. Спробуйте знову.</string>
     <string name="adb_access_ready">Доступ ADB готовий.</string>
-    <string name="adb_dashboard_sends_map">Панель приладів: %1$s, тому iPhone надсилає карту.</string>
-    <string name="adb_dashboard_does_not_send_map">Панель приладів: %1$s, тому iPhone не надсилає карту.</string>
     <string name="adb_not_approved">DiPlay ще не авторизовано. Натисніть «Перевірити доступ ADB», а потім дозвольте DiPlay на екрані автомобіля.</string>
     <string name="adb_off">ADB через мережу вимкнено. Увімкніть його в параметрах розробника на головному пристрої.</string>
     <string name="adb_network_not_answering">Налагодження USB увімкнено, але ADB через мережу не відповідає. Увімкніть ADB через мережу в параметрах розробника на головному пристрої. Якщо його вже ввімкнено, вимкніть і ввімкніть знову. Якщо такого параметра немає, виконайте «adb tcpip 5555» з комп’ютера, підключеного через USB; після кожного перезапуску головного пристрою це потрібно повторити.</string>
@@ -486,7 +467,6 @@
     <string name="navi_mode_turn_on_by_navi">Вмикати під час навігації</string>
     <string name="navi_mode_small">Мала навігація</string>
     <string name="navi_mode_full">Повноекранна навігація</string>
-    <string name="navi_mode_unknown">невідомий режим</string>
     <string name="car_battery_for_the_iphone">Батарея автомобіля для iPhone</string>
     <string name="car_battery_for_the_iphone_description">DiPlay повідомляє iPhone про заряд і запас ходу автомобіля, щоб Apple Maps могли попереджати про низький заряд і пропонувати зарядні станції на маршруті. iPhone отримує інформацію про електромобіль, лише поки DiPlay може зчитувати стан батареї. CarPlay перепідключиться. Потрібен ADB через мережу на головному пристрої.</string>
     <string name="charging_connectors">Зарядні роз’єми</string>
@@ -531,7 +511,6 @@
     <string name="vehicle_field_gear">Передача</string>
     <string name="vehicle_field_battery">Стан батареї</string>
     <string name="vehicle_field_charging">Стан заряджання</string>
-    <string name="adb_battery_reconnect">Якщо CarPlay підключився до того, як дані батареї стали доступними, виберіть «Застосувати й перепідключитися», щоб увімкнути передавання даних батареї.</string>
     <string name="wheel_speed_for_tunnels">Швидкість коліс у тунелях</string>
     <string name="wheel_speed_for_tunnels_description">Коли ввімкнено передавання геопозиції на iPhone, DiPlay також надсилає швидкість коліс і передачу автомобіля, щоб Apple Maps могли відстежувати рух у тунелях і паркінгах. CarPlay перепідключиться. Потрібен ADB через мережу на головному пристрої.</string>
     <string name="video_while_parked">Відео під час стоянки</string>
@@ -554,8 +533,6 @@
     <string name="center_map_no_permission_screen">На цьому головному пристрої немає екрана налаштувань для цього дозволу. Надайте його через ADB.</string>
     <string name="center_map_overlay_allowed">Показ поверх інших застосунків: дозволено</string>
     <string name="center_map_overlay_missing">Показ поверх інших застосунків: не дозволено. Дозвольте його в налаштуваннях застосунку або через ADB: adb shell appops set %1$s SYSTEM_ALERT_WINDOW allow</string>
-    <string name="center_map_usage_allowed">Доступ до даних використання: дозволено, картка показується лише на головному екрані</string>
-    <string name="center_map_usage_missing">Доступ до даних використання: не дозволено, тому картка показується поверх усіх застосунків. Через ADB: adb shell appops set %1$s GET_USAGE_STATS allow</string>
     <string name="cluster_song">Пісня на панелі приладів</string>
     <string name="cluster_song_description">Назва й виконавець пісні з CarPlay показуються в музичній картці на панелі приладів, разом із відтворенням і паузою. Картка показується як джерело BYD «Інше», бо панель приладів не малює власне джерело CarPlay. Застосовується одразу. Потрібен ADB через мережу на головному пристрої.</string>
     <string name="cluster_song_gate">Автоактивація музичної картки</string>
@@ -583,9 +560,6 @@
     <string name="turn_card_info_km">%1$.1f км</string>
     <string name="turn_card_overlay_horizontal">Власна картка · ліворуч / праворуч</string>
     <string name="turn_card_overlay_vertical">Власна картка · вгору / вниз</string>
-    <string name="turn_card_overlay_small">Мала</string>
-    <string name="turn_card_overlay_medium">Середня</string>
-    <string name="turn_card_overlay_large">Велика</string>
     <string name="reset_turn_card_overlay">Скинути положення власної картки</string>
     <string name="turn_card_overlay_note">DiPlay малює цю картку поверх карти; переміщення кроками 2 %. Скляну картку iOS не можна рухати окремо. Зміни застосовуються одразу; картка лишається й під час руху прямо.</string>
     <string name="turn_card_now">Зараз</string>
@@ -718,7 +692,6 @@
     <string name="call_echo_cancellation_description">Намагається зменшити луну динаміків, яку чує співрозмовник під час дзвінків CarPlay. Результат залежить від головного пристрою. Застосовується під час наступного підключення CarPlay.</string>
     <string name="call_voice_filter">Чіткіші голоси у дзвінках (експериментально)</string>
     <string name="call_voice_filter_description">Зменшує баси у дзвінках CarPlay. Може змінити звучання голосів. Застосовується під час наступного підключення CarPlay.</string>
-    <string name="phone_audio_route">Телефонний звук автомобіля для дзвінків CarPlay (експериментально)</string>
     <string name="phone_audio_route_description">Утримує виклик Telecom під час дзвінків CarPlay, щоб автомобіль перейшов у телефонний режим звуку й запрацювало його власне ехозаглушення. Ехозаглушувач DiPlay у таких дзвінках не використовується. Ваш голос може звучати гучніше або зі спотвореннями. За замовчуванням вимкнено; діє з наступного дзвінка.</string>
     <string name="phone_audio_route_apps">Телефонний звук автомобіля для VoIP-дзвінків в інших застосунках (експериментально)</string>
     <string name="phone_audio_route_apps_description">Робить те саме, поки інший застосунок, наприклад WhatsApp, Telegram або Zoom, веде голосовий чи відеодзвінок. Голосові повідомлення та звичайні записи не чіпаються, бо в цьому режимі автомобіль вимикає звичайний мікрофон. Потрібен запущений DiPlay, тому також вмикається служба спеціальних можливостей для кнопок керма. За замовчуванням вимкнено.</string>
@@ -967,9 +940,6 @@
     <string name="settings_report_on_phone">Отримати звіт на телефоні</string>
     <string name="settings_report_on_phone_hint">Відскануйте код камерою телефона, щоб відкрити сторінку в його браузері, і виберіть «Завантажити звіт». Не закривайте цей екран, доки завантаження не завершиться.</string>
     <string name="settings_mfi_target_description">Обирайте USB/CH341, лише коли до головного пристрою підключено адаптер автентифікації CH341. Без нього оберіть «Локально, без мережі». Застосовується під час наступного підключення.</string>
-    <string name="settings_call_speakerphone">Дзвінки через гучномовець</string>
-    <string name="settings_call_speakerphone_description">Для телефона або планшета Android, який використовується як головний пристрій: дзвінки CarPlay звучать із гучномовця, а не з розмовного динаміка, і використовується мікрофон гучного зв’язку. На головному пристрої автомобіля залиште вимкненим. Застосовується з наступного дзвінка.</string>
-    <string name="settings_call_media_output">Дзвінки через медіавихід (експериментально)</string>
     <string name="settings_call_media_output_description">Для головного пристрою, на якому музика звучить, а дзвінки CarPlay — ні: дзвінки відтворюються так само, як музика, без режиму дзвінка Android, а запис іде зі звичайного мікрофона. Вбудоване в Android придушення луни й шуму для дзвінків не працює; якщо співрозмовник чує луну, увімкніть придушення луни у дзвінках. Гучність дзвінка відповідає гучності мультимедіа. Не діє, поки ввімкнено «Телефонний звук автомобіля для дзвінків CarPlay». Якщо дзвінки вже чути, залиште вимкненим. Застосовується з наступного дзвінка.</string>
     <string name="settings_navigation_attenuation">Гучність навігаційних підказок</string>
     <string name="settings_navigation_attenuation_value">%1$d дБ</string>
@@ -1040,12 +1010,22 @@
     <string name="cluster_projection_shape_half">Пів екрана</string>
     <string name="cluster_projection_shape_full">Увесь екран</string>
     <string name="cluster_projection_shape_description">На пів екрана швидкість і стан, які панель зазвичай показує, залишаються поруч із картою; на весь екран карта займає всю панель. DiPlay задає цей вигляд щоразу, коли з&#8217;являється карта CarPlay, інакше він перекриває вигляд, вибраний в автомобілі. Потрібен ADB через мережу на головному пристрої.</string>
-    <string name="settings_cluster_speedometer_album_color">Колір альбому для тла спідометра</string>
-    <string name="settings_cluster_speedometer_album_color_description">Плавно змінює тло на колір рамки альбому. Зберігає вибрану непрозорість.</string>
     <string name="settings_fit_screen_shape">Обходити виріз і заокруглені кути</string>
     <string name="settings_fit_screen_shape_description">Для телефона чи планшета в ролі головного пристрою. Відсуває кнопки й панель програм CarPlay від вирізу камери та заокруглених кутів; карти й далі займають увесь екран. Безпечна область, задана в меню під час сесії, має перевагу. Застосовується з наступного підключення.</string>
     <string name="settings_safe_area_fitted_summary">Безпечна область: за вирізом і кутами, %1$d x %2$d у точці (%3$d, %4$d) на екрані %5$d x %6$d</string>
     <string name="settings_wifi_direct_unavailable">Недоступно</string>
     <string name="settings_wifi_direct_unsupported_help">У розділі «Налаштування підключення» виберіть «Вбудована точка доступу автомобіля» або «Наявна Wi-Fi / Одна LAN» і повторіть спробу.</string>
     <string name="wired_teardown_pending">Завершення роботи USB ще триває. Від’єднайте iPhone, зачекайте та натисніть «%1$s».</string>
+    <string name="settings_call_audio">Звук дзвінків CarPlay (експериментально)</string>
+    <string name="settings_call_audio_standard">Стандартний</string>
+    <string name="settings_call_audio_car_phone">Телефонний звук автомобіля</string>
+    <string name="settings_call_audio_media">Вивід мультимедіа</string>
+    <string name="settings_cluster_route">Спосіб виводу на панель приладів DiLink 4 (експериментально)</string>
+    <string name="settings_cluster_route_automatic">Автоматично</string>
+    <string name="settings_cluster_route_adb">Відео на панель через ADB</string>
+    <string name="settings_cluster_route_platform21">Завдання панелі Platform 21</string>
+    <string name="settings_speedometer_background">Тло спідометра</string>
+    <string name="settings_speedometer_background_black">Чорний</string>
+    <string name="settings_speedometer_background_album_color">Колір альбому</string>
+    <string name="settings_speedometer_background_gradient">Градієнт обкладинки альбому</string>
 </resources>

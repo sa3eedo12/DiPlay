@@ -1898,7 +1898,7 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
                     render()
                 }
             }
-            if (!autoConfirmActive) {
+            if (!UsbPermissionSetup.snapshot(this).values.all { it }) {
                 card.addView(
                     button(
                         getString(R.string.btn_auto_apply_permissions),
@@ -1908,7 +1908,8 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
                     },
                     settingsButtonLayout(),
                 )
-            } else {
+            }
+            if (autoConfirmActive) {
                 card.addView(label(getString(R.string.usb_auto_confirm_active_hint), 14, READY).apply {
                     setPadding(0, dp(4), 0, dp(8))
                 })
@@ -2133,18 +2134,12 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
                 AirPlayPersistence.saveCallEchoCancellation(this, it)
                 markReconnectNeeded()
             }
-            toggle(card, getString(R.string.settings_call_media_output), getString(R.string.settings_call_media_output_description),
-                AirPlayPersistence.loadCallMediaOutput(this)) { AirPlayPersistence.saveCallMediaOutput(this, it) }
             toggle(card, getString(R.string.call_voice_filter), getString(R.string.call_voice_filter_description),
                 AirPlayPersistence.loadCallVoiceFilter(this)) {
                 AirPlayPersistence.saveCallVoiceFilter(this, it)
                 markReconnectNeeded()
             }
-            toggle(card, getString(R.string.phone_audio_route), getString(R.string.phone_audio_route_description),
-                BydOutputSettings.phoneAudioRoute(this)) {
-                BydOutputSettings.setPhoneAudioRoute(this, it)
-                PhoneAudioRoute.settingsChanged(this)
-            }
+            callAudioControl(card)
             toggle(card, getString(R.string.phone_audio_route_apps), getString(R.string.phone_audio_route_apps_description),
                 BydOutputSettings.phoneAudioRouteApps(this)) {
                 BydOutputSettings.setPhoneAudioRouteApps(this, it)
@@ -2247,8 +2242,6 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
             })
             musicBufferChoice(card, wireless = true)
             musicBufferChoice(card, wireless = false)
-            toggle(card, getString(R.string.settings_call_speakerphone), getString(R.string.settings_call_speakerphone_description),
-                AirPlayPersistence.loadCallSpeakerphone(this)) { AirPlayPersistence.saveCallSpeakerphone(this, it) }
         }
         filteredSection(content, SettingsSection.NAVIGATION_WHEEL,
             getString(R.string.settings_navigation_wheel_volume), R.drawable.ic_dp_audio) { card ->
@@ -2260,9 +2253,12 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
                 showAmbientConfiguration()
             }, settingsButtonLayout())
             carRhythmControl(card)
-            toggle(card, getString(R.string.settings_ambient_car_rhythm_feed),
-                getString(R.string.settings_ambient_car_rhythm_feed_description), AmbientMusicSettings.load(this).carRhythmFeed) { on ->
-                AmbientMusicSettings.save(this, AmbientMusicSettings.load(this).copy(carRhythmFeed = on))
+            // It feeds the car's own rhythm, so it does nothing while that is off.
+            if (AmbientMusicSettings.load(this).carRhythm) {
+                toggle(card, getString(R.string.settings_ambient_car_rhythm_feed),
+                    getString(R.string.settings_ambient_car_rhythm_feed_description), AmbientMusicSettings.load(this).carRhythmFeed) { on ->
+                    AmbientMusicSettings.save(this, AmbientMusicSettings.load(this).copy(carRhythmFeed = on))
+                }
             }
         }
         filteredSection(content, SettingsSection.LOCATION,
@@ -2306,23 +2302,11 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
             if (diLink3) {
                 if (AirPlayPersistence.loadDiLink4ClusterRouteEnabled(this)) clusterRouteConflict(card)
             } else {
-                if (bydRoutes) reconnectingToggle(card, getString(R.string.adb_cluster_activity_mode),
-                    getString(R.string.adb_cluster_activity_description), AirPlayPersistence.loadAdbClusterEnabled(this)) {
-                    AirPlayPersistence.saveAdbClusterEnabled(this, it)
-                    ClusterActivityOutput.stopForSettings()
-                    render()
-                }
-                if (bydRoutes) reconnectingToggle(card, getString(R.string.platform21_cluster_mode),
-                    getString(R.string.platform21_cluster_description), AirPlayPersistence.loadLegacyClusterEnabled(this)) {
-                    AirPlayPersistence.saveLegacyClusterEnabled(this, it)
-                    ClusterActivityOutput.stopForSettings()
-                    render()
-                }
+                if (bydRoutes) clusterRouteControl(card)
             }
             val adbCluster = AdbClusterRouter.enabled(this)
             if (adbCluster) {
                 card.addView(button(getString(R.string.adb_cluster_authorize), false) { authorizeClusterRouting() }, settingsButtonLayout())
-                card.addView(button(getString(R.string.adb_cluster_open), false) { ClusterActivityOutput.retry(force = true) }, settingsButtonLayout())
             }
             if (adbCluster && !AirPlayPersistence.loadLegacyClusterEnabled(this) && com.shilapi.xcertplay.hud.BydOemClusterNavi.applicable(this)) {
                 val holds = com.shilapi.xcertplay.hud.BydOemClusterHold.entries
@@ -3049,7 +3033,6 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
             searchIndexSink?.addAll(listOf(
                 getString(R.string.byd_adb_features),
                 getString(R.string.auto_car_hotspot_title),
-                getString(R.string.btn_auto_apply_permissions),
             ))
             return
         }
@@ -3099,14 +3082,6 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
             }
             adbStatus = label(getString(if (access == LocalAdb.Access.READY)
                 R.string.adb_access_ready else R.string.adb_not_approved), 14, MUTED).also(card::addView)
-            val allReady = UsbPermissionSetup.snapshot(this).values.all { it }
-            if (!allReady) {
-                card.addView(button(getString(R.string.btn_auto_apply_permissions), false) { autoApplyPermissions() }, settingsButtonLayout())
-            } else {
-                card.addView(label(getString(R.string.btn_permissions_ready), 14, READY).apply {
-                    setPadding(0, dp(6), 0, dp(4))
-                })
-            }
         }
     }
 
@@ -4236,6 +4211,53 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
         else -> "$positive ${step * CarPlayClusterDisplay.MARKER_STEP_PERCENT} %"
     }
 
+    /** Both DiLink 4 routes exclude each other, so one choice sets them. It keeps their two saved switches. */
+    private fun clusterRouteControl(card: LinearLayout) {
+        val adb = getString(R.string.settings_cluster_route_adb)
+        val platform21 = getString(R.string.settings_cluster_route_platform21)
+        val current = when {
+            AirPlayPersistence.loadLegacyClusterEnabled(this) -> 2
+            AirPlayPersistence.loadAdbClusterEnabled(this) -> 1
+            else -> 0
+        }
+        choice(card, getString(R.string.settings_cluster_route),
+            listOf(getString(R.string.settings_cluster_route_automatic), adb, platform21),
+            current, reconnects = false, announcesReconnect = true) {
+            when (it) {
+                1 -> AirPlayPersistence.saveAdbClusterEnabled(this, true)
+                2 -> AirPlayPersistence.saveLegacyClusterEnabled(this, true)
+                else -> AirPlayPersistence.saveAdbClusterEnabled(this, false) // clears both
+            }
+            ClusterActivityOutput.stopForSettings()
+            render()
+            if (CarPlayBackgroundSession.hasSession()) {
+                markReconnectNeeded()
+                reconnectIfRunning()
+            }
+        }
+        card.addView(choiceNote("$adb: ${getString(R.string.adb_cluster_activity_description)}"))
+        card.addView(choiceNote("$platform21: ${getString(R.string.platform21_cluster_description)}"))
+    }
+
+    /** The car's phone audio overrides the media output, so one choice sets both. It keeps their two saved switches. */
+    private fun callAudioControl(card: LinearLayout) {
+        val carPhone = getString(R.string.settings_call_audio_car_phone)
+        val media = getString(R.string.settings_call_audio_media)
+        val current = when {
+            BydOutputSettings.phoneAudioRoute(this) -> 1
+            AirPlayPersistence.loadCallMediaOutput(this) -> 2
+            else -> 0
+        }
+        choice(card, getString(R.string.settings_call_audio),
+            listOf(getString(R.string.settings_call_audio_standard), carPhone, media), current, reconnects = false) {
+            BydOutputSettings.setPhoneAudioRoute(this, it == 1)
+            AirPlayPersistence.saveCallMediaOutput(this, it == 2)
+            PhoneAudioRoute.settingsChanged(this)
+        }
+        card.addView(choiceNote("$carPhone: ${getString(R.string.phone_audio_route_description)}"))
+        card.addView(choiceNote("$media: ${getString(R.string.settings_call_media_output_description)}"))
+    }
+
     private fun clusterMusicControls(card: LinearLayout) {
         toggle(card, getString(R.string.settings_cluster_music), getString(R.string.settings_cluster_music_description),
             ClusterMusicSettings.enabled(this)) {
@@ -4277,16 +4299,18 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
         }
         if (AirPlayPersistence.loadClusterSpeedometerEnabled(this)) {
             val gradient = com.shilapi.xcertplay.airplay.ClusterSpeedometerArtworkSettings.enabled(this)
-            if (!gradient) {
-                toggle(card, getString(R.string.settings_cluster_speedometer_album_color),
-                    getString(R.string.settings_cluster_speedometer_album_color_description),
-                    AirPlayPersistence.loadClusterSpeedometerAlbumColor(this)) {
-                    AirPlayPersistence.saveClusterSpeedometerAlbumColor(this, it)
-                }
+            val background = when {
+                gradient -> 2
+                AirPlayPersistence.loadClusterSpeedometerAlbumColor(this) -> 1
+                else -> 0
             }
-            toggle(card, getString(R.string.settings_cluster_speedometer_artwork),
-                getString(R.string.settings_cluster_speedometer_artwork_description), gradient) {
-                com.shilapi.xcertplay.airplay.ClusterSpeedometerArtworkSettings.save(this, it)
+            choice(card, getString(R.string.settings_speedometer_background), listOf(
+                getString(R.string.settings_speedometer_background_black),
+                getString(R.string.settings_speedometer_background_album_color),
+                getString(R.string.settings_speedometer_background_gradient),
+            ), background, reconnects = false) {
+                com.shilapi.xcertplay.airplay.ClusterSpeedometerArtworkSettings.save(this, it == 2)
+                if (it != 2) AirPlayPersistence.saveClusterSpeedometerAlbumColor(this, it == 1)
                 render()
             }
             if (gradient) {
@@ -4894,20 +4918,20 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
             BydOutputSettings.setClusterSong(this, it)
             if (it) checkAdbState(mayAsk = true)
             BydNavigationOutputs.clusterSongChanged(it)
-            // The gate switch below depends on this one, so rebuild the card to show or hide it.
+            // The switches below depend on this one, so rebuild the card to show or hide it.
             render()
         }
-        // Shown only while Dashboard song is on: the gate that makes BYD's music card appear.
+        // Both only act while Dashboard song is on. The gate makes BYD's music card appear.
         if (BydOutputSettings.clusterSong(this)) {
             toggle(card, getString(R.string.cluster_song_gate), getString(R.string.cluster_song_gate_description),
                 BydOutputSettings.clusterSongGate(this), enabled = !adbSwitchChangePending) {
                 BydOutputSettings.setClusterSongGate(this, it)
             }
-        }
-        toggle(card, getString(R.string.cluster_song_on_change), getString(R.string.cluster_song_on_change_description),
-            BydOutputSettings.clusterSongOnChange(this), enabled = !adbSwitchChangePending) {
-            BydOutputSettings.setClusterSongOnChange(this, it)
-            BydNavigationOutputs.clusterSongOnChangeChanged()
+            toggle(card, getString(R.string.cluster_song_on_change), getString(R.string.cluster_song_on_change_description),
+                BydOutputSettings.clusterSongOnChange(this), enabled = !adbSwitchChangePending) {
+                BydOutputSettings.setClusterSongOnChange(this, it)
+                BydNavigationOutputs.clusterSongOnChangeChanged()
+            }
         }
         toggle(card, getString(R.string.carplay_call_controls_experimental),
             getString(R.string.carplay_call_controls_experimental_description),
@@ -6585,7 +6609,7 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
                 if (!isFinishing && !isDestroyed) {
                     toast(if (result == com.shilapi.xcertplay.adb.LocalAdb.Access.READY)
                         getString(R.string.adb_access_ready) else getString(R.string.adb_not_approved))
-                    if (result == com.shilapi.xcertplay.adb.LocalAdb.Access.READY) ClusterActivityOutput.retry()
+                    if (result == com.shilapi.xcertplay.adb.LocalAdb.Access.READY) ClusterActivityOutput.retry(force = true)
                 }
             }
         }, "adb-cluster-authorize").start()
@@ -7134,6 +7158,7 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
             getString(R.string.settings_ambient_car_rhythm_description), AmbientMusicSettings.load(this).carRhythm) { on ->
             if (!on) {
                 AmbientMusicSettings.save(this, AmbientMusicSettings.load(this).copy(carRhythm = false))
+                render()
                 return@toggle
             }
             carRhythmSupportCheck(applicationContext).whenComplete { supported, _ ->
@@ -7143,6 +7168,7 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
                     if (row?.isChecked != true) return@runOnUiThread
                     if (supported == true) {
                         AmbientMusicSettings.save(this, AmbientMusicSettings.load(this).copy(carRhythm = true))
+                        render()
                     } else {
                         toast(getString(R.string.settings_ambient_car_rhythm_unavailable))
                         row?.isChecked = false

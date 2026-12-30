@@ -14,7 +14,6 @@
     <string name="wifi_direct_channel_description">自動模式會為您選擇頻道。手動頻道取決於車機的支援情況。變更將在下次 Wi-Fi Direct 連線時生效。</string>
     <string name="settings_wifi_direct_auto_band">自動 · %1$s</string>
     <string name="settings_wifi_direct_band_note">「自動 · 5 GHz」和「自動 · 2.4 GHz」會讓 Wi-Fi Direct 維持在該頻段，並由車機選擇頻道。如果車機無法使用該頻段，連線會停止並顯示提示，而不會切換頻段。</string>
-    <string name="built_in_car_hotspot">車載熱點</string>
     <string name="settings_built_in_car_hotspot_recommended">車載熱點（建議）</string>
     <string name="wifi_direct">Wi-Fi Direct</string>
     <string name="hotspot_hint_manual">車載熱點 · 保持車載熱點、藍牙和 iPhone 的 Wi-Fi 開啟。</string>
@@ -82,7 +81,6 @@
     <string name="msg_car_hotspot_off">車機熱點「%1$s」尚未開啟。請在車機設定中開啟後再連線。</string>
     <string name="home_public_preview">公開預覽\u0020·\u0020%1$s</string>
     <string name="choose_iphone_prefix">選擇 iPhone ·\u0020</string>
-    <string name="audio_saved_value">已儲存：%1$d</string>
     <string name="about_public_preview_prefix">公開預覽\u0020·\u0020%1$s</string>
     <string name="msg_car_hotspot_connect">DiPlay 透過車機熱點「%1$s」連線。請在車機設定中開啟熱點後再連線。</string>
     <string name="edit_saved_hotspot_prefix">編輯已儲存的熱點 ·\u0020</string>
@@ -158,7 +156,6 @@
     <string name="choose_iphone">選擇 iPhone</string>
     <string name="choose_location">選擇位置</string>
     <string name="choose_save_location">選擇儲存位置</string>
-    <string name="choose_where_to_save_your_report">選擇報告的儲存位置。</string>
     <string name="choose_your_iphone">選擇 iPhone</string>
     <string name="close">關閉</string>
     <string name="cluster_map_size">儀表板地圖大小</string>
@@ -187,7 +184,6 @@
     <string name="could_not_start_carplay_return_to_diplay_and_check_app_per">無法啟動 CarPlay。請返回 DiPlay 檢查 App 權限。</string>
     <string name="debug_logs">除錯記錄</string>
     <string name="default_icon">預設圖示</string>
-    <string name="default_placeholder_icon">預設預留位置圖示</string>
     <string name="diagnostic_report_saved">診斷報告已儲存</string>
     <string name="diagnostics">診斷</string>
     <string name="diplay">DiPlay</string>
@@ -218,12 +214,10 @@
     <string name="handshake_resolution_waiting_for_display">交握解析度：正在等待顯示器</string>
     <string name="hevc_h_265_video_transport">HEVC H.265 影片傳輸</string>
     <string name="hevc_software_decoder">HEVC 軟體解碼器</string>
-    <string name="hide_bottom_bar">隱藏底部導覽列</string>
     <string name="hide_keyboard">隱藏鍵盤</string>
     <string name="hide_the_car_s_system_bars_while_carplay_is_open">在 DiPlay 與 CarPlay 中隱藏對應的系統列。</string>
     <string name="hide_the_navigation_bar">隱藏導覽列</string>
     <string name="hide_the_status_bar">隱藏狀態列</string>
-    <string name="hide_top_bar">隱藏頂部狀態列</string>
     <string name="hotspot_name">熱點名稱</string>
     <string name="hotspot_password">熱點密碼</string>
     <string name="hotspot_password_contains_u_0000">熱點密碼包含 U+0000</string>
@@ -238,7 +232,6 @@
     <string name="i2c_device_path_contains_u_0000">I2C 裝置路徑包含 U+0000</string>
     <string name="i2c_device_path_is_required">必須填寫 I2C 裝置路徑</string>
     <string name="image_is_not_ready">圖片尚未準備好</string>
-    <string name="in_carplay_swipe_down_with_three_fingers_to_open_diplay_se">在 CarPlay 介面用三指向下滑動，即可開啟 DiPlay 設定。</string>
     <string name="instrument_contrast">儀表板對比度</string>
     <string name="instrument_theme">儀表板主題</string>
     <string name="keep_bluetooth_and_wi_fi_on_your_iphone_pair_with_the_car">保持 iPhone 的藍牙和 Wi-Fi 開啟。先與車機透過藍牙配對，然後在此處選擇你的 iPhone。出現提示時，允許「附近的裝置」。</string>
@@ -265,7 +258,6 @@
     <string name="mfi_authentication_ready">MFi 認證已就緒</string>
     <string name="mfi_certificate_signing_target">MFi 憑證與簽署目標</string>
     <string name="model">型號</string>
-    <string name="resolution_native">原生</string>
     <string name="navigation_on_hud_and_instrument_cluster">HUD 和儀表板導航</string>
     <string name="navigation_stream_type">導航音訊串流類型</string>
     <string name="nearby_devices">附近的裝置</string>
@@ -314,7 +306,6 @@
     <string name="remote_token_contains_u_0000">遠端權杖包含 U+0000</string>
     <string name="report_android_location_to_the_iphone">向 iPhone 回報 Android 位置</string>
     <string name="report_location_to_iphone">向 iPhone 回報位置</string>
-    <string name="report_saved_open_it_from_your_file_manager_to_share_it">報告已儲存。在檔案管理器中開啟即可分享。</string>
     <string name="reports_save_to_downloads_diplay">報告會儲存至 Downloads/DiPlay。</string>
     <string name="requesting_iphone_usb_permission">正在要求 iPhone USB 權限</string>
     <string name="requesting_mfi_usb_permission">正在要求 MFi USB 權限</string>
@@ -328,9 +319,7 @@
     <string name="review_app_permissions">檢視 App 權限</string>
     <string name="right_hand_drive">右駕</string>
     <string name="running">執行中</string>
-    <string name="s_0_3x">0.3x</string>
     <string name="s_1000_ms_most_stable">1000 毫秒 · 最穩定</string>
-    <string name="s_1_0x">1.0x</string>
     <string name="s_1_choose_your_connection">1 · 選擇連線方式</string>
     <string name="s_1_connect_a_computer_with_adb_installed_to_the_car_using">1. 使用已安裝 ADB 的電腦，透過現有的 USB 或無線除錯連線至車機。如出現除錯授權提示，請予以允許。\n\n2. 在電腦終端機中執行此指令：</string>
     <string name="s_1_open_car_hotspot_settings_turn_the_hotspot_on_and_sele">1. 開啟車機熱點設定，開啟熱點；如有 5 GHz，請選擇。\n2. 在下方準確輸入熱點名稱和密碼。\n3. 連線時保持車機熱點開啟。DiPlay 會透過藍牙傳送熱點資訊，iPhone 會自動加入。</string>
@@ -345,8 +334,6 @@
     <string name="settings_music_buffer_wired">音樂快取（USB 有線）</string>
     <string name="s_5_ghz">5 GHz</string>
     <string name="s_60_fps_smoother_motion">60 fps · 動態更流暢</string>
-    <string name="s_60_lightest_load" formatted="false">60% · 最低負載</string>
-    <string name="s_80_lighter_load" formatted="false">80% · 較低負載</string>
     <string name="safe_area">安全區域</string>
     <string name="safe_area_waiting_for_activity_size">安全區域：正在等待活動視窗尺寸</string>
     <string name="save">儲存</string>
@@ -378,13 +365,10 @@
     <string name="starting_airplay_service">正在啟動 AirPlay 服務</string>
     <string name="starting_wireless_hotspot">正在啟動無線熱點</string>
     <string name="still_waiting_for_usage_access_check_that_the_command_ran">仍在等待使用狀況存取權限。請確認指令已在此車機上成功執行，然後再試一次。</string>
-    <string name="tap_a_number_to_test_14_driver_speaker_on_byd">點一下數字進行測試。14 = 比亞迪主駕駛揚聲器。</string>
     <string name="the_head_unit_couldn_t_start_carplay_wi_fi_check_wi_fi_and">車機無法啟動 CarPlay Wi-Fi。請檢查 Wi-Fi 並關閉其他投放 App，正在再試一次…</string>
     <string name="this_ends_the_existing_wi_fi_direct_connection_including_o">這會結束現有的 Wi-Fi Direct 連線，包括重新安裝後遺留的連線。請先關閉其他投放 App。車機的網際網路 Wi-Fi 不受影響。</string>
     <string name="this_head_unit_cannot_use_the_smaller_size_at_this_resolut">此車機在目前解析度下無法使用較小的尺寸，將使用預設尺寸。</string>
-    <string name="this_head_unit_could_not_open_a_save_location_please_try_s">車機無法開啟儲存位置，請再試一次儲存至 Downloads。</string>
     <string name="this_head_unit_does_not_support_wi_fi_direct">此車機不支援 Wi-Fi Direct。</string>
-    <string name="this_head_unit_has_no_available_file_picker_to_save_the_re">此車機沒有可用於儲存報告的檔案選擇器。</string>
     <string name="this_head_unit_may_not_support_wireless_carplay_try_a_usb">此車機可能不支援無線 CarPlay，請嘗試使用 USB 連線。</string>
     <string name="token_optional">權杖（選用）</string>
     <string name="transport_error_reconnecting">傳輸錯誤；正在重新連線</string>
@@ -402,7 +386,6 @@
     <string name="use_hevc_leave_off_for_the_widest_head_unit_compatibility">使用 HEVC。關閉後可相容更多車機。</string>
     <string name="use_software_hevc_decoder">使用 HEVC 軟體解碼器</string>
     <string name="use_usage_content_type_routing_instead_of_stream_type">使用 usage / content-type 路由取代串流類型</string>
-    <string name="use_your_last_connection_type_and_selected_iphone">使用上次的連線方式和已選擇的 iPhone。</string>
     <string name="vpn_authorization_adb_unusable">此車機無法開啟 VPN 授權畫面，DiPlay 也無法使用車機的網路 ADB 自行允許 VPN。</string>
     <string name="vpn_authorization_adb_not_approved">此車機無法開啟 VPN 授權畫面，車機的 ADB 也尚未授權 DiPlay，所以 DiPlay 無法自行允許 VPN。</string>
     <string name="vpn_authorization_adb_did_not_allow">此車機無法開啟 VPN 授權畫面，透過車機的 ADB 允許 VPN 也沒有成功。</string>
@@ -468,9 +451,6 @@
     <string name="turn_card_info_km">%1$.1f公里</string>
     <string name="turn_card_overlay_horizontal">自訂轉向卡 · 左右</string>
     <string name="turn_card_overlay_vertical">自訂轉向卡 · 上下</string>
-    <string name="turn_card_overlay_small">小</string>
-    <string name="turn_card_overlay_medium">中</string>
-    <string name="turn_card_overlay_large">大</string>
     <string name="reset_turn_card_overlay">重設自訂轉向卡位置</string>
     <string name="turn_card_overlay_note">此卡由 DiPlay 疊在地圖上，可每次移動 2％。iOS 玻璃卡無法單獨移動。變更後立即生效。有導航時，直行指示也會顯示。</string>
     <string name="turn_card_now">即將轉向</string>
@@ -498,8 +478,6 @@
     <string name="adb_checking_may_ask">正在檢查 ADB 存取權限…如果車機詢問，請允許 DiPlay 並勾選「永遠允許」。</string>
     <string name="adb_check_failed">ADB 檢查失敗，請再試一次。</string>
     <string name="adb_access_ready">ADB 存取權限已就緒。</string>
-    <string name="adb_dashboard_sends_map">儀表板：%1$s，因此 iPhone 會傳送地圖。</string>
-    <string name="adb_dashboard_does_not_send_map">儀表板：%1$s，因此 iPhone 不會傳送地圖。</string>
     <string name="adb_not_approved">DiPlay 尚未獲得授權。點一下「檢查 ADB 存取權限」，然後在車機螢幕上允許 DiPlay。</string>
     <string name="adb_off">網路 ADB 已關閉。請在車機的開發人員選項中開啟。</string>
     <string name="adb_network_not_answering">USB 偵錯已開啟，但網路 ADB 沒有回應。請在車機的開發人員選項中開啟網路 ADB；如果已經開啟，請關閉後再重新開啟。如果沒有這個選項，請用 USB 連接電腦，在電腦上執行「adb tcpip 5555」；車機每次重新啟動後都要重新執行。</string>
@@ -508,7 +486,6 @@
     <string name="navi_mode_turn_on_by_navi">導航時開啟</string>
     <string name="navi_mode_small">小螢幕導航</string>
     <string name="navi_mode_full">全螢幕導航</string>
-    <string name="navi_mode_unknown">未知模式</string>
     <string name="car_battery_for_the_iphone">向 iPhone 提供車輛電量 · 需要 ADB</string>
     <string name="car_battery_for_the_iphone_description">DiPlay 會將車輛的電量和續航里程告訴 iPhone，Apple 地圖即可在電量偏低時提醒你並推薦沿途充電站。只有在 DiPlay 能讀取電池資訊時，才會向 iPhone 宣告這是電動車。會重新連線 CarPlay。需要在車機上開啟網路 ADB。</string>
     <string name="charging_connectors">充電接頭</string>
@@ -553,7 +530,6 @@
     <string name="vehicle_field_gear">檔位</string>
     <string name="vehicle_field_battery">電池狀態</string>
     <string name="vehicle_field_charging">充電狀態</string>
-    <string name="adb_battery_reconnect">如果 CarPlay 在電池資料就緒前已連線，請使用「套用並重新連線」以啟用電池資料回報。</string>
     <string name="wheel_speed_for_tunnels">隧道中的車輪速度 · 需要 ADB</string>
     <string name="wheel_speed_for_tunnels_description">開啟「向 iPhone 回報位置」後，DiPlay 還會傳送車輪速度和檔位，讓 Apple 地圖在隧道和停車場中也能繼續推算你的位置。會重新連線 CarPlay。需要在車機上開啟網路 ADB。</string>
     <string name="video_while_parked">停車時播放影片 · 需要 ADB</string>
@@ -593,8 +569,6 @@
     <string name="center_map_card_description">DiPlay 在背景執行時，儀表板地圖也會以卡片形式顯示在主螢幕上：比亞迪主螢幕、地圖主螢幕或你的預設啟動器。點選卡片開啟 CarPlay，拖曳可移動卡片，雙指縮放可調整大小。儀表板上的地圖不受影響。需要“顯示在其他App上層”權限。</string>
     <string name="center_map_overlay_allowed">顯示在其他App上層：已允許</string>
     <string name="center_map_overlay_missing">顯示在其他應用程式上層：未允許。請在應用程式設定中允許，或透過 ADB：adb shell appops set %1$s SYSTEM_ALERT_WINDOW allow</string>
-    <string name="center_map_usage_allowed">使用狀況存取權限：已允許，卡片只在主螢幕上顯示</string>
-    <string name="center_map_usage_missing">使用情況存取權：未允許，因此資訊卡會顯示在所有應用程式上層。透過 ADB：adb shell appops set %1$s GET_USAGE_STATS allow</string>
     <string name="center_map_no_permission_screen">此車機沒有該權限的設定介面，請透過 ADB 允許。</string>
     <string name="launcher_map_sharing">與其他啟動器共用即時地圖</string>
     <string name="launcher_map_sharing_description">支援 DiPlay 的啟動器可以在自己的主螢幕中顯示即時儀表板地圖。預設關閉，因為開啟後車機上的任何App都可以請求該地圖。詳見 docs/LAUNCHER_INTEGRATION.md。</string>
@@ -602,10 +576,7 @@
     <string name="adb_cluster_activity_mode">透過 ADB 的 DiLink 4 儀表影片（實驗性）</string>
     <string name="adb_cluster_activity_description">透過內建ADB直接在已驗證儀表副螢幕啟動地圖。請先授權ADB，再重新連線iPhone。</string>
     <string name="adb_cluster_authorize">授權 ADB / 再試一次儀表移動</string>
-    <string name="adb_cluster_open">再試一次儀表地圖</string>
-    <string name="adb_cluster_routing">正在透過ADB啟動儀表地圖…</string>
     <string name="adb_cluster_routed">儀表視窗已移動，等待 iPhone 地圖</string>
-    <string name="adb_cluster_route_failed">儀表啟動失敗，請匯出診斷。</string>
     <string name="open_diplay_settings_hint">在 CarPlay 中用 %1$d 指向下滑動，以開啟快捷選單。</string>
     <string name="carplay_controls">CarPlay 操作</string>
     <string name="settings_gesture_fingers">快捷選單 · %1$d 指向下滑動（點選切換）</string>
@@ -719,7 +690,6 @@
     <string name="wireless_startup_retries_exhausted">自動再試一次已停止，請檢查連線後手動再試一次。</string>
     <string name="retry_carplay_connection">重新連線</string>
     <string name="auto_grant_confirm_msg">尚未確認 ADB 授權。如果車機顯示「允許 USB 偵錯？」提示，請允許。\n\n請勾選「一律允許」並點選「確定」，再按一次此按鈕以完成設定。</string>
-    <string name="auto_grant_confirm_title">請在車機螢幕上確認 ADB 授權</string>
     <string name="auto_grant_incomplete">未能驗證所有要求的權限。請檢查下方各項狀態；啟用網路 ADB 後重試，或手動設定。已授予的權限會保留。</string>
     <string name="auto_grant_msg">正在透過本機 ADB 申請 USB 無障礙服務、使用情況存取權和顯示在其他應用程式上層的權限。如出現系統偵錯授權提示，請允許。取消會停止後續申請；已授予的權限仍會保留。</string>
     <string name="auto_grant_success_msg">已成功設定：\n✓ 無障礙服務（自動確認 USB 提示）\n✓ 前景偵測（離開主畫面時自動隱藏浮動地圖）\n✓ 顯示在其他應用程式上層</string>
@@ -728,7 +698,6 @@
     <string name="btn_auto_apply_permissions">設定 USB 與地圖權限</string>
     <string name="btn_open_accessibility_setting">開啟系統無障礙設定</string>
     <string name="btn_open_overlay_setting">開啟系統的顯示在其他應用程式上層設定</string>
-    <string name="btn_permissions_ready">USB、使用情況與顯示在其他應用程式上層權限已驗證 ✓</string>
     <string name="car_button_description">CarPlay 會在應用程式列表中顯示此圖示和名稱。點選後可返回車機原有畫面。變更會在下次連線至 CarPlay 時生效。</string>
     <string name="car_button_icon">圖示</string>
     <string name="car_button_icon_custom">自訂圖示</string>
@@ -775,7 +744,6 @@
     <string name="call_echo_cancellation_description">嘗試減少 CarPlay 通話中傳送給對方的喇叭回音。效果取決於車用主機。下次連線至 CarPlay 時生效。</string>
     <string name="call_voice_filter">更清晰的通話人聲（實驗性）</string>
     <string name="call_voice_filter_description">削減 CarPlay 通話音訊的低音。這可能改變人聲的音色。下次連線至 CarPlay 時生效。</string>
-    <string name="phone_audio_route">CarPlay 通話使用車機電話音訊（實驗性）</string>
     <string name="phone_audio_route_description">CarPlay 通話期間保持一個 Telecom 通話，讓車機切換到電話音訊狀態並啟用內建的回音消除。這些通話中 DiPlay 自己的回音消除不會運作。你的聲音可能變大或失真。預設關閉，下一次通話生效。</string>
     <string name="phone_audio_route_apps">其他應用程式的 VoIP 通話使用車機電話音訊（實驗性）</string>
     <string name="phone_audio_route_apps_description">當 WhatsApp、Telegram、Zoom 等其他應用程式處於語音或視訊通話時執行相同操作。語音訊息和一般錄音不受影響，因為車機在此狀態下會靜音一般麥克風。需要 DiPlay 保持執行，因此同時會開啟方向盤按鍵無障礙服務。預設關閉。</string>
@@ -804,8 +772,6 @@
     <string name="settings_fps_counter">FPS 計數器</string>
     <string name="settings_fps_counter_description">在 CarPlay 右上角顯示計數器：每秒顯示的幀數（50 以上為綠色，30 以上為黃色，低於 30 為紅色）、每秒從 iPhone 接收的幀數以及解碼時間。畫面靜止時幀數很少，因為 iPhone 不會傳送幀。</string>
     <string name="manual_grant_cmd_hint">或在電腦上執行以下 ADB 指令：</string>
-    <string name="manual_grant_reason_adboff">此車機尚未啟用本機 ADB（連接埠 5555）。\n您可以在系統設定中手動啟用無障礙服務，或啟用網路 ADB。</string>
-    <string name="retry_auto_grant">重試自動授權</string>
     <string name="side_panel">CarPlay 旁的側邊面板（實驗性）</string>
     <string name="side_panel_description">CarPlay 可移至螢幕的三分之二，其餘位置顯示 DiPlay 面板：橫向螢幕時位於乘客側，直向螢幕時位於底部（顯示時鐘，以及可讀取時的電量）。可在連線期間的選單中顯示或隱藏。下次連線時生效。</string>
     <string name="side_panel_full_screen">⤢ 全螢幕</string>
@@ -1015,9 +981,6 @@
     <string name="settings_report_on_phone">在手機上取得報告</string>
     <string name="settings_report_on_phone_hint">用手機相機掃碼，在瀏覽器中開啟此頁面，然後選擇「下載報告」。下載完成前請保持此畫面開啟。</string>
     <string name="settings_mfi_target_description">只有車機上插著 CH341 認證轉接器時才選擇 USB/CH341。沒有轉接器時請選擇「本機離線」。下次連線時生效。</string>
-    <string name="settings_call_speakerphone">通話使用揚聲器</string>
-    <string name="settings_call_speakerphone_description">適用於當作車機的 Android 手機或平板：CarPlay 通話從揚聲器播放而不是聽筒，並使用免持麥克風。車機上請保持關閉。從下一次通話開始生效。</string>
-    <string name="settings_call_media_output">通話改走媒體輸出（實驗性）</string>
     <string name="settings_call_media_output_description">適用於音樂有聲音、CarPlay 通話卻沒有聲音的車機：通話以播放音樂的方式播放，不進入 Android 的通話模式，並用一般麥克風錄音。Android 內建的通話回音消除與降噪不會運作，若對方聽到回音，請開啟「通話回音消除」。通話音量跟著媒體音量。開啟「CarPlay 通話使用車機電話音訊」時，這個設定不會生效。通話已經有聲音時請保持關閉。從下一次通話開始生效。</string>
     <string name="settings_navigation_attenuation">導航提示音量</string>
     <string name="settings_navigation_attenuation_value">%1$d dB</string>
@@ -1088,12 +1051,22 @@
     <string name="cluster_projection_shape_half">半螢幕（小螢幕導航）</string>
     <string name="cluster_projection_shape_full">全螢幕（全螢幕導航）</string>
     <string name="cluster_projection_shape_description">半螢幕會在儀表板地圖旁保留儀表原本的車速與狀態資訊；全螢幕則讓地圖佔滿整個儀表板。CarPlay 地圖出現時 DiPlay 會設定該形態，否則會覆蓋你在車機上選好的導航模式。需要車機已授權網路 ADB。</string>
-    <string name="settings_cluster_speedometer_album_color">速度表背景使用專輯顏色</string>
-    <string name="settings_cluster_speedometer_album_color_description">平滑過渡至專輯邊框的顏色，並保留所選的不透明度。</string>
     <string name="settings_fit_screen_shape">避開瀏海和圓角</string>
     <string name="settings_fit_screen_shape_description">適用於當作車機使用的手機或平板。讓 CarPlay 的按鈕和程式列避開相機瀏海和螢幕圓角，地圖仍會填滿整個螢幕。在連線期間的選單中設定的安全區域優先。下次連線時生效。</string>
     <string name="settings_safe_area_fitted_summary">安全區域：已避開瀏海和圓角，%1$d x %2$d，位於 (%3$d, %4$d)，畫面 %5$d x %6$d</string>
     <string name="settings_wifi_direct_unavailable">無法使用</string>
     <string name="settings_wifi_direct_unsupported_help">請在「連線設定」選擇「車載熱點」或「現有 Wi-Fi / 同一區域網路」，再重試。</string>
     <string name="wired_teardown_pending">USB 清理仍在進行中。請拔除 iPhone，稍候，然後點按「%1$s」。</string>
+    <string name="settings_call_audio">CarPlay 通話音訊（實驗性）</string>
+    <string name="settings_call_audio_standard">標準</string>
+    <string name="settings_call_audio_car_phone">車輛電話音訊</string>
+    <string name="settings_call_audio_media">媒體輸出</string>
+    <string name="settings_cluster_route">DiLink 4 儀表路徑（實驗性）</string>
+    <string name="settings_cluster_route_automatic">自動</string>
+    <string name="settings_cluster_route_adb">ADB 儀表影片</string>
+    <string name="settings_cluster_route_platform21">Platform 21 儀表工作</string>
+    <string name="settings_speedometer_background">速度表背景</string>
+    <string name="settings_speedometer_background_black">黑色</string>
+    <string name="settings_speedometer_background_album_color">專輯顏色</string>
+    <string name="settings_speedometer_background_gradient">專輯封面漸層</string>
 </resources>
