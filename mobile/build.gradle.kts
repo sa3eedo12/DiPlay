@@ -22,6 +22,18 @@ android {
     }
 
 
+    // Libraries ship about 80 languages; keep only the ones DiPlay itself is translated into.
+    androidResources {
+        localeFilters += "en"
+        localeFilters += rootProject.file("common/src/main/res").list().orEmpty()
+            .filter { it.startsWith("values-") }.map { it.removePrefix("values-") }.sorted()
+    }
+
+    // DiPlay uses BouncyCastle's lightweight Ed25519, X25519 and ChaCha20 only.
+    packaging {
+        resources.excludes += setOf("/org/bouncycastle/pqc/**", "/org/bouncycastle/x509/**")
+    }
+
     localAuthenticationAssets?.let { sourceSets.getByName("main").assets.srcDir(it) }
 
     signingConfigs {
