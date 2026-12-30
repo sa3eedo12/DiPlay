@@ -997,8 +997,6 @@
     <string name="bluetooth_connections_not_real">이 헤드 유닛의 Android Bluetooth는 연결되었다고 표시되지만 iPhone으로 아무것도 전달되지 않습니다. 존재하지 않는 서비스에 연결해도 성공으로 표시됩니다. 이 헤드 유닛은 제조사의 자체 모듈로 Bluetooth를 처리하며 앱에서 사용할 수 없으므로 무선 CarPlay를 사용할 수 없습니다. USB 연결을 시도하세요.</string>
     <string name="bluetooth_cannot_open_connections">이 헤드 유닛의 Android Bluetooth는 앱을 위한 연결을 열 수 없습니다. 펌웨어에서 앱이 연결에 사용하는 부분이 빠져 있습니다. 차량 자체 Bluetooth를 통한 통화와 음악에는 영향이 없지만 이 헤드 유닛에서는 무선 CarPlay를 사용할 수 없습니다. USB 연결을 시도하세요.</string>
     <string name="bluetooth_will_not_stay_on_hint">Bluetooth를 켜도 유지되지 않는다면 이 헤드 유닛은 자체 통화와 음악용 Bluetooth를 유지하지만 앱에서는 사용할 수 없습니다. 이 경우 무선 CarPlay를 사용할 수 없으므로 USB 케이블을 사용하세요.</string>
-    <string name="settings_fce_cluster_guidance">FCE 계기판 안내 (실험 기능)</string>
-    <string name="settings_fce_cluster_guidance_description">헤드 유닛의 차량 서비스에 기록해 FCE 헤드 유닛 계기판 내비게이션 화면에 CarPlay 방향 화살표와 다음 회전까지의 거리를 표시합니다. 차량 한 대에서만 테스트했습니다. 계기판이 예상과 다르게 동작하면 끄세요.</string>
     <string name="settings_cluster_music">계기판 음악 표시 (실험 기능)</string>
     <string name="settings_cluster_music_description">계기판 지도 위에 정사각형 앨범 표지를 표시합니다. 임시(8초) 또는 계속 표시를 선택할 수 있으며, 곡이 바뀌면 제목과 아티스트가 표지 위에 항상 8초간 표시됩니다. 위치와 크기는 즉시 적용됩니다. 계기판 투영과 iPhone 메타데이터가 필요합니다.</string>
     <string name="settings_cluster_music_mode">앨범 표지 표시 방식</string>
