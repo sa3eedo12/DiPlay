@@ -1,3 +1,7 @@
+# Unreleased
+
+- Read the BYD car's speed, gear, battery, tyres and cluster mode through one long-running helper instead of starting new processes for every reading. If the helper is unavailable, DiPlay reads them as before.
+
 # DiPlay 0.3.0 — 2026-12-30
 
 - On BYD head units, release the main CarPlay decoder when the 360° camera or another app hides its SurfaceView. The dashboard map stays live, audio continues, and CarPlay requests a fresh picture when the screen returns.
