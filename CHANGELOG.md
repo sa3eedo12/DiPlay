@@ -1,7 +1,9 @@
-# Unreleased
+# DiPlay 0.3.0 — 2026-12-30
 
 - On BYD head units, release the main CarPlay decoder when the 360° camera or another app hides its SurfaceView. The dashboard map stays live, audio continues, and CarPlay requests a fresh picture when the screen returns.
 - While BYD's 360° camera covers CarPlay, the dashboard map holds its last picture instead of decoding new ones, and goes live again when the camera closes. Needs ADB over network on the head unit; without it the map stays live.
+- Add an experimental option that moves the large BYD DiLink 3 cluster ADAS scene beside the CarPlay map.
+- The test build is named CarPlay and no longer adds a suffix to its version. Its application ID is unchanged, so updates keep their settings.
 
 # DiPlay 0.2.22 — 2026-10-28
 
