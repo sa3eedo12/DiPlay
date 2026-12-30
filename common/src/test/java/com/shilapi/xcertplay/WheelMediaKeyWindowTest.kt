@@ -197,9 +197,9 @@ class WheelMediaKeyWindowTest {
         verify(controller, never()).sendMediaButton(anyInt())
     }
 
-    @Test fun fireTvOkAndDirectionStillControlCarPlayAfterMediaFeatureEnabled() {
+    @Test fun remoteOkAndDirectionStillControlCarPlayAfterMediaFeatureEnabled() {
         host.resources.configuration.touchscreen = Configuration.TOUCHSCREEN_NOTOUCH
-        assertTrue(AndroidTvInputMode.shouldUseKnobAsPrimaryInput(host))
+        assertTrue(KnobInputMode.isPrimary(host))
         WheelZoomSettings.setMediaPlayPause(host, true)
         `when`(controller.sendKnob(AirPlayKnobState(select = true), false)).thenReturn(true)
         `when`(controller.sendKnob(AirPlayKnobState(), false)).thenReturn(true)

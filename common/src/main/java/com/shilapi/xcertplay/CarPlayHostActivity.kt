@@ -1793,7 +1793,7 @@ open class CarPlayHostActivity : ComponentActivity() {
         } else WheelZoomKeys.Action.PASS
         if (remappedMedia != WheelZoomKeys.Action.PASS) return true
         if (!menuOpen &&
-            (AndroidTvInputMode.shouldUseKnobAsPrimaryInput(this) ||
+            (KnobInputMode.isPrimary(this) ||
                 CarPlayRemoteKeys.fromExternalController(event, AirPlayPersistence.loadExternalController(this))) &&
             CarPlayRemoteKeys.dispatch(event, controller)) {
             if (event.repeatCount == 0) {
@@ -5048,20 +5048,19 @@ open class CarPlayHostActivity : ComponentActivity() {
         if (!menuOpen) oemLabel = AirPlayPersistence.loadOemLabel(this)
         val alignedSize = evenDisplaySize(size)
         val physical = resolvePhysicalSize(alignedSize)
-        val knobPrimary = AndroidTvInputMode.shouldUseKnobAsPrimaryInput(this)
+        val knobPrimary = KnobInputMode.isPrimary(this)
         val baseDisplay = AirPlayDisplayConfig(
             widthPixels = alignedSize.width,
             heightPixels = alignedSize.height,
             widthPhysicalMm = physical.widthMm,
             heightPhysicalMm = physical.heightMm,
             fps = fps,
-            // Tell CarPlay to use its native knob/focus model on Android TV and other non-touch
-            // hosts. Touch-capable head units remain touchscreen-primary.
+            // Tell CarPlay to use its native knob/focus model on hosts without a touchscreen.
+            // Touch-capable head units remain touchscreen-primary.
             primaryInputDevice = if (knobPrimary) 3 else 1,
         )
         appendLog(
             "CarPlay primary input=${if (knobPrimary) "knob" else "touch"} " +
-                "tv=${AndroidTvInputMode.isTelevision(this)} " +
                 "touchscreen=${resources.configuration.touchscreen}",
         )
         val requestedResolutionPercent = displayScalePercent
