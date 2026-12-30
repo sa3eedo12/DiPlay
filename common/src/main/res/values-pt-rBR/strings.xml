@@ -1087,7 +1087,7 @@
     <string name="settings_launcher_bubble_hold_to_unlock">Segure para destravar</string>
 
     <string name="settings_hotspot_interface">Interface de hotspot (opcional)</string>
-    <string name="settings_hotspot_interface_description">Só para centrais que rodam o hotspot em uma interface de rede que o Android não relata como hotspot Wi-Fi, por exemplo eth0.3 em algumas unidades Geely, Lynk &amp; Co e outras Qualcomm. Deixe vazio para encontrá-la automaticamente.</string>
+    <string name="settings_hotspot_interface_description">Só para centrais que rodam o hotspot em uma interface de rede que o Android não relata como hotspot Wi-Fi, por exemplo eth0.3 em algumas unidades Qualcomm. Deixe vazio para encontrá-la automaticamente.</string>
     <string name="settings_existing_wifi_interface">Interface de rede (opcional)</string>
     <string name="settings_existing_wifi_interface_description">Só para unidades cuja conexão LAN roda em uma interface que o Android não relata como Wi-Fi, por exemplo uma placa de rede USB em eth1. Deixe vazio para escolhê-la automaticamente.</string>
     <string name="cluster_projection_shape">Formato do mapa no painel</string>
