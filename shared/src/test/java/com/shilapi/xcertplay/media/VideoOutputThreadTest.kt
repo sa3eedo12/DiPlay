@@ -117,6 +117,39 @@ class VideoOutputThreadTest {
         }
     }
 
+    @Test fun aFrozenDashboardSkipsFramesAndResumesAtAFreshKeyframe() {
+        val sink = AndroidMediaSink(vendorLowLatencyDecoder = true)
+        val first = CountDownLatch(1)
+        val resumed = CountDownLatch(1)
+        val keyframe = CountDownLatch(1)
+        fun received() = checkNotNull(sink.field<Map<Int, Any>>("videoDecoders")[111])
+            .field<java.util.concurrent.atomic.AtomicLong>("liveReceived").get()
+        try {
+            sink.setVideoDiagnosticHandler(111) { if (it == "first frame rendered") first.countDown() }
+            sink.setSurface(111, Surface(SurfaceTexture(0)))
+            sink.onVideoConfig(111, avcC)
+            sink.onVideoFrame(111, idr)
+            assertTrue(first.await(5, TimeUnit.SECONDS))
+
+            assertTrue(sink.setVideoFrozen(111, true))
+            assertFalse("repeated reads change nothing", sink.setVideoFrozen(111, true))
+            sink.onVideoFrame(111, idr)
+            sink.onVideoFrame(MAIN, idr)
+            assertEquals(1L, received())
+            assertEquals("the main screen is not frozen", 1L, sink.liveVideoCounters()?.received)
+
+            sink.setVideoDiagnosticHandler(111) { if (it == "first frame rendered") resumed.countDown() }
+            sink.setVideoRecoveryHandler(111) { keyframe.countDown() }
+            assertTrue(sink.setVideoFrozen(111, false))
+            assertTrue(keyframe.await(5, TimeUnit.SECONDS))
+            sink.onVideoFrame(111, idr)
+            assertTrue(resumed.await(5, TimeUnit.SECONDS))
+        } finally {
+            sink.close()
+            assertTrue(sink.awaitVideoReleased(5_000))
+        }
+    }
+
     @Test fun withoutLowLatencyDecodingTheWorkerDrainsItsOwnOutput() {
         val sink = AndroidMediaSink(surface = null)
         try {

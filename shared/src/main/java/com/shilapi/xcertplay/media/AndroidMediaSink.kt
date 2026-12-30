@@ -250,6 +250,7 @@ class AndroidMediaSink(
     private val yieldHiddenMainVideo: Boolean = false,
 ) : MediaSink {
     @Volatile private var mainDetached = false
+    private val frozenVideo = HashSet<Int>() // guarded by videoOwnershipLock
     // Each downlink publishes its own reference; a mic must match that stream and sample rate.
     private val callEchoReferences = ConcurrentHashMap<AudioStreamId, EchoReference>()
     private val appContext = context?.applicationContext
@@ -499,6 +500,18 @@ class AndroidMediaSink(
     /** Running totals of the main screen's decoder for a live FPS counter; null while it has none. */
     fun liveVideoCounters(): LiveVideoCounters? = videoDecoders[MAIN_SCREEN_TYPE]?.liveCounters()
 
+    /**
+     * Holds stream [type]'s last picture on its surface without decoding new frames; mirrors keep running.
+     * Unfreezing restarts at a fresh keyframe, because the skipped frames broke the reference chain.
+     * Returns whether this changed anything.
+     */
+    fun setVideoFrozen(type: Int, frozen: Boolean): Boolean = synchronized(videoOwnershipLock) {
+        if (videoClosed) return false
+        val changed = if (frozen) frozenVideo.add(type) else frozenVideo.remove(type)
+        if (changed && !frozen) videoDecoders[type]?.resync()
+        changed
+    }
+
     fun refreshPicture(type: Int) {
         videoDecoders[type]?.refreshPicture()
     }
@@ -565,8 +578,8 @@ class AndroidMediaSink(
         if (type == MAIN_SCREEN_TYPE) mainVideoReceived = true
         synchronized(videoOwnershipLock) {
             if (videoClosed) return
-            // Keep receiving the stream and its configuration. Reattachment requests a fresh keyframe.
-            if (type != MAIN_SCREEN_TYPE || !mainDetached) {
+            // Keep receiving the stream and its configuration. Reattachment and unfreezing request a fresh keyframe.
+            if (type !in frozenVideo && (type != MAIN_SCREEN_TYPE || !mainDetached)) {
                 videoDecoder(type).submit(naluBytes, senderNanos, arrivalNanos)
             }
             mirrorDecoders(type).forEach { it.submit(naluBytes) }
@@ -1137,6 +1150,11 @@ private class VideoDecoder(
         queue.offer(VideoJob.RefreshPicture)
     }
 
+    /** Restarts at the next keyframe after frames were withheld from this decoder. */
+    fun resync() {
+        queue.offer(VideoJob.Resync)
+    }
+
     override fun close() {
         running = false
         thread.interrupt()
@@ -1172,7 +1190,7 @@ private class VideoDecoder(
                             lastKeyFrameRequestNs = System.nanoTime()
                             requestKeyFrame()
                         }
-                        is VideoJob.Resync -> recover("video queue overflow")
+                        is VideoJob.Resync -> recover("frames skipped")
                         null -> Unit
                     }
                     if (outputThread == null) decoder?.let(::drainOutput)

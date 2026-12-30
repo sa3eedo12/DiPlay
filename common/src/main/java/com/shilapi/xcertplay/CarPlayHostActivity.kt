@@ -855,6 +855,7 @@ open class CarPlayHostActivity : ComponentActivity() {
         override fun surfaceCreated(holder: SurfaceHolder) {
             if (isDestroyed || holder !== fallbackVideoView?.holder) return
             val surface = holder.surface
+            stopCameraWatch()
             videoSurfaceOwner.replace(surface, releaseOnDetach = false)
             appendLog("SurfaceView video surface created valid=${surface.isValid}")
             attachSurface(surface)
@@ -887,6 +888,32 @@ open class CarPlayHostActivity : ComponentActivity() {
             val confirmed = detaches.map { it.await() }.all { it }
             videoSurfaceOwner.clear(surface)
             appendLog("SurfaceView video surface destroyed detachConfirmed=$confirmed")
+            startCameraWatch()
+        }
+    }
+
+    private var cameraWatched = false
+
+    /** While BYD's 360° camera covers CarPlay, the dashboard map holds its last picture so the camera gets the CPU. */
+    private fun startCameraWatch() {
+        if (isDestroyed || cameraWatched || !CarHotspotSetup.isBydHeadUnit(this)) return
+        cameraWatched = true
+        com.shilapi.xcertplay.hud.BydCameraWatch.start(this) { camera ->
+            // A read posted before CarPlay came back must not freeze the map again.
+            mainHandler.post { if (cameraWatched) freezeDashboardMap(camera) }
+        }
+    }
+
+    private fun stopCameraWatch() {
+        if (!cameraWatched) return
+        cameraWatched = false
+        com.shilapi.xcertplay.hud.BydCameraWatch.stop()
+        freezeDashboardMap(false)
+    }
+
+    private fun freezeDashboardMap(frozen: Boolean) {
+        if (sink?.setVideoFrozen(SCREEN_TYPE_ALT, frozen) == true) {
+            appendLog("Dashboard map: ${if (frozen) "held for the 360 camera" else "live again"}")
         }
     }
 
@@ -2044,6 +2071,7 @@ open class CarPlayHostActivity : ComponentActivity() {
         pictureBinding = null
         removeVideoSurfaceProbe()
         fallbackVideoView?.holder?.removeCallback(fallbackSurfaceCallback)
+        stopCameraWatch()
         mainHandler.removeCallbacks(refreshTurnOverlay)
         mainHandler.removeCallbacks(clusterLaunchTick)
         mainHandler.removeCallbacks(requestDelayedAssignedSiri)
