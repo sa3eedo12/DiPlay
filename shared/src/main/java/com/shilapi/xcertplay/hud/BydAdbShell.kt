@@ -25,6 +25,10 @@ internal class BydAdbShell(private val tag: String) {
     /** Same as [run], with a larger bounded read window for a command that is slow to answer. */
     @Synchronized
     fun run(context: Context, command: String, readTimeoutMillis: Int?): String? {
+        BydVehicleReader.shared.run(command)?.let {
+            lastAccess = LocalAdb.Access.READY
+            return it
+        }
         val now = SystemClock.elapsedRealtime()
         if (now < retryAtMillis) return null
         val client = adb ?: LocalAdb(AdbKeys.load(context)).also { adb = it }
@@ -39,7 +43,9 @@ internal class BydAdbShell(private val tag: String) {
             return null
         }
         unavailableLogged = false
-        return if (readTimeoutMillis == null) client.shell(command) else client.shell(command, readTimeoutMillis)
+        val output = if (readTimeoutMillis == null) client.shell(command) else client.shell(command, readTimeoutMillis)
+        BydVehicleReader.shared.onShellRead(context, command, output)
+        return output
     }
 
     @Synchronized

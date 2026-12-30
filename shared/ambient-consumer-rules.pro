@@ -11,3 +11,6 @@
 -keep class com.shilapi.xcertplay.hud.BydClusterAdasThemeMain {
     public static void main(java.lang.String[]);
 }
+-keep class com.shilapi.xcertplay.hud.BydVehicleReaderTool {
+    public static void main(java.lang.String[]);
+}
