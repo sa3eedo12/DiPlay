@@ -957,8 +957,6 @@
     <string name="settings_cluster_speedometer_vertical">Hız göstergesi dikey konumu</string>
     <string name="settings_cluster_speedometer_size">Hız göstergesi boyutu</string>
     <string name="settings_cluster_speedometer_opacity">Hız göstergesi opaklığı</string>
-    <string name="settings_harman_fullscreen_experimental">Harman ana ünitesi tam ekran (deneysel)</string>
-    <string name="settings_harman_fullscreen_experimental_description">Desteklenen Harman ana ünitelerinde CarPlay\'in OEM yan panel alanını kaplamasına izin verin. CarPlay penceresi bir sonraki açılışında geçerli olur; diğer donanım yazılımları hatalı görüntülenebilir.</string>
     <string name="settings_hotspot_name_non_english">Çince veya diğer İngilizce olmayan karakterler içeren adlar CarPlay\'i “CarPlay hazırlanıyor…” ekranında bırakabilir: bazı ana üniteler bunları iPhone\'un bulamadığı bir biçimde yayınlar. Bu gerçekleşirse araç erişim noktasını İngilizce harf ve rakamlarla yeniden adlandırın.</string>
     <string name="settings_speech_without_low_rates">USB üzerinden daha net navigasyon sesi (deneysel)</string>
     <string name="settings_speech_without_low_rates_description">USB üzerinden iPhone navigasyon istemlerini ve Siri\'nin sesli yanıtlarını 8 kHz telefon kalitesinde ses olarak gönderebilir. Bu ayar o ses için 8 ve 16 kHz sunmayı durdurur, böylece iPhone daha yüksek bir oran seçer. İstemler sessiz kalırsa kapatın. Sonraki bağlantıda uygulanır.</string>

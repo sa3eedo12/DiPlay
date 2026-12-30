@@ -581,8 +581,6 @@ open class CarPlayHostActivity : ComponentActivity() {
         temporarySystemBarsVisible = false
         applyFullscreenMode()
     }
-    private var harmanFullscreenEnabled = false
-    private var harmanFullscreenApplied = false
     private var safeAreaDrawOutside = true
     private var mainDisplayDisableSafeArea = false
     private var blackCornerRadiusDp = 0
@@ -1034,7 +1032,6 @@ open class CarPlayHostActivity : ComponentActivity() {
         hideTopBar = AirPlayPersistence.loadHideTopBar(this)
         hideBottomBar = AirPlayPersistence.loadHideBottomBar(this)
         temporarySystemBarsEnabled = AirPlayPersistence.loadTemporarySystemBars(this)
-        harmanFullscreenEnabled = AirPlayPersistence.loadHarmanFullscreen(this)
         safeAreaDrawOutside = AirPlayPersistence.loadSafeAreaDrawOutside(this)
         mainDisplayDisableSafeArea = AirPlayPersistence.loadMainDisplayDisableSafeArea(this)
         blackCornerRadiusDp = AirPlayPersistence.loadBlackCornerRadiusDp(this)
@@ -1352,13 +1349,10 @@ open class CarPlayHostActivity : ComponentActivity() {
         if (!menuOpen) {
             val savedHideTopBar = AirPlayPersistence.loadHideTopBar(this)
             val savedHideBottomBar = AirPlayPersistence.loadHideBottomBar(this)
-            val savedHarmanFullscreen = AirPlayPersistence.loadHarmanFullscreen(this)
             systemBarsChanged = hideTopBar != savedHideTopBar ||
-                hideBottomBar != savedHideBottomBar ||
-                harmanFullscreenEnabled != savedHarmanFullscreen
+                hideBottomBar != savedHideBottomBar
             hideTopBar = savedHideTopBar
             hideBottomBar = savedHideBottomBar
-            harmanFullscreenEnabled = savedHarmanFullscreen
         }
         maybeStartCarPlay()
         applyFullscreenMode()
@@ -7110,22 +7104,11 @@ open class CarPlayHostActivity : ComponentActivity() {
 
     private fun applyFullscreenMode() {
         val multiWindow = isMultiWindowActive()
-        if (harmanFullscreenEnabled) {
-            WindowCompat.setDecorFitsSystemWindows(window, false)
-            // The OEM-specific bit must be written last: the standard insets controller does not preserve it.
-            HarmanFullscreenCompat.apply(window)
-            harmanFullscreenApplied = true
-            return
-        }
-        if (harmanFullscreenApplied) {
-            HarmanFullscreenCompat.clear(window)
-            harmanFullscreenApplied = false
-        }
         val hideTop = hideTopBar && !multiWindow
         val hideBottom = hideBottomBar && !multiWindow
         WindowCompat.setDecorFitsSystemWindows(window, !(hideTop && hideBottom))
         val controller = WindowInsetsControllerCompat(window, window.decorView)
-        val peek = temporarySystemBarsVisible && !multiWindow && !harmanFullscreenEnabled
+        val peek = temporarySystemBarsVisible && !multiWindow
         if (hideTop && !peek) {
             controller.hide(WindowInsetsCompat.Type.statusBars())
         } else {
@@ -7143,7 +7126,7 @@ open class CarPlayHostActivity : ComponentActivity() {
     /** Temporary reveal without persisting bar visibility or changing AirPlay's negotiated size. */
     private fun showTemporarySystemBars(): Boolean {
         if (!temporarySystemBarsEnabled || gestureFingerCount == 0 || menuOpen ||
-            harmanFullscreenEnabled || isMultiWindowActive() || (!hideTopBar && !hideBottomBar)) {
+            isMultiWindowActive() || (!hideTopBar && !hideBottomBar)) {
             return false
         }
         mainHandler.removeCallbacks(hideTemporarySystemBars)

@@ -975,8 +975,6 @@
     <string name="settings_cluster_speedometer_vertical">Posição vertical do velocímetro</string>
     <string name="settings_cluster_speedometer_size">Tamanho do velocímetro</string>
     <string name="settings_cluster_speedometer_opacity">Opacidade do velocímetro</string>
-    <string name="settings_harman_fullscreen_experimental">Tela cheia em central Harman (experimental)</string>
-    <string name="settings_harman_fullscreen_experimental_description">Deixa o CarPlay ocupar a área do painel lateral OEM em centrais Harman suportadas. Vale quando a janela do CarPlay abrir de novo; outros firmwares podem exibir incorretamente.</string>
     <string name="settings_carplay_same_task">Manter o CarPlay no cartão do launcher (experimental)</string>
     <string name="settings_carplay_same_task_description">Para launchers que mostram o DiPlay em um cartão ou janela picture-in-picture, como o desktop DiYou da BYD. O CarPlay abre na janela própria do DiPlay, como na 0.2.11 e anteriores, em vez de uma separada em tela cheia. Vale na próxima vez que o CarPlay abrir, sem desconectar.</string>
     <string name="settings_hotspot_name_non_english">Nomes com caracteres chineses ou outros não ingleses podem deixar o CarPlay em “Preparando o CarPlay…”: algumas centrais os transmitem em uma forma que o iPhone não encontra. Se isso acontecer, renomeie o hotspot do carro com letras e dígitos em inglês.</string>

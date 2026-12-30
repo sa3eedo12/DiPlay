@@ -992,8 +992,6 @@
     <string name="settings_cluster_speedometer_vertical">Position verticale du compteur de vitesse</string>
     <string name="settings_cluster_speedometer_size">Taille du compteur de vitesse</string>
     <string name="settings_cluster_speedometer_opacity">Opacité du compteur de vitesse</string>
-    <string name="settings_harman_fullscreen_experimental">Plein écran des autoradios Harman (expérimental)</string>
-    <string name="settings_harman_fullscreen_experimental_description">Laisse CarPlay occuper la zone du panneau latéral d’origine sur les autoradios Harman compatibles. S’applique à la prochaine ouverture de la fenêtre CarPlay ; d’autres firmwares peuvent mal s’afficher.</string>
     <string name="settings_carplay_same_task">Garder CarPlay dans la fiche du lanceur (expérimental)</string>
     <string name="settings_carplay_same_task_description">Pour les lanceurs qui affichent DiPlay dans une fiche ou une fenêtre en image dans l’image, comme le bureau DiYou de BYD. CarPlay s’ouvre dans la propre fenêtre de DiPlay, comme dans la version 0.2.11 et antérieures, au lieu d’une fenêtre plein écran séparée. S’applique à la prochaine ouverture de CarPlay, sans déconnexion.</string>
     <string name="settings_hotspot_name_non_english">Les noms contenant des caractères chinois ou d’autres caractères non anglais peuvent bloquer CarPlay sur « Préparation de CarPlay… » : certains autoradios les diffusent sous une forme que l’iPhone ne trouve pas. Dans ce cas, renommez le point d’accès de la voiture avec des lettres et chiffres anglais.</string>
