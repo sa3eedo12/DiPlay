@@ -2240,6 +2240,7 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
             card.addView(label(getString(R.string.settings_call_attenuation_description), 14, MUTED).apply {
                 setPadding(0, dp(SETTINGS_BLOCK_GAP_DP), 0, 0)
             })
+            callToneControls(card)
             musicBufferChoice(card, wireless = true)
             musicBufferChoice(card, wireless = false)
         }
@@ -7132,6 +7133,32 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
                     .setOnCancelListener { render() }
                     .show()
             }
+        }
+    }
+
+    /** Bass cut and limiter for the caller's voice; both reach a running call at once. */
+    private fun callToneControls(card: LinearLayout) {
+        fun save(tone: com.shilapi.xcertplay.media.CallToneSettings) {
+            AirPlayPersistence.saveCallTone(this, tone)
+            CarPlayBackgroundSession.snapshot()?.sink?.setCallTone(tone)
+        }
+        val title = getString(R.string.settings_call_bass)
+        fun value(db: Int) = getString(R.string.settings_navigation_attenuation_value, db)
+        val saved = AirPlayPersistence.loadCallTone(this).bassDb
+        val bass = overlaySliderRow(title, (com.shilapi.xcertplay.media.CallToneSettings.MIN_BASS_DB..
+            com.shilapi.xcertplay.media.CallToneSettings.MAX_BASS_DB).toList(), saved, ::value)
+        bass.slider.contentDescription = title + ": " + value(saved)
+        bass.onSave = { db ->
+            save(AirPlayPersistence.loadCallTone(this).copy(bassDb = db))
+            bass.slider.contentDescription = title + ": " + value(db)
+        }
+        card.addView(bass)
+        card.addView(label(getString(R.string.settings_call_bass_description), 14, MUTED).apply {
+            setPadding(0, dp(SETTINGS_BLOCK_GAP_DP), 0, 0)
+        })
+        toggle(card, getString(R.string.settings_call_limiter), getString(R.string.settings_call_limiter_description),
+            AirPlayPersistence.loadCallTone(this).limiter) {
+            save(AirPlayPersistence.loadCallTone(this).copy(limiter = it))
         }
     }
 

@@ -1030,6 +1030,10 @@
     <string name="settings_navigation_attenuation_description">Reduce CarPlay navigation guidance without changing music or call volume. Applies immediately; your head unit’s navigation volume still works.</string>
     <string name="settings_call_attenuation">Call voice level</string>
     <string name="settings_call_attenuation_description">Lowers the caller\'s voice in CarPlay calls without changing the car\'s call volume. Applies immediately, whichever output the call uses. Leave it at 0 dB unless your calls sound distorted or harsh. On one BYD Han (DiLink 3), calls sounded clean at about -12 to -16 dB in a listening test.</string>
+    <string name="settings_call_bass">Call bass</string>
+    <string name="settings_call_bass_description">Turns down only the low part of the caller\'s voice, for calls that sound boomy. Applies immediately. Too much makes voices sound thin.</string>
+    <string name="settings_call_limiter">Even out loud callers</string>
+    <string name="settings_call_limiter_description">Turns down only the loudest moments of a call, so you can set Call voice level closer to 0 dB and still hear quiet speech. Applies immediately.</string>
     <string name="settings_car_hotspot_control">Car hotspot</string>
     <string name="settings_auto_car_hotspot_system_description">Turns on the saved car hotspot when DiPlay opens and before a wireless connection. DiPlay needs Android\'s “Modify system settings” access; ADB is not required. To have the hotspot after a full restart, also turn on opening DiPlay after the car starts. The hotspot is not turned off automatically.</string>
     <string name="settings_write_settings_granted">“Modify system settings” access: allowed</string>

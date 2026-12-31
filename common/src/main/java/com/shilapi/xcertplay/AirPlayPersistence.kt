@@ -1,5 +1,6 @@
 package com.shilapi.xcertplay
 
+import com.shilapi.xcertplay.media.CallToneSettings
 import android.content.Context
 import android.content.SharedPreferences
 import android.os.Build
@@ -53,6 +54,8 @@ object AirPlayPersistence {
     private const val KEY_NAVIGATION_AUDIO_CHANNEL = "navigation_audio_channel"
     private const val KEY_NAVIGATION_AUDIO_ATTENUATION = "navigation_audio_attenuation_db"
     private const val KEY_CALL_AUDIO_ATTENUATION = "call_audio_attenuation_db"
+    private const val KEY_CALL_BASS = "call_bass_db"
+    private const val KEY_CALL_LIMITER = "call_limiter"
     private const val KEY_NAVIGATION_STREAM_TYPE = "navigation_stream_type"
     private const val KEY_WIRELESS_ENABLED = "wireless_enabled"
     private const val KEY_WIRELESS_HOTSPOT_MODE = "wireless_hotspot_mode"
@@ -354,6 +357,18 @@ object AirPlayPersistence {
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit()
             .putInt(KEY_CALL_AUDIO_ATTENUATION,
                 com.shilapi.xcertplay.media.NavigationAudioGain.clamp(db))
+            .apply()
+    }
+
+    fun loadCallTone(context: Context): CallToneSettings =
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).let {
+            CallToneSettings(CallToneSettings.clampBass(it.getInt(KEY_CALL_BASS, 0)), it.getBoolean(KEY_CALL_LIMITER, false))
+        }
+
+    fun saveCallTone(context: Context, tone: CallToneSettings) {
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit()
+            .putInt(KEY_CALL_BASS, CallToneSettings.clampBass(tone.bassDb))
+            .putBoolean(KEY_CALL_LIMITER, tone.limiter)
             .apply()
     }
 

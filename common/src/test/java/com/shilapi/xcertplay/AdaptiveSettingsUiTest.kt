@@ -26,6 +26,7 @@ import com.shilapi.xcertplay.host.R
 import com.shilapi.xcertplay.orchestration.WirelessHotspotMode
 import com.shilapi.xcertplay.orchestration.CarPlayController
 import com.shilapi.xcertplay.media.AndroidMediaSink
+import com.shilapi.xcertplay.media.CallToneSettings
 import java.time.Duration
 import java.nio.file.Files
 import java.nio.file.Paths
@@ -777,6 +778,10 @@ class AdaptiveSettingsUiTest {
         assertFalse(advanced.any { it.startsWith(text(R.string.settings_navigation_attenuation)) })
         assertTrue(audio.any { it.startsWith(text(R.string.settings_call_attenuation)) })
         assertFalse(advanced.any { it.startsWith(text(R.string.settings_call_attenuation)) })
+        for (title in listOf(R.string.settings_call_bass, R.string.settings_call_limiter)) {
+            assertTrue(audio.any { it.startsWith(text(title)) })
+            assertFalse(advanced.any { it.startsWith(text(title)) })
+        }
         assertTrue(audio.any { it.startsWith(text(R.string.settings_music_buffer_wireless)) })
         assertTrue(audio.any { it.startsWith(text(R.string.settings_music_buffer_wired)) })
         listOf(R.string.main_buffered_audio, R.string.settings_car_bluetooth_audio, R.string.efficient_video, R.string.smooth_video, R.string.settings_direct_video_output, R.string.settings_low_latency_decoder, R.string.call_echo_cancellation, R.string.call_voice_filter, R.string.settings_disable_media_key_audio_focus, R.string.contrib_audio_home_toggle_audio_focus).forEach {
@@ -873,6 +878,36 @@ class AdaptiveSettingsUiTest {
             assertFalse(PendingReconnect.isPending(session))
             assertEquals(0, disconnects)
             assertSame(session, CarPlayBackgroundSession.snapshot()?.controller)
+        } finally {
+            CarPlayBackgroundSession.clear()
+            PendingReconnect.clear()
+        }
+    }
+
+    @Test fun callBassAndLimiterStartOffAndReachAnActiveCallTogetherWithoutReconnect() {
+        val screen = openSettings()
+        val session = mock(CarPlayController::class.java)
+        val sink = mock(AndroidMediaSink::class.java)
+        CarPlayBackgroundSession.store(session, sink, 800, 480, Any(),
+            CarPlaySessionDisplay(800, 480, Surface.ROTATION_0, false, false, 800, 480)) { error("disconnected") }
+        CarPlayBackgroundSession.active = true
+        try {
+            PendingReconnect.clear()
+            ReflectionHelpers.setField(screen, "settingsCategory", SettingsCategory.AUDIO)
+            ReflectionHelpers.callInstanceMethod<Unit>(screen, "render")
+            assertEquals(CallToneSettings(), AirPlayPersistence.loadCallTone(context))
+            val slider = descendants(screen.window.decorView).filterIsInstance<SeekBar>()
+                .single { it.contentDescription?.startsWith(screen.getString(R.string.settings_call_bass)) == true }
+            val listener = SeekBar::class.java.getDeclaredField("mOnSeekBarChangeListener")
+                .apply { isAccessible = true }.get(slider) as SeekBar.OnSeekBarChangeListener
+            slider.progress = 6
+            listener.onProgressChanged(slider, 6, true)
+            verify(sink).setCallTone(CallToneSettings(bassDb = -6))
+            descendants(screen.window.decorView).filterIsInstance<android.widget.Switch>()
+                .single { it.contentDescription == screen.getString(R.string.settings_call_limiter) }.performClick()
+            verify(sink).setCallTone(CallToneSettings(bassDb = -6, limiter = true))
+            assertEquals(CallToneSettings(-6, true), AirPlayPersistence.loadCallTone(context))
+            assertFalse(PendingReconnect.isPending(session))
         } finally {
             CarPlayBackgroundSession.clear()
             PendingReconnect.clear()

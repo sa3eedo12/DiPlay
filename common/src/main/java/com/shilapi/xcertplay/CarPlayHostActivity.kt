@@ -5438,6 +5438,7 @@ open class CarPlayHostActivity : ComponentActivity() {
             navigationChannel = AirPlayPersistence.loadNavigationAudioChannel(this),
             navigationAttenuationDb = AirPlayPersistence.loadNavigationAudioAttenuationDb(this),
             callAttenuationDb = AirPlayPersistence.loadCallAudioAttenuationDb(this),
+            callTone = AirPlayPersistence.loadCallTone(this),
             context = this,
             navigationStreamType = navigationStreamType,
             onScreenStreamActiveChanged = { type, active ->

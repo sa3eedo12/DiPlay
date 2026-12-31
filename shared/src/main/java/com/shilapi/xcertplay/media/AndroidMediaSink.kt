@@ -212,6 +212,7 @@ class AndroidMediaSink(
     private val navigationChannel: Int = 0,
     navigationAttenuationDb: Int = 0,
     callAttenuationDb: Int = 0,
+    callTone: CallToneSettings = CallToneSettings(),
     context: Context? = null,
     private val navigationStreamType: Int = AudioChannelMapper.DEFAULT_NAVIGATION_STREAM_TYPE,
     onScreenStreamActiveChanged: ((Int, Boolean) -> Unit)? = null,
@@ -321,6 +322,14 @@ class AndroidMediaSink(
     fun setCallAttenuationDb(db: Int) {
         callAttenuationDb = NavigationAudioGain.clamp(db)
         audioRenderers.values.forEach { it.setCallAttenuationDb(callAttenuationDb) }
+    }
+
+    @Volatile private var callTone = callTone
+
+    /** Apply the saved bass cut and limiter to calls already playing, without reconnecting CarPlay. */
+    fun setCallTone(settings: CallToneSettings) {
+        callTone = settings
+        audioRenderers.values.forEach { it.callTone = settings }
     }
     private val microphoneUplinks = ConcurrentHashMap<AudioStreamId, MicrophoneUplink>()
     private val audioModeLock = Any()
@@ -835,11 +844,13 @@ class AndroidMediaSink(
             it.readMusicVolume = ::readMusicVolume
             it.setNavigationAttenuationDb(navigationAttenuationDb)
             it.setCallAttenuationDb(callAttenuationDb)
+            it.callTone = callTone
             if (format.audioType == TELEPHONY_AUDIO_TYPE) it.onRoutedToEarpiece = { moveCallToLoudspeaker(id) }
             audioRenderers[id] = it
             // Cover a Settings change made while this renderer was being prepared.
             it.setNavigationAttenuationDb(navigationAttenuationDb)
             it.setCallAttenuationDb(callAttenuationDb)
+            it.callTone = callTone
         }
     }
 
@@ -1912,6 +1923,9 @@ private class AudioRenderer(
     private var appliedNavigationAttenuationDb: Int? = null
     @Volatile private var callAttenuationDb = 0
     private var appliedCallAttenuationDb: Int? = null
+    @Volatile var callTone = CallToneSettings()
+    private var appliedCallTone = CallToneSettings()
+    private val callVoiceTone = if (format.audioType == "telephony" && format.sampleRate > 0) CallVoiceTone(format.sampleRate, pcmChannels) else null
     private var pcm = ByteArray(64 * 1024)
     private var playbackStarted = false
     private var prebufferBytes = 0
@@ -2319,9 +2333,14 @@ private class AudioRenderer(
         callAttenuationDb = NavigationAudioGain.clamp(db)
     }
 
-    /** Worker-thread only. Reports each call level change once, when it reaches this call. */
+    /** Worker-thread only. Reports each call level or tone change once, when it reaches this call. */
     private fun applyCallAttenuation() {
         if (format.audioType != "telephony") return
+        val tone = callTone
+        if (tone != appliedCallTone) {
+            appliedCallTone = tone
+            runCatching { report("Audio: call tone bass=" + tone.bassDb + "dB limiter=" + tone.limiter + " applied=true") }
+        }
         val requestedDb = callAttenuationDb
         if (requestedDb == 0 && appliedCallAttenuationDb == null) return
         if (appliedCallAttenuationDb == requestedDb) return
@@ -2329,10 +2348,10 @@ private class AudioRenderer(
         runCatching { report("Audio: call attenuation=" + requestedDb + "dB channel=" + mappedChannel + " applied=true") }
     }
 
-    /** Lowers a call in the PCM itself, whichever output it plays on; other streams and 0 dB pass through untouched. */
+    /** Shapes and lowers a call in the PCM itself, whichever output it plays on; other streams and the defaults pass through untouched. */
     private fun attenuateCall(data: ByteArray, offset: Int, length: Int) {
-        if (format.audioType != "telephony") return
-        NavigationAudioGain.scalePcm16(data, offset, length, callAttenuationDb)
+        val tone = callTone
+        callVoiceTone?.process(data, offset, length, tone.bassDb, callAttenuationDb, tone.limiter)
     }
 
     private fun audioAttributesFor(

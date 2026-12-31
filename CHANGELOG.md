@@ -1,5 +1,6 @@
 # Unreleased
 
+- Add **Call bass** and **Even out loud callers** under Settings → Audio, both off by default. They turn down the low part of the caller's voice and the loudest moments of a call, and apply during a call.
 - Read the BYD car's speed, gear, battery, tyres and cluster mode through one long-running helper instead of starting new processes for every reading. If the helper is unavailable, DiPlay reads them as before.
 - Support BYD DiLink head units only: remove Geely, Lynk & Co, ECARX, FCE/Coagent and Harman features, Android TV detection, the Android Automotive app and x86 libraries. Settings and backups for every other feature stay valid.
 - Cut the test APK from 26.1 MB to about 14 MB, mostly by removing Jetpack Compose, which one unreachable screen used.

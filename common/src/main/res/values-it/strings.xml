@@ -984,6 +984,10 @@
     <string name="settings_navigation_attenuation_description">Riduce le indicazioni di navigazione di CarPlay senza cambiare il volume di musica o chiamate. Si applica subito; il volume di navigazione della head unit continua a funzionare.</string>
     <string name="settings_call_attenuation">Livello della voce nelle chiamate</string>
     <string name="settings_call_attenuation_description">Abbassa la voce di chi chiama nelle chiamate CarPlay senza cambiare il volume delle chiamate dell’auto. Si applica subito, qualunque sia l’uscita usata dalla chiamata. Lascialo a 0 dB a meno che le tue chiamate suonino disturbate o poco chiare. Su una BYD Han (DiLink 3), la chiamata suonava chiara con circa -12/-16 dB in un test d’ascolto.</string>
+    <string name="settings_call_bass">Bassi nelle chiamate</string>
+    <string name="settings_call_bass_description">Abbassa solo la parte grave della voce di chi chiama, per le chiamate che rimbombano. Si applica subito. Se esageri, le voci suonano sottili.</string>
+    <string name="settings_call_limiter">Attenua le voci troppo forti</string>
+    <string name="settings_call_limiter_description">Abbassa solo i momenti più forti di una chiamata, così puoi impostare Livello della voce nelle chiamate più vicino a 0 dB e sentire comunque chi parla piano. Si applica subito.</string>
     <string name="settings_car_hotspot_control">Hotspot dell’auto</string>
     <string name="settings_auto_car_hotspot_system_description">Accende l’hotspot dell’auto salvato quando DiPlay si apre e prima di una connessione wireless. DiPlay richiede l’accesso “Modifica impostazioni di sistema” di Android; ADB non è necessario. Per avere l’hotspot dopo un riavvio completo, attiva anche l’apertura di DiPlay dopo l’avvio dell’auto. L’hotspot non viene spento automaticamente.</string>
     <string name="settings_car_hotspot_config_title">Importa i dati dell’hotspot dell’auto (sperimentale)</string>
