@@ -23,7 +23,6 @@ internal object DiagnosticSettingsReport {
     fun callSettings(context: Context): String =
         "Call settings: call_echo_cancellation=${AirPlayPersistence.loadCallEchoCancellation(context)} " +
             "phone_audio_route=${BydOutputSettings.phoneAudioRoute(context)} " +
-            "call_speakerphone=${AirPlayPersistence.loadCallSpeakerphone(context)} " +
             "call_media_output=${AirPlayPersistence.loadCallMediaOutput(context)} " +
             "hide_byd_call_popup=${AirPlayPersistence.loadHideBydCallPopup(context)} " +
             "bt_suspend_during_carplay=${AirPlayPersistence.loadBtSuspendDuringCarplay(context)} " +

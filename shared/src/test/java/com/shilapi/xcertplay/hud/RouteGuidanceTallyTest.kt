@@ -48,6 +48,15 @@ class RouteGuidanceTallyTest {
         assertNull(RouteGuidanceTally.sourceLabel(" \u0000 "))
     }
 
+    @Test fun aTruncatedUpdateIsCountedButItsSourceIsNotRead() {
+        val tally = RouteGuidanceTally()
+        tally.accept(update, text(0x13, "Maps") + byteArrayOf(0, 9, 0))
+        assertEquals(
+            "Route guidance this session: 0x5201=1 0x5202=0 source=none navigation_enabled=true receivers=none",
+            tally.finish(navigationOutput = true, receivers = emptyList()),
+        )
+    }
+
     private fun text(id: Int, value: String) = tlv(id, value.toByteArray(Charsets.UTF_8) + 0)
 
     private fun tlv(id: Int, value: ByteArray): ByteArray = ByteArrayOutputStream().apply {

@@ -19,7 +19,7 @@ import org.robolectric.shadows.ShadowBuild
 import org.robolectric.util.ReflectionHelpers
 
 /**
- * #1327: a Geely head unit with the DiLink 4 ADB switch saved on asked its iPhone for a 1920x720 cluster
+ * #1327: a head unit that is not BYD with the DiLink 4 ADB switch saved on asked its iPhone for a 1920x720 cluster
  * stream that no display showed, and a BYD unit whose probes never find a projection display did the same.
  */
 @RunWith(RobolectricTestRunner::class)

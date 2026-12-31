@@ -225,8 +225,6 @@ class AndroidMediaSink(
     private val callEchoCancellation: Boolean = false,
     /** Cut the bass that head units add when they play a call as music. */
     private val callVoiceFilter: Boolean = false,
-    /** Read at each call: a phone or tablet used as the head unit plays calls on its loudspeaker (#701). */
-    private val callSpeakerphone: () -> Boolean = { false },
     /** Read at each call: play calls like music on a head unit whose call path is silent ([callPlaysAsMedia]). */
     private val callMediaOutput: () -> Boolean = { false },
     /**
@@ -680,16 +678,13 @@ class AndroidMediaSink(
             manager.mode = AudioManager.MODE_IN_COMMUNICATION
             communicationModeStream = id
             earpieceFallbackTried = false
-            val speakerRequested = runCatching(callSpeakerphone).getOrDefault(false)
-            if (speakerRequested) callSpeaker = CallSpeaker.on(manager)
             Log.i("xcertplay-usb", "audio mode $before -> ${manager.mode} for telephony stream=$id")
             // The report, not just logcat: a head unit left in the voice path plays no media,
             // and that cannot be diagnosed from a car without adb. A failing report must not
             // disturb the mode, so it is the last thing done and it cannot throw out of here.
             runCatching {
                 onAudioDiagnostic("Audio: mode entered communication from=$before" +
-                    " now=${manager.mode} stream=$id" +
-                    if (speakerRequested) " loudspeaker=${callSpeaker != null}" else "")
+                    " now=${manager.mode} stream=$id")
             }
         }
     }
@@ -698,7 +693,7 @@ class AndroidMediaSink(
      * A head unit built on a phone chip plays communication audio on an earpiece, which nobody hears in a car: the
      * Podofo SM4250 in #782 routed a whole call there (`routeType=1`), and the navigation prompts during it. BYD
      * head units route calls to the loudspeaker (`routeType=2`) and never get here. Once a call's track is routed
-     * to the earpiece, the call moves to the loudspeaker as **Calls on the loudspeaker** would, once per call.
+     * to the earpiece, the call moves to the loudspeaker, once per call.
      */
     private fun moveCallToLoudspeaker(id: AudioStreamId) {
         val manager = audioManager ?: return

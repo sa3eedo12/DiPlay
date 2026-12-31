@@ -7,7 +7,7 @@ for the instrument-cluster stream. Other firmware has not been vehicle-tested.
 ## Setup
 
 1. Enable the car's native cluster-map/projection mode.
-2. In DiPlay settings, enable **DiLink 4 cluster video via ADB (experimental)**.
+2. In DiPlay settings, set **DiLink 4 cluster route (experimental)** to **ADB cluster video**.
 3. Tap **Authorize ADB / retry cluster routing** and approve the car's debugging
    prompt. Local ADB must be available; background retries never request approval.
 4. Connect or reconnect the iPhone and open Apple Maps. The main CarPlay display

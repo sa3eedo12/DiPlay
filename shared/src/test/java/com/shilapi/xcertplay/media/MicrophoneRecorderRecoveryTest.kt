@@ -218,18 +218,6 @@ class MicrophoneRecorderRecoveryTest {
         assertTrue(built.all { it.released })
     }
 
-    @Test fun aGeelyCallKeepsVoiceCommunication() {
-        start(behaviour = { index ->
-            if (index == 0) Behaviour(starts = { attempt -> attempt == 1 }, reads = { AudioRecord.ERROR_INVALID_OPERATION })
-            else Behaviour(starts = { false })
-        }, geely = true)
-
-        awaitTrue { diagnostics.any { it.startsWith("Microphone: capture stopped") } }
-
-        assertTrue(built.all { it.source == COMMUNICATION })
-        assertTrue(diagnostics.none { it.startsWith("Microphone: source fallback") })
-    }
-
     @Test fun siriNeverChangesSourceWhenItsRecorderFails() {
         start(behaviour = { Behaviour(starts = { false }) }, type = "speechrecognition")
 
@@ -260,7 +248,6 @@ class MicrophoneRecorderRecoveryTest {
         behaviour: (Int) -> Behaviour,
         telephony: Boolean = true,
         type: String = if (telephony) "telephony" else "other",
-        geely: Boolean = false,
         backoff: List<Long> = BACKOFF,
         carPhoneState: Boolean = false,
         rejects: (Int) -> Boolean = { false },
@@ -281,7 +268,6 @@ class MicrophoneRecorderRecoveryTest {
             onDiagnostic = diagnostics::add,
             recorderFactory = factory,
             rebuildBackoffMillis = backoff,
-            geelyHeadUnit = { geely },
             carPhoneState = { carPhoneState },
         )
         uplink = next

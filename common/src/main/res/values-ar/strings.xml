@@ -15,7 +15,6 @@
     <string name="wifi_direct_channel_description">يختار الوضع التلقائي القناة نيابةً عنك. تعتمد القنوات اليدوية على ما تدعمه سيارتك. تُطبَّق التغييرات عند اتصال Wi-Fi Direct التالي.</string>
     <string name="settings_wifi_direct_auto_band">تلقائي · %1$s</string>
     <string name="settings_wifi_direct_band_note">يُبقي «تلقائي · 5 GHz» و«تلقائي · 2.4 GHz» اتصال Wi-Fi Direct ضمن ذلك النطاق ويتركان للسيارة اختيار القناة. إذا تعذّر على السيارة استخدام ذلك النطاق، يتوقف الاتصال مع رسالة بدلاً من تبديل النطاق.</string>
-    <string name="built_in_car_hotspot">نقطة اتصال السيارة المدمجة</string>
     <string name="settings_built_in_car_hotspot_recommended">نقطة اتصال السيارة المدمجة (موصى بها)</string>
     <string name="hotspot_hint_manual">نقطة اتصال السيارة المدمجة · أبقِ نقطة الاتصال والبلوتوث وواي فاي iPhone مُفعّلة.</string>
     <string name="hotspot_hint_local">افتح إعداد الاتصال لحفظ بيانات نقطة اتصال السيارة المدمجة.</string>
@@ -83,7 +82,6 @@
     <string name="msg_car_hotspot_off">نقطة اتصال السيارة «%1$s» مُغلقة. شغّلها في إعدادات السيارة قبل الاتصال.</string>
     <string name="home_public_preview">معاينة عامة\u0020·\u0020%1$s</string>
     <string name="choose_iphone_prefix">اختر iPhone ·\u0020</string>
-    <string name="audio_saved_value">تم الحفظ: %1$d</string>
     <string name="about_public_preview_prefix">معاينة عامة\u0020·\u0020%1$s</string>
     <string name="msg_car_hotspot_connect">يتصل DiPlay عبر نقطة اتصال السيارة «%1$s». شغّلها في إعدادات السيارة ثم اتصل.</string>
     <string name="edit_saved_hotspot_prefix">تعديل نقطة الاتصال المحفوظة ·\u0020</string>
@@ -160,7 +158,6 @@
     <string name="choose_iphone">اختر iPhone</string>
     <string name="choose_location">اختر الموضع</string>
     <string name="choose_save_location">اختر موضع الحفظ</string>
-    <string name="choose_where_to_save_your_report">اختر مكان حفظ التقرير. إذا لم يتوفر منتقي ملفات، يحفظه DiPlay داخل التطبيق.\u0020</string>
     <string name="choose_your_iphone">اختر iPhone الخاص بك</string>
     <string name="close">إغلاق</string>
     <string name="cluster_map_size">حجم خريطة لوحة العدادات</string>
@@ -188,7 +185,6 @@
     <string name="could_not_start_carplay_return_to_diplay_and_check_app_per">تعذّر بدء CarPlay. عد إلى DiPlay وتحقق من أذونات التطبيق.</string>
     <string name="debug_logs">سجلات تصحيح</string>
     <string name="default_icon">الأيقونة الافتراضية</string>
-    <string name="default_placeholder_icon">أيقونة بديلة افتراضية</string>
     <string name="diagnostic_report_saved">تم حفظ تقرير التشخيص</string>
     <string name="diagnostics">التشخيص</string>
     <string name="discard_changes_and_exit_settings">تجاهل التغييرات والخروج من الإعدادات</string>
@@ -218,12 +214,10 @@
     <string name="handshake_resolution_waiting_for_display">دقة المصافحة: بانتظار العرض</string>
     <string name="hevc_h_265_video_transport">نقل فيديو HEVC H.265</string>
     <string name="hevc_software_decoder">مفكّك HEVC البرمجي</string>
-    <string name="hide_bottom_bar">إخفاء الشريط السفلي</string>
     <string name="hide_keyboard">إخفاء لوحة المفاتيح</string>
     <string name="hide_the_car_s_system_bars_while_carplay_is_open">إخفاء شريط النظام المحدد في DiPlay وCarPlay.</string>
     <string name="hide_the_navigation_bar">إخفاء شريط التنقل</string>
     <string name="hide_the_status_bar">إخفاء شريط الحالة</string>
-    <string name="hide_top_bar">إخفاء الشريط العلوي</string>
     <string name="hotspot_name">اسم نقطة الاتصال</string>
     <string name="hotspot_password">كلمة مرور نقطة الاتصال</string>
     <string name="hotspot_password_contains_u_0000">كلمة مرور نقطة الاتصال تحتوي على U+0000</string>
@@ -237,7 +231,6 @@
     <string name="i2c_device_path_contains_u_0000">مسار جهاز I2C يحتوي على U+0000</string>
     <string name="i2c_device_path_is_required">مسار جهاز I2C مطلوب</string>
     <string name="image_is_not_ready">الصورة غير جاهزة</string>
-    <string name="in_carplay_swipe_down_with_three_fingers_to_open_diplay_se">في CarPlay، اسحب لأسفل بثلاثة أصابع لفتح إعدادات DiPlay.</string>
     <string name="instrument_contrast">تباين لوحة العدادات</string>
     <string name="instrument_theme">سمة لوحة العدادات</string>
     <string name="keep_bluetooth_and_wi_fi_on_your_iphone_pair_with_the_car">أبقِ البلوتوث وواي فاي مُفعّلين على iPhone. اقرن الهاتف مع بلوتوث السيارة، ثم اختر iPhone هنا. اسمح بـ«الأجهزة القريبة» عند الطلب.</string>
@@ -258,7 +251,6 @@
     <string name="mfi_authentication_ready">مصادقة MFi جاهزة</string>
     <string name="mfi_certificate_signing_target">شهادة MFi وهدف التوقيع</string>
     <string name="model">الطراز</string>
-    <string name="resolution_native">أصلي</string>
     <string name="navigation_on_hud_and_instrument_cluster">الملاحة على شاشة العرض الأمامية ولوحة العدادات</string>
     <string name="navigation_stream_type">نوع بث الملاحة</string>
     <string name="nearby_devices">الأجهزة القريبة</string>
@@ -307,7 +299,6 @@
     <string name="remote_token_contains_u_0000">الرمز البعيد يحتوي على U+0000</string>
     <string name="report_android_location_to_the_iphone">إرسال موقع Android إلى iPhone</string>
     <string name="report_location_to_iphone">إرسال الموقع إلى iPhone</string>
-    <string name="report_saved_open_it_from_your_file_manager_to_share_it">تم حفظ التقرير. افتحه من مدير الملفات لمشاركته.</string>
     <string name="reports_save_to_downloads_diplay">تُحفظ التقارير في Downloads/DiPlay.\u0020</string>
     <string name="requesting_iphone_usb_permission">جارٍ طلب إذن USB لـ iPhone</string>
     <string name="requesting_mfi_usb_permission">جارٍ طلب إذن USB لـ MFi</string>
@@ -334,8 +325,6 @@
     <string name="settings_music_buffer_wireless">ذاكرة الموسيقى (لاسلكي)</string>
     <string name="settings_music_buffer_wired">ذاكرة الموسيقى (كابل USB)</string>
     <string name="s_60_fps_smoother_motion">60 إطاراً/ث · حركة أكثر سلاسة</string>
-    <string name="s_60_lightest_load" formatted="false">60% · أخف حمل</string>
-    <string name="s_80_lighter_load" formatted="false">80% · حمل أخف</string>
     <string name="safe_area">المنطقة الآمنة</string>
     <string name="safe_area_waiting_for_activity_size">المنطقة الآمنة: بانتظار حجم النشاط</string>
     <string name="save">حفظ</string>
@@ -367,13 +356,10 @@
     <string name="starting_airplay_service">جارٍ بدء خدمة AirPlay</string>
     <string name="starting_wireless_hotspot">جارٍ بدء نقطة الاتصال اللاسلكية</string>
     <string name="still_waiting_for_usage_access_check_that_the_command_ran">ما زال بانتظار إذن الوصول للاستخدام. تحقق من نجاح تنفيذ الأمر لهذه السيارة ثم حاول مجدداً.</string>
-    <string name="tap_a_number_to_test_14_driver_speaker_on_byd">اضغط رقماً للاختبار. 14 = مكبر صوت السائق في BYD.</string>
     <string name="the_head_unit_couldn_t_start_carplay_wi_fi_check_wi_fi_and">تعذّر على وحدة القيادة بدء واي فاي CarPlay. تحقق من واي فاي وأغلق تطبيقات العرض الأخرى. إعادة المحاولة…</string>
     <string name="this_ends_the_existing_wi_fi_direct_connection_including_o">ينهي هذا اتصال Wi-Fi Direct القائم، بما في ذلك ما تركه إعادة التثبيت. أغلق تطبيقات العرض الأخرى أولاً. يبقى واي فاي الإنترنت لسيارتك مُفعّلاً.</string>
     <string name="this_head_unit_cannot_use_the_smaller_size_at_this_resolut">لا تستطيع وحدة القيادة هذه استخدام الحجم الأصغر عند هذه الدقة. سيُستخدم الافتراضي.</string>
-    <string name="this_head_unit_could_not_open_a_save_location_please_try_s">تعذّر على وحدة القيادة هذه فتح موضع حفظ. يرجى محاولة الحفظ في Downloads مجدداً.</string>
     <string name="this_head_unit_does_not_support_wi_fi_direct">لا تدعم وحدة القيادة هذه Wi-Fi Direct.</string>
-    <string name="this_head_unit_has_no_available_file_picker_to_save_the_re">لا تملك وحدة القيادة هذه منتقي ملفات لحفظ التقرير.</string>
     <string name="this_head_unit_may_not_support_wireless_carplay_try_a_usb">قد لا تدعم وحدة القيادة هذه CarPlay اللاسلكي. جرّب اتصال USB.</string>
     <string name="token_optional">الرمز (اختياري)</string>
     <string name="transport_error_reconnecting">خطأ في النقل؛ إعادة الاتصال</string>
@@ -391,7 +377,6 @@
     <string name="use_hevc_leave_off_for_the_widest_head_unit_compatibility">استخدم HEVC. أطفئه لأقصى توافقية مع وحدات القيادة.</string>
     <string name="use_software_hevc_decoder">استخدام مفكّك HEVC البرمجي</string>
     <string name="use_usage_content_type_routing_instead_of_stream_type">استخدام توجيه نوع المحتوى/الاستخدام بدلاً من نوع البث</string>
-    <string name="use_your_last_connection_type_and_selected_iphone">استخدم نوع اتصالك الأخير وiPhone المحدد.</string>
     <string name="vpn_authorization_adb_unusable">لا يمكن لوحدة السيارة فتح شاشة تفويض VPN، ولا يستطيع DiPlay استخدام ADB عبر الشبكة في الوحدة للسماح بـ VPN بنفسه.</string>
     <string name="vpn_authorization_adb_not_approved">لا يمكن لوحدة السيارة فتح شاشة تفويض VPN، ولم يوافق ADB في الوحدة على DiPlay بعد، لذلك لا يستطيع DiPlay السماح بـ VPN بنفسه.</string>
     <string name="vpn_authorization_adb_did_not_allow">لا يمكن لوحدة السيارة فتح شاشة تفويض VPN، ولم ينجح السماح بـ VPN عبر ADB في الوحدة.</string>
@@ -464,8 +449,6 @@
     <string name="adb_checking_may_ask">جارٍ التحقق من الوصول عبر ADB… إذا طلبت السيارة، فاسمح لـ DiPlay وحدّد «السماح دائمًا».</string>
     <string name="adb_check_failed">فشل التحقق من ADB. حاول مرة أخرى.</string>
     <string name="adb_access_ready">الوصول عبر ADB جاهز.</string>
-    <string name="adb_dashboard_sends_map">لوحة العدادات: %1$s، لذا يرسل iPhone الخريطة.</string>
-    <string name="adb_dashboard_does_not_send_map">لوحة العدادات: %1$s، لذا لا يرسل iPhone الخريطة.</string>
     <string name="adb_not_approved">لم تتم الموافقة على DiPlay بعد. اضغط «التحقق من الوصول عبر ADB» ثم اسمح لـ DiPlay على شاشة السيارة.</string>
     <string name="adb_off">ADB عبر الشبكة متوقف. شغّله من خيارات المطوّر في وحدة القيادة.</string>
     <string name="adb_network_not_answering">تصحيح أخطاء USB مفعّل، لكن ADB عبر الشبكة لا يستجيب. شغّل ADB عبر الشبكة من خيارات المطوّر في وحدة القيادة. إذا كان مشغّلًا بالفعل، فأوقفه ثم شغّله من جديد. إذا لم يكن هذا الخيار موجودًا، فنفّذ الأمر “adb tcpip 5555” من كمبيوتر متصل عبر USB، وكرّره بعد كل إعادة تشغيل لوحدة القيادة.</string>
@@ -474,7 +457,6 @@
     <string name="navi_mode_turn_on_by_navi">التشغيل عند الملاحة</string>
     <string name="navi_mode_small">عرض الملاحة المصغّر</string>
     <string name="navi_mode_full">عرض الملاحة الكامل</string>
-    <string name="navi_mode_unknown">وضع غير معروف</string>
     <string name="car_battery_for_the_iphone">بطارية السيارة لـ iPhone</string>
     <string name="car_battery_for_the_iphone_description">يُخبر DiPlay جهاز iPhone بشحن السيارة ومداها، فتنبّه «خرائط Apple» عند انخفاض الشحن وتقترح محطات شحن على الطريق. لا يُبلَّغ iPhone بأن السيارة كهربائية إلا عندما يستطيع DiPlay قراءة البطارية. يعيد الاتصال بـ CarPlay. يتطلب ADB عبر الشبكة على وحدة القيادة.</string>
     <string name="charging_connectors">منافذ الشحن</string>
@@ -519,7 +501,6 @@
     <string name="vehicle_field_gear">وضع ناقل الحركة</string>
     <string name="vehicle_field_battery">حالة البطارية</string>
     <string name="vehicle_field_charging">حالة الشحن</string>
-    <string name="adb_battery_reconnect">إذا اتصل CarPlay قبل أن تصبح بيانات البطارية جاهزة، استخدم «تطبيق وإعادة الاتصال» لتفعيل إرسال بيانات البطارية.</string>
     <string name="wheel_speed_for_tunnels">سرعة العجلات في الأنفاق</string>
     <string name="wheel_speed_for_tunnels_description">عند تشغيل «إرسال الموقع إلى iPhone»، يرسل DiPlay أيضًا سرعة عجلات السيارة وناقل الحركة، لتواصل «خرائط Apple» تحريك موقعك في الأنفاق ومواقف السيارات. يعيد الاتصال بـ CarPlay. يتطلب ADB عبر الشبكة على وحدة القيادة.</string>
     <string name="video_while_parked">الفيديو أثناء التوقف</string>
@@ -555,8 +536,6 @@
     <string name="center_map_follows_dashboard_description">تشغيل: بطاقة الشاشة الرئيسية تعكس خريطة لوحة العدادات. إيقاف: تُخفى البطاقة وتبقى الخريطة على لوحة العدادات فقط.</string>
     <string name="center_map_overlay_allowed">الظهور فوق التطبيقات الأخرى: مسموح</string>
     <string name="center_map_overlay_missing">الظهور فوق التطبيقات الأخرى: غير مسموح. اسمح به من إعدادات التطبيق أو عبر ADB: adb shell appops set %1$s SYSTEM_ALERT_WINDOW allow</string>
-    <string name="center_map_usage_allowed">الوصول إلى بيانات الاستخدام: مسموح، تظهر البطاقة على الشاشة الرئيسية فقط</string>
-    <string name="center_map_usage_missing">الوصول إلى بيانات الاستخدام: غير مسموح، لذلك تظهر البطاقة فوق كل التطبيقات. عبر ADB: adb shell appops set %1$s GET_USAGE_STATS allow</string>
     <string name="center_map_no_permission_screen">لا توجد في وحدة القيادة شاشة إعدادات لهذا الإذن. اسمح به عبر ADB.</string>
     <string name="launcher_map_sharing">مشاركة الخريطة المباشرة مع المشغّلات الأخرى</string>
     <string name="launcher_map_sharing_description">يمكن للمشغّلات التي تدعم DiPlay عرض خريطة لوحة العدادات المباشرة داخل شاشتها الرئيسية. معطّل افتراضيًا، لأن أي تطبيق على وحدة القيادة يمكنه عندها طلب الخريطة. راجع docs/LAUNCHER_INTEGRATION.md.</string>
@@ -570,9 +549,6 @@
     <string name="turn_card_info_km">%1$.1f كم</string>
     <string name="turn_card_overlay_horizontal">بطاقة الانعطاف المخصصة · يسار / يمين</string>
     <string name="turn_card_overlay_vertical">بطاقة الانعطاف المخصصة · أعلى / أسفل</string>
-    <string name="turn_card_overlay_small">صغير</string>
-    <string name="turn_card_overlay_medium">متوسط</string>
-    <string name="turn_card_overlay_large">كبير</string>
     <string name="reset_turn_card_overlay">إعادة موضع البطاقة المخصصة</string>
     <string name="turn_card_overlay_note">ترسم DiPlay هذه البطاقة فوق الخريطة وتُحرَّك بخطوات 2٪. بطاقة iOS الزجاجية لا يمكن تحريكها وحدها. التغييرات فورية، والبطاقة تبقى أثناء السير مباشرة.</string>
     <string name="turn_card_now">الآن</string>
@@ -706,7 +682,6 @@
     <string name="call_echo_cancellation_description">يحاول تقليل صدى السماعات المرسل إلى الطرف الآخر أثناء مكالمات CarPlay. تعتمد النتيجة على وحدة السيارة. يُطبَّق عند الاتصال التالي بـ CarPlay.</string>
     <string name="call_voice_filter">أصوات مكالمات أوضح (تجريبي)</string>
     <string name="call_voice_filter_description">يخفض الجهير في صوت مكالمات CarPlay. قد يغيّر صوت المتحدثين. يُطبَّق عند الاتصال التالي بـ CarPlay.</string>
-    <string name="phone_audio_route">صوت الهاتف في السيارة لمكالمات CarPlay (تجريبي)</string>
     <string name="phone_audio_route_description">يُبقي مكالمة Telecom مفتوحة أثناء مكالمات CarPlay ليتحول صوت السيارة إلى وضع الهاتف وتعمل خاصية إلغاء الصدى الخاصة بها. لا يعمل مُلغي الصدى في DiPlay في هذه المكالمات. قد يخرج صوتك أعلى أو مشوّهاً. متوقف افتراضياً، ويُطبَّق في المكالمة التالية.</string>
     <string name="phone_audio_route_apps">صوت الهاتف في السيارة لمكالمات VoIP في التطبيقات الأخرى (تجريبي)</string>
     <string name="phone_audio_route_apps_description">يفعل الشيء نفسه أثناء مكالمة صوتية أو مرئية في تطبيق آخر مثل WhatsApp أو Telegram أو Zoom. لا تتأثر الرسائل الصوتية والتسجيلات العادية لأن السيارة تكتم الميكروفون العادي في هذا الوضع. يتطلب تشغيل DiPlay، لذا يفعّل أيضاً خدمة إمكانية الوصول لأزرار المقود. متوقف افتراضياً.</string>
@@ -899,8 +874,6 @@
     <string name="settings_cluster_speedometer_vertical">الموضع العمودي لعداد السرعة</string>
     <string name="settings_cluster_speedometer_size">حجم عداد السرعة</string>
     <string name="settings_cluster_speedometer_opacity">عتامة عداد السرعة</string>
-    <string name="settings_harman_fullscreen_experimental">ملء شاشة Harman (تجريبي)</string>
-    <string name="settings_harman_fullscreen_experimental_description">يتيح لـ CarPlay شغل منطقة اللوحة الجانبية الأصلية في وحدات Harman المدعومة. يُطبّق عند فتح نافذة CarPlay التالية؛ وقد تظهر أخطاء على برامج ثابتة أخرى.</string>
     <string name="settings_carplay_same_task">إبقاء CarPlay داخل بطاقة الشاشة الرئيسية (تجريبي)</string>
     <string name="settings_carplay_same_task_description">لواجهات الشاشة الرئيسية التي تعرض DiPlay داخل بطاقة أو نافذة صورة داخل صورة، مثل سطح مكتب DiYou من BYD. يُفتح CarPlay في نافذة DiPlay نفسها كما في الإصدار 0.2.11 وما قبله، بدلاً من نافذة منفصلة بملء الشاشة. يُطبّق عند فتح CarPlay في المرة التالية دون قطع الاتصال.</string>
     <string name="settings_hotspot_name_non_english">قد يتوقف CarPlay عند «جارٍ تجهيز CarPlay…» إذا احتوى الاسم على أحرف صينية أو أحرف غير إنجليزية، لأن بعض وحدات السيارة تبث هذا الاسم بصيغة لا يجدها iPhone. إذا حدث ذلك، فأعد تسمية نقطة اتصال السيارة بأحرف إنجليزية وأرقام.</string>
@@ -915,8 +888,6 @@
     <string name="bluetooth_connections_not_real">يُبلغ بلوتوث Android في وحدة القيادة هذه عن اتصال، لكن لا شيء يصل إلى iPhone: حتى الاتصال بخدمة غير موجودة ينجح. البلوتوث هنا يديره مكوّن خاص بالشركة المصنّعة لا تستطيع التطبيقات استخدامه، لذلك لا يمكن أن يعمل CarPlay اللاسلكي على وحدة القيادة هذه. جرّب اتصال USB.</string>
     <string name="bluetooth_cannot_open_connections">لا يستطيع بلوتوث Android في وحدة القيادة هذه فتح اتصالات للتطبيقات: ينقص البرنامج الثابت الجزء الذي تتصل عبره التطبيقات. المكالمات والموسيقى عبر بلوتوث السيارة نفسه لا تتأثر، لكن لا يمكن أن يعمل CarPlay اللاسلكي على وحدة القيادة هذه. جرّب اتصال USB.</string>
     <string name="bluetooth_will_not_stay_on_hint">إذا لم يبقَ البلوتوث مُشغّلًا هناك، فهذه الوحدة تحتفظ بالبلوتوث لمكالماتها وموسيقاها فقط ولا تستطيع التطبيقات استخدامه. في هذه الحالة لا يمكن أن يعمل CarPlay اللاسلكي: استخدم كابل USB.</string>
-    <string name="settings_fce_cluster_guidance">الإرشاد في عدادات FCE (تجريبي)</string>
-    <string name="settings_fce_cluster_guidance_description">يعرض أسهم CarPlay ومسافة المنعطف التالي في واجهة الملاحة بلوحة العدادات على وحدات FCE، عبر الكتابة إلى خدمة المركبة في الوحدة. جُرّب على سيارة واحدة فقط؛ أوقفه إذا تصرفت لوحة العدادات بشكل غير متوقع.</string>
     <string name="settings_cluster_music">الموسيقى في لوحة العدادات (تجريبي)</string>
     <string name="settings_cluster_music_description">يعرض غلافاً مربعاً فوق خريطة العدادات. اختر غلافاً مؤقتاً لمدة 8 ثوان أو دائماً؛ يظهر العنوان والفنان فوق الغلاف لمدة 8 ثوان عند تغيير الأغنية. تُطبّق تغييرات الموضع والحجم فوراً. يتطلب إسقاط الشاشة وبيانات iPhone.</string>
     <string name="settings_cluster_music_mode">ظهور غلاف الألبوم</string>
@@ -939,15 +910,11 @@
     <string name="usb_auto_confirm_dialog_msg">يتطلب التأكيد التلقائي خدمة تسهيل الاستخدام. لا تتيح كثير من وحدات السيارة الوصول إلى إعدادات تسهيل الاستخدام في النظام.\n\nيطلب هذا الإعداد أيضًا إذن الوصول إلى الاستخدام وإذن الظهور فوق التطبيقات الأخرى لخريطة الشاشة الرئيسية. تُحفظ خدمات تسهيل الاستخدام الحالية.\n\nهل تريد منح هذه الأذونات الثلاثة عبر ADB المحلي؟</string>
     <string name="usb_auto_confirm_active_hint">✓ خدمة تسهيل الاستخدام مُفعّلة (سيُؤكَّد طلب USB تلقائيًا)</string>
     <string name="btn_auto_apply_permissions">إعداد أذونات USB والخريطة</string>
-    <string name="btn_permissions_ready">تم التحقق من أذونات USB والاستخدام والظهور فوق التطبيقات ✓</string>
     <string name="auto_grant_title">جارٍ إعداد الأذونات عبر ADB المحلي...</string>
     <string name="auto_grant_msg">جارٍ طلب خدمة تسهيل الاستخدام لـ USB والوصول إلى الاستخدام وإذن الظهور فوق التطبيقات عبر ADB المحلي. وافق على طلب تصحيح الأخطاء في النظام إذا ظهر. يؤدي الإلغاء إلى إيقاف الطلبات التالية؛ وتبقى الأذونات الممنوحة مُفعّلة.</string>
     <string name="auto_grant_success_title">تم منح الأذونات تلقائيًا!</string>
     <string name="auto_grant_success_msg">تم إعداد ما يلي بنجاح:\n✓ خدمة تسهيل الاستخدام (تأكيد USB تلقائيًا)\n✓ رصد التطبيق الأمامي (إخفاء الخريطة العائمة تلقائيًا عند مغادرة الشاشة الرئيسية)\n✓ الظهور فوق التطبيقات الأخرى</string>
-    <string name="auto_grant_confirm_title">يرجى تأكيد ADB على الشاشة</string>
     <string name="auto_grant_confirm_msg">لم يتم تأكيد تفويض ADB. إذا عرضت السيارة طلب «السماح بتصحيح أخطاء USB؟»، فوافق عليه.\n\nحدّد «السماح دائمًا» واضغط على «موافق»، ثم اضغط على هذا الزر مجددًا لإكمال الإعداد!</string>
-    <string name="retry_auto_grant">إعادة محاولة منح الأذونات تلقائيًا</string>
-    <string name="manual_grant_reason_adboff">ADB المحلي (المنفذ 5555) غير مُفعّل على وحدة السيارة هذه.\nيمكنك تفعيل تسهيل الاستخدام يدويًا في إعدادات النظام، أو تفعيل ADB عبر الشبكة.</string>
     <string name="btn_open_accessibility_setting">فتح إعدادات تسهيل الاستخدام في النظام</string>
     <string name="btn_open_overlay_setting">فتح إعدادات الظهور فوق التطبيقات في النظام</string>
     <string name="manual_grant_cmd_hint">أو نفّذ أمر ADB هذا من جهاز الكمبيوتر:</string>
@@ -955,10 +922,7 @@
     <string name="adb_cluster_activity_mode">فيديو شاشة عدادات DiLink 4 عبر ADB (تجريبي)</string>
     <string name="adb_cluster_activity_description">تشغيل الخريطة مباشرةً على شاشة العدادات التي تم التحقق منها عبر ADB الداخلي. فوّض ADB، ثم أعد توصيل iPhone.</string>
     <string name="adb_cluster_authorize">تفويض ADB / إعادة محاولة توجيه الخريطة إلى شاشة العدادات</string>
-    <string name="adb_cluster_open">إعادة محاولة خريطة شاشة العدادات</string>
-    <string name="adb_cluster_routing">جارٍ تشغيل خريطة شاشة العدادات عبر ADB…</string>
     <string name="adb_cluster_routed">تم توجيه المهمة إلى شاشة العدادات؛ في انتظار خريطة iPhone</string>
-    <string name="adb_cluster_route_failed">تعذّر التشغيل على شاشة العدادات؛ صدّر تقرير التشخيص.</string>
     <string name="cluster_safe_area_edit">المنطقة الآمنة لشاشة العدادات · تعديل الإطار</string>
     <string name="cluster_safe_area_reset">إعادة ضبط المنطقة الآمنة لشاشة العدادات</string>
     <string name="cluster_safe_area_hint">اسحب الحدود الخضراء الأربعة. يُطبَّق الحفظ عند اتصال CarPlay التالي. يحل الإطار المخصّص محل إزاحات العلامات؛ وتعيدها إعادة الضبط.</string>
@@ -1008,9 +972,6 @@
     <string name="settings_report_on_phone">الحصول على التقرير عبر هاتف</string>
     <string name="settings_report_on_phone_hint">امسح الرمز بكاميرا الهاتف لفتح هذه الصفحة في متصفحه، ثم اختر «تنزيل التقرير». أبقِ هذه الشاشة مفتوحة حتى يكتمل التنزيل.</string>
     <string name="settings_mfi_target_description">اختر USB/CH341 فقط عندما يكون محوّل مصادقة CH341 متصلًا بوحدة الوسائط. بدونه، اختر «محلي دون اتصال». يُطبَّق عند الاتصال التالي.</string>
-    <string name="settings_call_speakerphone">المكالمات عبر مكبّر الصوت</string>
-    <string name="settings_call_speakerphone_description">لهاتف أو جهاز لوحي بنظام Android يُستخدم كوحدة وسائط: يشغّل مكالمات CarPlay عبر مكبّر الصوت بدلًا من سمّاعة الأذن ويستخدم ميكروفون التحدث الحر. اتركه متوقفًا في وحدة وسائط السيارة. يُطبَّق من المكالمة التالية.</string>
-    <string name="settings_call_media_output">المكالمات عبر مخرج الوسائط (تجريبي)</string>
     <string name="settings_call_media_output_description">لوحدة وسائط تعمل فيها الموسيقى لكن مكالمات CarPlay صامتة: يشغّل المكالمات بالطريقة نفسها التي تُشغَّل بها الموسيقى، دون وضع المكالمة في Android، ويسجّل بالميكروفون العادي. لا يعمل إلغاء الصدى وتقليل الضوضاء المدمجان في Android للمكالمات؛ إذا سمع الطرف الآخر صدى فشغّل إلغاء صدى المكالمات. يتبع صوت المكالمة مستوى صوت الوسائط. لا يكون له أثر أثناء تشغيل «صوت الهاتف في السيارة لمكالمات CarPlay». اتركه متوقفًا إذا كانت المكالمات تعمل بصوت. يُطبَّق من المكالمة التالية.</string>
     <string name="settings_navigation_attenuation">مستوى صوت إرشادات الملاحة</string>
     <string name="settings_navigation_attenuation_value">%1$d ديسيبل</string>
@@ -1074,19 +1035,29 @@
     <string name="settings_launcher_bubble_hold_to_unlock">اضغط مطولاً للتحرير</string>
 
     <string name="settings_hotspot_interface">واجهة نقطة الاتصال (اختياري)</string>
-    <string name="settings_hotspot_interface_description">لوحدات الرأس التي تشغّل نقطة الاتصال على واجهة شبكة لا يبلّغ عنها أندرويد كنقطة اتصال Wi-Fi، مثل eth0.3 في بعض وحدات Geely وLynk &amp; Co وغيرها من وحدات Qualcomm. اتركه فارغاً للعثور عليها تلقائياً.</string>
+    <string name="settings_hotspot_interface_description">لوحدات الرأس التي تشغّل نقطة الاتصال على واجهة شبكة لا يبلّغ عنها أندرويد كنقطة اتصال Wi-Fi، مثل eth0.3 في بعض وحدات Qualcomm. اتركه فارغاً للعثور عليها تلقائياً.</string>
     <string name="settings_existing_wifi_interface">واجهة الشبكة (اختياري)</string>
     <string name="settings_existing_wifi_interface_description">للوحدات التي يعمل اتصال الشبكة المحلية عليها عبر واجهة لا يبلغ عنها أندرويد كـ Wi-Fi، مثل بطاقة شبكة USB على eth1. اتركه فارغاً لاختيارها تلقائياً.</string>
     <string name="cluster_projection_shape">شكل خريطة لوحة العدادات</string>
     <string name="cluster_projection_shape_half">نصف الشاشة</string>
     <string name="cluster_projection_shape_full">ملء الشاشة</string>
     <string name="cluster_projection_shape_description">يُبقي وضع نصف الشاشة السرعة وحالة السيارة اللتين تعرضهما اللوحة عادةً بجانب الخريطة؛ أما ملء الشاشة فتغطي الخريطة اللوحة بالكامل. يضبط DiPlay هذا الشكل عند ظهور خريطة CarPlay، وإلا فإنه يلغي الشكل المختار في السيارة. يتطلب ADB عبر الشبكة على وحدة القيادة.</string>
-    <string name="settings_cluster_speedometer_album_color">استخدام لون الألبوم لخلفية عداد السرعة</string>
-    <string name="settings_cluster_speedometer_album_color_description">يطابق لون إطار الألبوم بانتقالات سلسة مع الحفاظ على التعتيم المحدد.</string>
     <string name="settings_fit_screen_shape">تجنّب النتوء والزوايا المستديرة</string>
     <string name="settings_fit_screen_shape_description">للهاتف أو الجهاز اللوحي المستخدم كوحدة في السيارة. يُبعد أزرار CarPlay وشريط التطبيقات عن نتوء الكاميرا والزوايا المستديرة، وتبقى الخرائط تملأ الشاشة. المنطقة الآمنة المضبوطة من قائمة الجلسة لها الأولوية. يُطبَّق عند الاتصال التالي.</string>
     <string name="settings_safe_area_fitted_summary">المنطقة الآمنة: مضبوطة حول النتوء والزوايا، %1$d x %2$d عند (%3$d، %4$d) ضمن %5$d x %6$d</string>
     <string name="settings_wifi_direct_unavailable">غير متاح</string>
     <string name="settings_wifi_direct_unsupported_help">اختر «نقطة اتصال السيارة المدمجة» أو «شبكة Wi-Fi موجودة / نفس الشبكة المحلية» في «إعداد الاتصال»، ثم أعد المحاولة.</string>
     <string name="wired_teardown_pending">لا يزال تنظيف USB جارياً. افصل iPhone وانتظر، ثم اضغط على «%1$s».</string>
+    <string name="settings_call_audio">صوت مكالمات CarPlay (تجريبي)</string>
+    <string name="settings_call_audio_standard">قياسي</string>
+    <string name="settings_call_audio_car_phone">صوت هاتف السيارة</string>
+    <string name="settings_call_audio_media">مخرج الوسائط</string>
+    <string name="settings_cluster_route">مسار لوحة العدادات في DiLink 4 (تجريبي)</string>
+    <string name="settings_cluster_route_automatic">تلقائي</string>
+    <string name="settings_cluster_route_adb">فيديو لوحة العدادات عبر ADB</string>
+    <string name="settings_cluster_route_platform21">مهمة لوحة العدادات Platform 21</string>
+    <string name="settings_speedometer_background">خلفية عداد السرعة</string>
+    <string name="settings_speedometer_background_black">أسود</string>
+    <string name="settings_speedometer_background_album_color">لون الألبوم</string>
+    <string name="settings_speedometer_background_gradient">تدرّج غلاف الألبوم</string>
 </resources>

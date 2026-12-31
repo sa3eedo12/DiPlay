@@ -40,6 +40,8 @@ import org.junit.Assert.assertNull
 import org.junit.Assert.assertSame
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import com.shilapi.xcertplay.hud.BydOutputSettings
+import android.widget.Button
 import org.junit.runner.RunWith
 import org.mockito.Mockito.mock
 import org.mockito.Mockito.verify
@@ -809,7 +811,7 @@ class AdaptiveSettingsUiTest {
     // #1327: off BYD units the DiLink 4 routes find no projection display and only cost a stream nobody sees.
     @Test fun diLink4ClusterRoutesLiveInAdvancedOnlyOnBydHeadUnits() {
         val screen = openSettings()
-        val routes = listOf(R.string.adb_cluster_activity_mode, R.string.platform21_cluster_mode).map(screen::getString)
+        val routes = listOf(R.string.settings_cluster_route).map(screen::getString)
         fun index() = ReflectionHelpers.callInstanceMethod<List<DiPlayActivity.SettingsSearchResult>>(
             screen, "buildSettingsSearchIndex")
 
@@ -817,6 +819,32 @@ class AdaptiveSettingsUiTest {
         routes.forEach { title -> assertFalse(title, index().any { it.title == title }) }
         installBydSettingsPackage()
         routes.forEach { title -> assertEquals(title, SettingsCategory.ADVANCED, index().single { it.title == title }.category) }
+    }
+
+    @Test fun callAudioChoiceKeepsASavedPairUntilTheDriverPicksOne() {
+        val screen = openSettings()
+        BydOutputSettings.setPhoneAudioRoute(context, true)
+        AirPlayPersistence.saveCallMediaOutput(context, true)
+        try {
+            val card = LinearLayout(screen)
+            ReflectionHelpers.callInstanceMethod<Unit>(screen, "callAudioControl",
+                ReflectionHelpers.ClassParameter.from(LinearLayout::class.java, card))
+            val button = descendants(card).filterIsInstance<Button>().single()
+            // The car's phone audio wins over the media output at run time, so that is what the row names.
+            assertTrue(button.text.endsWith(screen.getString(R.string.settings_call_audio_car_phone)))
+            assertTrue(BydOutputSettings.phoneAudioRoute(context) && AirPlayPersistence.loadCallMediaOutput(context))
+
+            button.performClick()
+            val dialog = ShadowAlertDialog.getLatestAlertDialog()
+            dialog.listView.performItemClick(null, 2, 2L)
+            dialog.getButton(android.app.AlertDialog.BUTTON_POSITIVE).performClick()
+            shadowOf(Looper.getMainLooper()).idle()
+            assertFalse(BydOutputSettings.phoneAudioRoute(context))
+            assertTrue(AirPlayPersistence.loadCallMediaOutput(context))
+        } finally {
+            BydOutputSettings.setPhoneAudioRoute(context, false)
+            AirPlayPersistence.saveCallMediaOutput(context, false)
+        }
     }
 
     @Test fun navigationAttenuationSliderSavesAndUpdatesActiveAudioWithoutReconnect() {

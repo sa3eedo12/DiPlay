@@ -25,7 +25,7 @@ import org.robolectric.shadows.ShadowAudioRecord
 
 /**
  * A Podofo SM4250 head unit (#782) routed a CarPlay call to its earpiece, so the call was silent. A call routed
- * there moves to the loudspeaker without the driver turning on **Calls on the loudspeaker**.
+ * there moves to the loudspeaker by itself.
  */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [30], manifest = Config.NONE)
@@ -49,7 +49,7 @@ class CallEarpieceFallbackTest {
                 }
             }
         }
-        sink = AndroidMediaSink(context = context, onAudioDiagnostic = diagnostics::add, callSpeakerphone = { false })
+        sink = AndroidMediaSink(context = context, onAudioDiagnostic = diagnostics::add)
     }
 
     @After fun tearDown() {

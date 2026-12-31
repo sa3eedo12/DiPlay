@@ -7,7 +7,7 @@ import com.shilapi.xcertplay.airplay.CarPlayMediaButton
 import com.shilapi.xcertplay.orchestration.CarPlayController
 
 /**
- * Android TV / hardware navigation keys -> CarPlay's native knob HID controller.
+ * Hardware navigation keys -> CarPlay's native knob HID controller.
  *
  * CarPlay's non-touch focus model is rotary-first. A D-pad therefore maps to rotary wheel deltas
  * for normal focus traversal. Select and Back preserve real down/up transitions so long-press
@@ -18,9 +18,9 @@ internal object CarPlayRemoteKeys {
     private const val HELD_REPEAT_INTERVAL = 3
 
     /**
-     * Standard TV/controller navigation, system and transport keys are never available for the
+     * Standard remote/controller navigation, system and transport keys are never available for the
      * *new* custom play/pause assignment. This preserves the existing knob, Android MediaSession
-     * and OEM/system handlers for Fire TV, Google TV and other HID remotes. A previously saved
+     * and OEM/system handlers for HID remotes. A previously saved
      * assignment using one of these codes is deliberately ignored.
      */
     fun isProtectedNavigationKey(keyCode: Int): Boolean = when (keyCode) {
