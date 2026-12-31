@@ -3,11 +3,11 @@ package com.shilapi.xcertplay.hud
 /**
  * Counts the route guidance the iPhone sends during one CarPlay session (#1196), for one summary line
  * when the session ends: RouteGuidanceUpdate (0x5201) and RouteGuidanceManeuverUpdate (0x5202) frames,
- * and the navigation apps named in the updates' source field, which [FceNavigationState] parses.
+ * and the navigation apps named in the updates' source field, which [RouteGuidanceSource] parses.
  */
 internal class RouteGuidanceTally {
     private val lock = Any()
-    private val navigation = FceNavigationState()
+    private val source = RouteGuidanceSource()
     private val sources = LinkedHashSet<String>()
     private var updates = 0
     private var maneuvers = 0
@@ -16,8 +16,8 @@ internal class RouteGuidanceTally {
         when (messageId) {
             BydHudRouteState.ROUTE_GUIDANCE_UPDATE -> {
                 updates++
-                navigation.accept(messageId, payload)
-                navigation.source?.let(::sourceLabel)?.let { if (sources.size < MAX_SOURCES) sources += it }
+                source.accept(payload)
+                source.name?.let(::sourceLabel)?.let { if (sources.size < MAX_SOURCES) sources += it }
             }
             BydHudRouteState.ROUTE_GUIDANCE_MANEUVER_UPDATE -> maneuvers++
         }
@@ -29,7 +29,7 @@ internal class RouteGuidanceTally {
         updates = 0
         maneuvers = 0
         sources.clear()
-        navigation.clear()
+        source.clear()
         line
     }
 

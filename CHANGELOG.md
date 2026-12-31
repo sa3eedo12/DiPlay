@@ -1,6 +1,11 @@
 # Unreleased
 
 - Read the BYD car's speed, gear, battery, tyres and cluster mode through one long-running helper instead of starting new processes for every reading. If the helper is unavailable, DiPlay reads them as before.
+- Support BYD DiLink head units only: remove Geely, Lynk & Co, ECARX, FCE/Coagent and Harman features, Android TV detection, the Android Automotive app and x86 libraries. Settings and backups for every other feature stay valid.
+- Cut the test APK from 26.1 MB to about 14 MB, mostly by removing Jetpack Compose, which one unreachable screen used.
+- Set the DiLink 4 cluster route, the CarPlay call audio path and the speedometer background with one choice each instead of switches that overrode one another. Saved settings keep their effect.
+- Show a switch only when it has an effect: **Song only when it changes** and **Auto-activate music card** with the dashboard song, and the music data feed with the car's own music rhythm.
+- Remove **Calls on the loudspeaker**, which was for a phone or tablet used as the head unit. A call that lands on an earpiece still moves to the loudspeaker by itself.
 
 # DiPlay 0.3.0 — 2026-12-30
 

@@ -6,10 +6,10 @@ https://github.com/Hanxu4131/BYD-CarPlay. The source adaptation was field-tested
 integration has not been installed or tested on that vehicle; model year alone is
 not an enablement condition or a compatibility guarantee.
 
-Enable **Platform 21 cluster task (experimental)** in the instrument-map settings
+Set **DiLink 4 cluster route (experimental)** to **Platform 21 cluster task** in the instrument-map settings
 while parked, after authorizing local ADB with the existing explicit check. It is
-off by default and mutually exclusive with the DiLink 4 direct-task switch.
-Turning either direct-task switch on closes the previous task and reconnects the
+off by default and mutually exclusive with the ADB cluster video route.
+Choosing either route closes the previous task and reconnects the
 cluster stream. The general dashboard-map switch must remain enabled.
 
 The route accepts only a unique nonzero logical display whose base record names

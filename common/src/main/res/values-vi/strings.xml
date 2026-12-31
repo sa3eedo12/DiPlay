@@ -9,7 +9,6 @@
     <string name="existing_wifi_password">Mật khẩu Wi-Fi bên ngoài</string>
     <string name="existing_wifi_attaching">Đang kết nối với Wi-Fi có sẵn</string>
     <string name="existing_wifi_ready">Wi-Fi có sẵn đã sẵn sàng: %1$s · %2$s · kênh %3$d · %4$s</string>
-    <string name="built_in_car_hotspot">Điểm phát sóng tích hợp của xe</string>
     <string name="settings_built_in_car_hotspot_recommended">Điểm phát sóng tích hợp của xe (khuyên dùng)</string>
     <string name="wifi_direct">Wi-Fi Direct</string>
     <string name="wifi_direct_channel_title">Kênh Wi-Fi Direct ưu tiên</string>
@@ -84,7 +83,6 @@
     <string name="msg_car_hotspot_off">Điểm phát sóng của xe “%1$s” đang tắt. Hãy bật nó trong cài đặt xe trước khi kết nối.</string>
     <string name="home_public_preview">BẢN XEM TRƯỚC CÔNG KHAI\u0020·\u0020%1$s</string>
     <string name="choose_iphone_prefix">Chọn iPhone ·\u0020</string>
-    <string name="audio_saved_value">Đã lưu: %1$d</string>
     <string name="about_public_preview_prefix">Bản xem trước công khai\u0020·\u0020%1$s</string>
     <string name="msg_car_hotspot_connect">DiPlay kết nối qua điểm phát sóng của xe “%1$s”. Hãy bật nó trong cài đặt xe, rồi kết nối.</string>
     <string name="edit_saved_hotspot_prefix">Sửa điểm phát sóng đã lưu ·\u0020</string>
@@ -167,7 +165,6 @@
     <string name="choose_iphone">Chọn iPhone</string>
     <string name="choose_location">Chọn vị trí</string>
     <string name="choose_save_location">Chọn vị trí lưu</string>
-    <string name="choose_where_to_save_your_report">Chọn nơi lưu báo cáo. Nếu không có trình chọn tệp, DiPlay sẽ lưu báo cáo trong ứng dụng.\u0020</string>
     <string name="choose_your_iphone">Chọn iPhone của bạn</string>
     <string name="close">Đóng</string>
     <string name="cluster_map_size">Kích thước bản đồ trên cụm đồng hồ</string>
@@ -195,7 +192,6 @@
     <string name="could_not_start_carplay_return_to_diplay_and_check_app_per">Không thể khởi động CarPlay. Hãy quay lại DiPlay và kiểm tra quyền ứng dụng.</string>
     <string name="debug_logs">Nhật ký gỡ lỗi</string>
     <string name="default_icon">Biểu tượng mặc định</string>
-    <string name="default_placeholder_icon">Biểu tượng giữ chỗ mặc định</string>
     <string name="diagnostic_report_saved">Đã lưu báo cáo chẩn đoán</string>
     <string name="diagnostics">Chẩn đoán</string>
     <string name="diplay">DiPlay</string>
@@ -226,12 +222,10 @@
     <string name="handshake_resolution_waiting_for_display">Độ phân giải khi bắt tay: đang chờ màn hình</string>
     <string name="hevc_h_265_video_transport">Truyền tải video HEVC H.265</string>
     <string name="hevc_software_decoder">Bộ giải mã phần mềm HEVC</string>
-    <string name="hide_bottom_bar">Ẩn thanh dưới</string>
     <string name="hide_keyboard">Ẩn bàn phím</string>
     <string name="hide_the_car_s_system_bars_while_carplay_is_open">Ẩn thanh hệ thống đã chọn trong DiPlay và CarPlay.</string>
     <string name="hide_the_navigation_bar">Ẩn thanh điều hướng</string>
     <string name="hide_the_status_bar">Ẩn thanh trạng thái</string>
-    <string name="hide_top_bar">Ẩn thanh trên</string>
     <string name="hotspot_name">Tên điểm phát sóng</string>
     <string name="hotspot_password">Mật khẩu điểm phát sóng</string>
     <string name="hotspot_password_contains_u_0000">Mật khẩu điểm phát sóng chứa ký tự U+0000</string>
@@ -246,7 +240,6 @@
     <string name="i2c_device_path_contains_u_0000">Đường dẫn thiết bị I2C chứa ký tự U+0000</string>
     <string name="i2c_device_path_is_required">Cần nhập đường dẫn thiết bị I2C</string>
     <string name="image_is_not_ready">Ảnh chưa sẵn sàng</string>
-    <string name="in_carplay_swipe_down_with_three_fingers_to_open_diplay_se">Trong CarPlay, vuốt xuống bằng ba ngón tay để mở cài đặt DiPlay.</string>
     <string name="instrument_contrast">Độ tương phản cụm đồng hồ</string>
     <string name="instrument_theme">Chủ đề cụm đồng hồ</string>
     <string name="keep_bluetooth_and_wi_fi_on_your_iphone_pair_with_the_car">Giữ Bluetooth và Wi-Fi trên iPhone luôn bật. Ghép nối với Bluetooth của xe, rồi chọn iPhone của bạn ở đây. Cho phép Thiết bị lân cận khi được hỏi.</string>
@@ -268,7 +261,6 @@
     <string name="mfi_authentication_ready">Xác thực MFi đã sẵn sàng</string>
     <string name="mfi_certificate_signing_target">Chứng chỉ MFI &amp; đích ký</string>
     <string name="model">Mẫu xe</string>
-    <string name="resolution_native">Gốc</string>
     <string name="navigation_on_hud_and_instrument_cluster">Dẫn đường trên HUD và cụm đồng hồ</string>
     <string name="navigation_stream_type">Loại luồng dẫn đường</string>
     <string name="nearby_devices">Thiết bị lân cận</string>
@@ -317,7 +309,6 @@
     <string name="remote_token_contains_u_0000">Token từ xa chứa ký tự U+0000</string>
     <string name="report_android_location_to_the_iphone">Gửi vị trí Android cho iPhone</string>
     <string name="report_location_to_iphone">Gửi vị trí cho iPhone</string>
-    <string name="report_saved_open_it_from_your_file_manager_to_share_it">Đã lưu báo cáo. Mở báo cáo từ trình quản lý tệp để chia sẻ.</string>
     <string name="reports_save_to_downloads_diplay">Báo cáo được lưu vào Downloads/DiPlay.\u0020</string>
     <string name="requesting_iphone_usb_permission">Đang yêu cầu quyền USB cho iPhone</string>
     <string name="requesting_mfi_usb_permission">Đang yêu cầu quyền USB cho MFi</string>
@@ -331,9 +322,7 @@
     <string name="review_app_permissions">Xem lại quyền ứng dụng</string>
     <string name="right_hand_drive">Tay lái bên phải</string>
     <string name="running">Đang chạy</string>
-    <string name="s_0_3x">0.3x</string>
     <string name="s_1000_ms_most_stable">1000 ms · ổn định nhất</string>
-    <string name="s_1_0x">1.0x</string>
     <string name="s_1_choose_your_connection">1 · Chọn cách kết nối</string>
     <string name="s_1_connect_a_computer_with_adb_installed_to_the_car_using">1. Kết nối máy tính đã cài ADB với xe bằng kết nối gỡ lỗi USB hoặc không dây hiện có. Chấp thuận gỡ lỗi trên xe nếu được hỏi.\n\n2. Chạy lệnh này trong terminal của máy tính:</string>
     <string name="s_1_open_car_hotspot_settings_turn_the_hotspot_on_and_sele">1. Mở cài đặt điểm phát sóng của xe, bật điểm phát sóng và chọn 5 GHz nếu có.\n2. Sao chép chính xác tên và mật khẩu của nó vào bên dưới.\n3. Để điểm phát sóng của xe bật khi kết nối. DiPlay gửi thông tin qua Bluetooth; iPhone sẽ tự động kết nối.</string>
@@ -348,8 +337,6 @@
     <string name="settings_music_buffer_wired">Bộ đệm nhạc (cáp USB)</string>
     <string name="s_5_ghz">5 GHz</string>
     <string name="s_60_fps_smoother_motion">60 fps · chuyển động mượt hơn</string>
-    <string name="s_60_lightest_load" formatted="false">60% · tải nhẹ nhất</string>
-    <string name="s_80_lighter_load" formatted="false">80% · tải nhẹ hơn</string>
     <string name="safe_area">Vùng an toàn</string>
     <string name="safe_area_waiting_for_activity_size">Vùng an toàn: đang chờ kích thước cửa sổ</string>
     <string name="save">Lưu</string>
@@ -420,13 +407,10 @@
     <string name="starting_airplay_service">Đang khởi động dịch vụ AirPlay</string>
     <string name="starting_wireless_hotspot">Đang khởi động điểm phát sóng không dây</string>
     <string name="still_waiting_for_usage_access_check_that_the_command_ran">Vẫn đang chờ Quyền truy cập dữ liệu sử dụng. Hãy kiểm tra lệnh đã chạy thành công cho xe này, rồi thử lại.</string>
-    <string name="tap_a_number_to_test_14_driver_speaker_on_byd">Nhấn một số để thử. 14 = loa phía người lái trên BYD.</string>
     <string name="the_head_unit_couldn_t_start_carplay_wi_fi_check_wi_fi_and">Hệ thống giải trí không thể khởi động Wi-Fi CarPlay. Hãy kiểm tra Wi-Fi và đóng các ứng dụng chiếu màn hình khác. Đang thử lại…</string>
     <string name="this_ends_the_existing_wi_fi_direct_connection_including_o">Thao tác này kết thúc kết nối Wi-Fi Direct hiện có, kể cả kết nối còn sót lại sau khi cài đặt lại. Hãy đóng các ứng dụng chiếu màn hình khác trước. Wi-Fi Internet của xe vẫn được giữ bật.</string>
     <string name="this_head_unit_cannot_use_the_smaller_size_at_this_resolut">Hệ thống giải trí này không thể dùng kích thước nhỏ hơn ở độ phân giải này. Đang dùng Mặc định.</string>
-    <string name="this_head_unit_could_not_open_a_save_location_please_try_s">Hệ thống giải trí này không thể mở vị trí lưu. Vui lòng thử lưu vào Downloads lần nữa.</string>
     <string name="this_head_unit_does_not_support_wi_fi_direct">Hệ thống giải trí này không hỗ trợ Wi-Fi Direct.</string>
-    <string name="this_head_unit_has_no_available_file_picker_to_save_the_re">Hệ thống giải trí này không có trình chọn tệp để lưu báo cáo.</string>
     <string name="this_head_unit_may_not_support_wireless_carplay_try_a_usb">Hệ thống giải trí này có thể không hỗ trợ CarPlay không dây. Hãy thử kết nối USB.</string>
     <string name="token_optional">Token (tùy chọn)</string>
     <string name="transport_error_reconnecting">Lỗi truyền tải; đang kết nối lại</string>
@@ -444,7 +428,6 @@
     <string name="use_hevc_leave_off_for_the_widest_head_unit_compatibility">Dùng HEVC. Để tắt để tương thích với nhiều hệ thống giải trí nhất.</string>
     <string name="use_software_hevc_decoder">Dùng bộ giải mã phần mềm HEVC</string>
     <string name="use_usage_content_type_routing_instead_of_stream_type">Định tuyến theo usage / content-type thay vì loại luồng</string>
-    <string name="use_your_last_connection_type_and_selected_iphone">Dùng kiểu kết nối gần nhất và iPhone đã chọn.</string>
     <string name="vpn_authorization_adb_unusable">Hệ thống giải trí này không thể mở màn hình cấp quyền VPN, và DiPlay không thể dùng ADB qua mạng của nó để tự cho phép VPN.</string>
     <string name="vpn_authorization_adb_not_approved">Hệ thống giải trí này không thể mở màn hình cấp quyền VPN, và ADB của nó chưa chấp thuận DiPlay, nên DiPlay không thể tự cho phép VPN.</string>
     <string name="vpn_authorization_adb_did_not_allow">Hệ thống giải trí này không thể mở màn hình cấp quyền VPN, và việc cho phép VPN qua ADB của nó không thành công.</string>
@@ -510,9 +493,6 @@
     <string name="turn_card_info_km">%1$.1f km</string>
     <string name="turn_card_overlay_horizontal">Thẻ chỉ đường tùy chỉnh · trái / phải</string>
     <string name="turn_card_overlay_vertical">Thẻ chỉ đường tùy chỉnh · lên / xuống</string>
-    <string name="turn_card_overlay_small">Nhỏ</string>
-    <string name="turn_card_overlay_medium">Vừa</string>
-    <string name="turn_card_overlay_large">Lớn</string>
     <string name="reset_turn_card_overlay">Đặt lại vị trí thẻ chỉ đường tùy chỉnh</string>
     <string name="turn_card_overlay_note">DiPlay vẽ thẻ này trên bản đồ. Di chuyển thẻ theo từng bước 2 %. Không thể di chuyển riêng thẻ kính của iOS. Thay đổi áp dụng mà không cần kết nối lại. Thẻ tùy chỉnh vẫn hiện cả khi đi thẳng lẫn khi rẽ.</string>
     <string name="turn_card_now">Bây giờ</string>
@@ -540,8 +520,6 @@
     <string name="adb_checking_may_ask">Đang kiểm tra quyền truy cập ADB… Nếu xe hỏi, hãy cho phép DiPlay và đánh dấu “Luôn cho phép”.</string>
     <string name="adb_check_failed">Kiểm tra ADB thất bại. Hãy thử lại.</string>
     <string name="adb_access_ready">Quyền truy cập ADB đã sẵn sàng.</string>
-    <string name="adb_dashboard_sends_map">Cụm đồng hồ: %1$s, nên iPhone gửi bản đồ.</string>
-    <string name="adb_dashboard_does_not_send_map">Cụm đồng hồ: %1$s, nên iPhone không gửi bản đồ.</string>
     <string name="adb_not_approved">DiPlay chưa được chấp thuận. Nhấn Kiểm tra quyền truy cập ADB, rồi cho phép DiPlay trên màn hình xe.</string>
     <string name="adb_off">ADB qua mạng đang tắt. Hãy bật nó trong tùy chọn nhà phát triển của hệ thống giải trí.</string>
     <string name="adb_network_not_answering">Gỡ lỗi USB đang bật, nhưng ADB qua mạng không phản hồi. Hãy bật ADB qua mạng trong tùy chọn nhà phát triển của hệ thống giải trí. Nếu đã bật, hãy tắt rồi bật lại. Nếu không có tùy chọn này, hãy chạy “adb tcpip 5555” từ máy tính kết nối qua USB và chạy lại sau mỗi lần hệ thống giải trí khởi động lại.</string>
@@ -550,7 +528,6 @@
     <string name="navi_mode_turn_on_by_navi">Bật theo dẫn đường</string>
     <string name="navi_mode_small">Dẫn đường màn hình nhỏ</string>
     <string name="navi_mode_full">Dẫn đường toàn màn hình</string>
-    <string name="navi_mode_unknown">chế độ không xác định</string>
     <string name="car_battery_for_the_iphone">Pin xe cho iPhone</string>
     <string name="car_battery_for_the_iphone_description">DiPlay cho iPhone biết mức pin và quãng đường còn lại của xe, để Apple Maps có thể cảnh báo khi pin yếu và gợi ý trạm sạc trên đường đi. iPhone chỉ được báo là xe điện khi DiPlay đọc được pin. Kết nối lại CarPlay. Cần ADB qua mạng trên hệ thống giải trí.</string>
     <string name="charging_connectors">Đầu sạc</string>
@@ -595,7 +572,6 @@
     <string name="vehicle_field_gear">Số</string>
     <string name="vehicle_field_battery">Trạng thái pin</string>
     <string name="vehicle_field_charging">Trạng thái sạc</string>
-    <string name="adb_battery_reconnect">Nếu CarPlay đã kết nối trước khi pin sẵn sàng, hãy dùng Áp dụng và kết nối lại để bật gửi thông tin pin.</string>
     <string name="wheel_speed_for_tunnels">Tốc độ bánh xe khi đi trong hầm</string>
     <string name="wheel_speed_for_tunnels_description">Khi bật Gửi vị trí cho iPhone, DiPlay còn gửi tốc độ bánh xe và số của xe, để Apple Maps có thể tiếp tục cập nhật vị trí của bạn trong hầm và bãi đỗ xe. Kết nối lại CarPlay. Cần ADB qua mạng trên hệ thống giải trí.</string>
     <string name="video_while_parked">Video khi đỗ xe</string>
@@ -632,8 +608,6 @@
     <string name="center_map_card_description">Khi DiPlay chạy nền, bản đồ trên cụm đồng hồ còn hiện dưới dạng thẻ trên màn hình chính: màn hình chính BYD, màn hình chính bản đồ hoặc trình khởi chạy mặc định của bạn. Nhấn vào thẻ để mở CarPlay, kéo để di chuyển và chụm để đổi kích thước. Cụm đồng hồ vẫn giữ bản đồ của nó. Cần quyền hiển thị trên các ứng dụng khác.</string>
     <string name="center_map_overlay_allowed">Hiển thị trên các ứng dụng khác: đã cho phép</string>
     <string name="center_map_overlay_missing">Hiển thị trên các ứng dụng khác: chưa cho phép. Hãy cho phép trong cài đặt ứng dụng, hoặc qua ADB: adb shell appops set %1$s SYSTEM_ALERT_WINDOW allow</string>
-    <string name="center_map_usage_allowed">Quyền truy cập dữ liệu sử dụng: đã cho phép, thẻ chỉ hiện trên màn hình chính</string>
-    <string name="center_map_usage_missing">Quyền truy cập dữ liệu sử dụng: chưa cho phép, nên thẻ hiện trên mọi ứng dụng. Qua ADB: adb shell appops set %1$s GET_USAGE_STATS allow</string>
     <string name="center_map_no_permission_screen">Hệ thống giải trí này không có màn hình cài đặt cho quyền này. Hãy cho phép qua ADB.</string>
     <string name="launcher_map_sharing">Chia sẻ bản đồ trực tiếp với các trình khởi chạy khác</string>
     <string name="launcher_map_sharing_description">Các trình khởi chạy hỗ trợ DiPlay có thể hiện bản đồ trực tiếp của cụm đồng hồ ngay trong màn hình chính của chúng. Mặc định tắt, vì khi bật thì mọi ứng dụng trên hệ thống giải trí đều có thể yêu cầu bản đồ. Xem docs/LAUNCHER_INTEGRATION.md.</string>
@@ -641,15 +615,11 @@
     <string name="usb_auto_confirm_dialog_msg">Tự động xác nhận cần Dịch vụ hỗ trợ tiếp cận. Nhiều hệ thống giải trí trên xe không cho truy cập cài đặt hỗ trợ tiếp cận của hệ thống.\n\nThiết lập này cũng yêu cầu Quyền truy cập dữ liệu sử dụng và quyền hiển thị trên các ứng dụng khác cho bản đồ trên màn hình chính. Các dịch vụ hỗ trợ tiếp cận hiện có được giữ nguyên.\n\nCấp ba quyền này qua ADB cục bộ?</string>
     <string name="usb_auto_confirm_active_hint">✓ Dịch vụ hỗ trợ tiếp cận đang hoạt động (lời nhắc USB sẽ được tự động xác nhận)</string>
     <string name="btn_auto_apply_permissions">Thiết lập quyền USB và bản đồ</string>
-    <string name="btn_permissions_ready">Đã xác minh quyền USB, dữ liệu sử dụng và lớp phủ ✓</string>
     <string name="auto_grant_title">Đang cấu hình quyền qua ADB cục bộ...</string>
     <string name="auto_grant_msg">Đang yêu cầu quyền hỗ trợ tiếp cận cho USB, Quyền truy cập dữ liệu sử dụng và quyền lớp phủ qua ADB cục bộ. Hãy chấp thuận lời nhắc gỡ lỗi của hệ thống nếu xuất hiện. Hủy sẽ dừng các yêu cầu tiếp theo; các quyền đã cấp vẫn được giữ bật.</string>
     <string name="auto_grant_success_title">Tự động cấp quyền thành công!</string>
     <string name="auto_grant_success_msg">Đã cấu hình thành công:\n✓ Dịch vụ hỗ trợ tiếp cận (tự động xác nhận USB)\n✓ Nhận biết ứng dụng nền trước (tự động ẩn bản đồ nổi khi rời màn hình chính)\n✓ Cửa sổ cảnh báo hệ thống</string>
-    <string name="auto_grant_confirm_title">Vui lòng xác nhận ADB trên màn hình</string>
     <string name="auto_grant_confirm_msg">Quyền ADB chưa được xác nhận. Nếu xe hiện lời nhắc “Cho phép gỡ lỗi USB?”, hãy chấp thuận.\n\nVui lòng đánh dấu “Luôn cho phép” và nhấn OK, rồi nhấn lại nút này để hoàn tất thiết lập!</string>
-    <string name="retry_auto_grant">Thử lại tự động cấp quyền</string>
-    <string name="manual_grant_reason_adboff">ADB cục bộ (cổng 5555) không hoạt động trên hệ thống giải trí này.\nBạn có thể bật Hỗ trợ tiếp cận thủ công trong cài đặt hệ thống, hoặc bật ADB qua mạng.</string>
     <string name="btn_open_accessibility_setting">Mở cài đặt Hỗ trợ tiếp cận của hệ thống</string>
     <string name="btn_open_overlay_setting">Mở cài đặt lớp phủ của hệ thống</string>
     <string name="manual_grant_cmd_hint">Hoặc chạy lệnh ADB này từ máy tính của bạn:</string>
@@ -657,10 +627,7 @@
     <string name="adb_cluster_activity_mode">Video cụm đồng hồ DiLink 4 qua ADB (thử nghiệm)</string>
     <string name="adb_cluster_activity_description">Mở bản đồ trực tiếp trên màn hình cụm đồng hồ đã xác minh thông qua ADB nội bộ. Hãy cấp quyền ADB, rồi kết nối lại iPhone.</string>
     <string name="adb_cluster_authorize">Cấp quyền ADB / thử lại định tuyến cụm đồng hồ</string>
-    <string name="adb_cluster_open">Thử mở lại bản đồ cụm đồng hồ</string>
-    <string name="adb_cluster_routing">Đang mở bản đồ cụm đồng hồ qua ADB…</string>
     <string name="adb_cluster_routed">Đã chuyển tác vụ sang cụm đồng hồ; đang chờ bản đồ từ iPhone</string>
-    <string name="adb_cluster_route_failed">Không mở được trên cụm đồng hồ; hãy xuất dữ liệu chẩn đoán.</string>
     <string name="open_diplay_settings_hint">Trong CarPlay, vuốt xuống bằng %1$d ngón tay để mở menu nhanh.</string>
     <string name="carplay_controls">Điều khiển CarPlay</string>
     <string name="settings_gesture_fingers">Menu nhanh · vuốt bằng %1$d ngón tay (nhấn để thay đổi)</string>
@@ -803,7 +770,6 @@
     <string name="call_echo_cancellation_description">Cố gắng giảm tiếng vọng từ loa gửi đến người bên kia trong cuộc gọi CarPlay. Kết quả tùy thuộc vào hệ thống giải trí. Áp dụng ở lần kết nối CarPlay tiếp theo.</string>
     <string name="call_voice_filter">Giọng nói rõ hơn khi gọi (thử nghiệm)</string>
     <string name="call_voice_filter_description">Cắt âm trầm khỏi âm thanh cuộc gọi CarPlay. Giọng nói có thể nghe khác đi. Áp dụng ở lần kết nối CarPlay tiếp theo.</string>
-    <string name="phone_audio_route">Âm thanh điện thoại của xe cho cuộc gọi CarPlay (thử nghiệm)</string>
     <string name="phone_audio_route_description">Giữ một cuộc gọi Telecom trong lúc gọi CarPlay để xe chuyển sang trạng thái âm thanh điện thoại và bộ khử tiếng vọng riêng của xe hoạt động. Bộ khử tiếng vọng của DiPlay không can thiệp vào các cuộc gọi đó. Giọng của bạn có thể to hơn hoặc bị méo. Mặc định tắt; áp dụng ở cuộc gọi tiếp theo.</string>
     <string name="phone_audio_route_apps">Âm thanh điện thoại của xe cho cuộc gọi VoIP trong ứng dụng khác (thử nghiệm)</string>
     <string name="phone_audio_route_apps_description">Làm tương tự khi một ứng dụng khác, như WhatsApp, Telegram hoặc Zoom, đang trong cuộc gọi thoại hoặc video. Tin nhắn thoại và ghi âm thông thường được để nguyên vì xe tắt tiếng micrô thông thường ở trạng thái này. Cần DiPlay đang chạy, nên tùy chọn này cũng bật dịch vụ hỗ trợ tiếp cận phím vô lăng. Mặc định tắt.</string>
@@ -983,8 +949,6 @@
     <string name="settings_cluster_speedometer_vertical">Vị trí dọc của đồng hồ tốc độ</string>
     <string name="settings_cluster_speedometer_size">Kích thước đồng hồ tốc độ</string>
     <string name="settings_cluster_speedometer_opacity">Độ mờ đục của đồng hồ tốc độ</string>
-    <string name="settings_harman_fullscreen_experimental">Toàn màn hình trên hệ thống giải trí Harman (thử nghiệm)</string>
-    <string name="settings_harman_fullscreen_experimental_description">Cho phép CarPlay chiếm vùng bảng bên của nhà sản xuất trên các hệ thống giải trí Harman được hỗ trợ. Áp dụng vào lần tới cửa sổ CarPlay mở; firmware khác có thể hiển thị sai.</string>
     <string name="settings_carplay_same_task">Giữ CarPlay trong thẻ của trình khởi chạy (thử nghiệm)</string>
     <string name="settings_carplay_same_task_description">Dành cho các trình khởi chạy hiện DiPlay trong thẻ hoặc cửa sổ hình trong hình, như màn hình DiYou của BYD. CarPlay mở trong cửa sổ riêng của DiPlay, như ở bản 0.2.11 trở về trước, thay vì một cửa sổ toàn màn hình riêng. Áp dụng vào lần tới CarPlay mở, không ngắt kết nối.</string>
     <string name="settings_hotspot_name_non_english">Tên có chữ Trung Quốc hoặc ký tự không phải tiếng Anh khác có thể khiến CarPlay dừng ở “Đang chuẩn bị CarPlay…”: một số hệ thống giải trí phát tên theo dạng mà iPhone không tìm thấy. Nếu gặp tình trạng này, hãy đổi tên điểm phát sóng của xe bằng chữ cái tiếng Anh và chữ số.</string>
@@ -999,8 +963,6 @@
     <string name="bluetooth_connections_not_real">Bluetooth Android của hệ thống giải trí này báo đã kết nối, nhưng không có gì đến được iPhone: ngay cả kết nối tới một dịch vụ không tồn tại cũng thành công. Bluetooth ở đây do mô-đun riêng của nhà sản xuất xử lý, ứng dụng không dùng được, nên CarPlay không dây không thể hoạt động trên hệ thống giải trí này. Hãy thử kết nối USB.</string>
     <string name="bluetooth_cannot_open_connections">Bluetooth Android của hệ thống giải trí này không thể mở kết nối cho ứng dụng: firmware của nó thiếu phần mà ứng dụng dùng để kết nối. Cuộc gọi và nhạc qua Bluetooth riêng của xe không bị ảnh hưởng, nhưng CarPlay không dây không thể hoạt động trên hệ thống giải trí này. Hãy thử kết nối USB.</string>
     <string name="bluetooth_will_not_stay_on_hint">Nếu Bluetooth không giữ được trạng thái bật ở đó, hệ thống giải trí này đang giữ Bluetooth cho cuộc gọi và nhạc của riêng nó, và ứng dụng không dùng được. Khi đó CarPlay không dây không thể hoạt động: hãy dùng cáp USB.</string>
-    <string name="settings_fce_cluster_guidance">Chỉ dẫn trên cụm đồng hồ FCE (thử nghiệm)</string>
-    <string name="settings_fce_cluster_guidance_description">Hiện mũi tên CarPlay và khoảng cách đến lối rẽ tiếp theo trong chế độ xem dẫn đường của cụm đồng hồ trên hệ thống giải trí FCE, bằng cách ghi vào dịch vụ xe của hệ thống giải trí. Mới chỉ thử trên một xe; hãy tắt nếu cụm đồng hồ hoạt động bất thường.</string>
     <string name="settings_cluster_music">Nhạc trên cụm đồng hồ (thử nghiệm)</string>
     <string name="settings_cluster_music_description">Hiện ảnh bìa album hình vuông trên bản đồ cụm đồng hồ. Chọn ảnh bìa tạm thời (8 giây) hoặc cố định; tên bài hát và nghệ sĩ luôn hiện trên ảnh bìa trong 8 giây khi đổi bài. Vị trí và kích thước áp dụng ngay. Cần chiếu lên cụm đồng hồ và siêu dữ liệu từ iPhone.</string>
     <string name="settings_cluster_music_mode">Hiển thị ảnh bìa album</string>
@@ -1042,9 +1004,6 @@
     <string name="settings_report_on_phone">Lấy báo cáo trên điện thoại</string>
     <string name="settings_report_on_phone_hint">Quét mã bằng camera điện thoại để mở trang này trong trình duyệt, rồi chọn Tải xuống báo cáo. Giữ màn hình này mở cho đến khi tải xuống xong.</string>
     <string name="settings_mfi_target_description">Chỉ chọn USB/CH341 khi bộ chuyển đổi xác thực CH341 đang được kết nối với hệ thống giải trí. Nếu không có, hãy chọn Cục bộ ngoại tuyến. Áp dụng ở lần kết nối tiếp theo.</string>
-    <string name="settings_call_speakerphone">Cuộc gọi qua loa ngoài</string>
-    <string name="settings_call_speakerphone_description">Dành cho điện thoại hoặc máy tính bảng Android dùng làm hệ thống giải trí: phát cuộc gọi CarPlay qua loa ngoài thay vì loa thoại và dùng micrô rảnh tay của thiết bị. Để tắt trên hệ thống giải trí của xe. Áp dụng từ cuộc gọi tiếp theo.</string>
-    <string name="settings_call_media_output">Cuộc gọi qua đầu ra đa phương tiện (thử nghiệm)</string>
     <string name="settings_call_media_output_description">Dành cho hệ thống giải trí phát được nhạc nhưng cuộc gọi CarPlay không có tiếng: phát cuộc gọi giống như phát nhạc, không dùng chế độ cuộc gọi của Android, và ghi âm bằng micrô thông thường. Tính năng khử tiếng vọng và giảm tiếng ồn cuộc gọi của Android không hoạt động, vì vậy hãy bật “Khử tiếng vọng cuộc gọi” nếu người bên kia nghe thấy tiếng vọng. Cuộc gọi theo âm lượng đa phương tiện. Không có tác dụng khi “Âm thanh điện thoại của xe cho cuộc gọi CarPlay” đang bật. Để tắt nếu cuộc gọi đã có tiếng. Áp dụng từ cuộc gọi tiếp theo.</string>
     <string name="settings_navigation_attenuation">Âm lượng chỉ dẫn đường</string>
     <string name="settings_navigation_attenuation_value">%1$d dB</string>
@@ -1105,17 +1064,13 @@
     <string name="settings_launcher_bubble_hold_to_lock">Giữ để khóa</string>
     <string name="settings_launcher_bubble_hold_to_unlock">Giữ để mở khóa</string>
     <string name="settings_hotspot_interface">Giao diện mạng điểm phát sóng (tùy chọn)</string>
-    <string name="settings_hotspot_interface_description">Chỉ dành cho hệ thống giải trí chạy điểm phát sóng trên giao diện mạng mà Android không nhận là điểm phát sóng Wi-Fi, ví dụ eth0.3 trên một số xe Geely, Lynk &amp; Co và các thiết bị Qualcomm khác. Để trống để tự động tìm.</string>
+    <string name="settings_hotspot_interface_description">Chỉ dành cho hệ thống giải trí chạy điểm phát sóng trên giao diện mạng mà Android không nhận là điểm phát sóng Wi-Fi, ví dụ eth0.3 trên một số thiết bị Qualcomm. Để trống để tự động tìm.</string>
     <string name="settings_existing_wifi_interface">Giao diện mạng (tùy chọn)</string>
     <string name="settings_existing_wifi_interface_description">Chỉ dành cho thiết bị có kết nối LAN chạy trên giao diện mạng mà Android không nhận là Wi-Fi, ví dụ card mạng USB trên eth1. Để trống để tự động chọn.</string>
     <string name="cluster_projection_shape">Hình dạng bản đồ trên cụm đồng hồ</string>
     <string name="cluster_projection_shape_half">Nửa màn hình</string>
     <string name="cluster_projection_shape_full">Toàn màn hình</string>
     <string name="cluster_projection_shape_description">Nửa màn hình giữ lại các chỉ số tốc độ và trạng thái mà cụm đồng hồ thường hiện bên cạnh bản đồ; toàn màn hình để bản đồ lấp đầy cụm đồng hồ. DiPlay đặt hình dạng mỗi khi bản đồ CarPlay xuất hiện, nếu không bản đồ sẽ ghi đè hình dạng được chọn trên xe. Cần ADB qua mạng trên hệ thống giải trí.</string>
-    <string name="settings_cluster_speedometer_album_color">Dùng màu album làm nền đồng hồ tốc độ</string>
-    <string name="settings_cluster_speedometer_album_color_description">Khớp với màu khung album, chuyển đổi mượt mà. Giữ độ mờ đục đã chọn.</string>
-    <string name="settings_cluster_speedometer_artwork">Nền chuyển màu từ ảnh bìa album cho đồng hồ tốc độ</string>
-    <string name="settings_cluster_speedometer_artwork_description">Tùy chọn bật riêng. Khi bật, nền này thay cho nền màu đơn, giữ nguyên kích thước và độ mờ đục. Tắt sẽ trả lại màu album đơn sắc hoặc nền đen bạn đã chọn. Chuyển động là tùy chọn.</string>
     <string name="settings_cluster_speedometer_artwork_motion">Chuyển động nền đồng hồ tốc độ</string>
     <string name="settings_cluster_speedometer_artwork_motion_description">Tắt theo mặc định. Bật để nền chuyển động chậm khi đang phát nhạc. Khi tắt, đổi bài vẫn có hiệu ứng chuyển mờ.</string>
     <string name="settings_cluster_music_border">Hiện viền ảnh bìa album</string>
@@ -1143,4 +1098,16 @@
     <string name="settings_wifi_direct_unavailable">Không khả dụng</string>
     <string name="settings_wifi_direct_unsupported_help">Trong «Thiết lập kết nối», chọn «Điểm phát sóng tích hợp của xe» hoặc «Wi-Fi có sẵn / Cùng mạng LAN», rồi thử lại.</string>
     <string name="wired_teardown_pending">Vẫn đang dọn dẹp kết nối USB. Hãy rút iPhone, chờ một lát rồi nhấn “%1$s”.</string>
+    <string name="settings_call_audio">Âm thanh cuộc gọi CarPlay (thử nghiệm)</string>
+    <string name="settings_call_audio_standard">Tiêu chuẩn</string>
+    <string name="settings_call_audio_car_phone">Âm thanh điện thoại của xe</string>
+    <string name="settings_call_audio_media">Đầu ra đa phương tiện</string>
+    <string name="settings_cluster_route">Cách hiển thị cụm đồng hồ DiLink 4 (thử nghiệm)</string>
+    <string name="settings_cluster_route_automatic">Tự động</string>
+    <string name="settings_cluster_route_adb">Video cụm đồng hồ qua ADB</string>
+    <string name="settings_cluster_route_platform21">Tác vụ cụm đồng hồ Platform 21</string>
+    <string name="settings_speedometer_background">Nền đồng hồ tốc độ</string>
+    <string name="settings_speedometer_background_black">Đen</string>
+    <string name="settings_speedometer_background_album_color">Màu album</string>
+    <string name="settings_speedometer_background_gradient">Chuyển màu theo bìa album</string>
 </resources>

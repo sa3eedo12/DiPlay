@@ -9,6 +9,8 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
+import org.robolectric.util.ReflectionHelpers
+import org.robolectric.util.ReflectionHelpers.ClassParameter
 
 /** A media key that reaches DiPlay's media session is in the diagnostic report, not only in logcat (#610). */
 @RunWith(RobolectricTestRunner::class)
@@ -27,10 +29,12 @@ class MediaKeyReportTest {
     }
 
     @Test fun aMediaKeyWithoutASessionIsReportedAsNotSent() {
-        CarPlayMediaKeys.onExternalMediaKey(CarPlayMediaButton.NEXT)
+        ReflectionHelpers.callInstanceMethod<Unit>(CarPlayMediaKeys, "send",
+            ClassParameter.from(Int::class.javaPrimitiveType, CarPlayMediaButton.NEXT),
+            ClassParameter.from(String::class.java, "test"))
         val report = WheelKeyLog.report(bound = false)
         assertTrue(report.toString(), report.any {
-            it.startsWith("Wheel keys: ") && it.endsWith("media key geely-wheel -> CarPlay ${CarPlayMediaButton.NEXT} sent=false")
+            it.startsWith("Wheel keys: ") && it.endsWith("media key test -> CarPlay ${CarPlayMediaButton.NEXT} sent=false")
         })
     }
 }

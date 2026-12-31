@@ -49,8 +49,7 @@ class DiLink3ClusterRouteSettingsTest {
         AirPlayPersistence.saveLegacyClusterEnabled(activity, true)
         renderAdvanced()
 
-        assertFalse(hasText(R.string.platform21_cluster_mode))
-        assertFalse(hasText(R.string.adb_cluster_activity_mode))
+        assertFalse(offersRoutes())
         assertTrue(hasText(R.string.setup_cluster_route_conflict))
         views(page).filterIsInstance<Button>().single { it.text == activity.getString(R.string.setup_cluster_route_turn_off) }
             .performClick()
@@ -66,18 +65,16 @@ class DiLink3ClusterRouteSettingsTest {
         AirPlayPersistence.saveClusterMapEnabled(activity, true)
         renderAdvanced()
 
-        assertFalse(hasText(R.string.platform21_cluster_mode))
-        assertFalse(hasText(R.string.adb_cluster_activity_mode))
+        assertFalse(offersRoutes())
         assertFalse(hasText(R.string.setup_cluster_route_conflict))
     }
 
-    @Test fun diLink4KeepsBothSwitches() {
+    @Test fun diLink4OffersItsRoutes() {
         installBydCarSettings(activity)
         DiLinkGeneration.save(activity, DiLinkGeneration.DILINK_4)
         renderAdvanced()
 
-        assertTrue(hasText(R.string.platform21_cluster_mode))
-        assertTrue(hasText(R.string.adb_cluster_activity_mode))
+        assertTrue(offersRoutes())
         assertFalse(hasText(R.string.setup_cluster_route_conflict))
     }
 
@@ -87,8 +84,7 @@ class DiLink3ClusterRouteSettingsTest {
         AirPlayPersistence.saveAdbClusterEnabled(activity, true)
         renderAdvanced()
 
-        assertFalse(hasText(R.string.platform21_cluster_mode))
-        assertFalse(hasText(R.string.adb_cluster_activity_mode))
+        assertFalse(offersRoutes())
         assertFalse(hasText(R.string.adb_cluster_authorize))
     }
 
@@ -98,6 +94,39 @@ class DiLink3ClusterRouteSettingsTest {
         ReflectionHelpers.callInstanceMethod<Unit>(activity, "render")
         page = ReflectionHelpers.getField<ScrollView>(activity, "rootScroll").getChildAt(0) as LinearLayout
     }
+
+    // One choice sets the two saved switches; each case below is a combination a car can already have.
+    @Test fun theRouteChoiceShowsTheSavedRouteAndSavesOnlyOne() {
+        installBydCarSettings(activity)
+        DiLinkGeneration.save(activity, DiLinkGeneration.DILINK_4)
+        AirPlayPersistence.saveLegacyClusterEnabled(activity, true)
+        renderAdvanced()
+        assertTrue(routeButton().text.endsWith(activity.getString(R.string.settings_cluster_route_platform21)))
+
+        pick(1)
+        assertTrue(AirPlayPersistence.loadAdbClusterEnabled(activity))
+        assertFalse(AirPlayPersistence.loadLegacyClusterEnabled(activity))
+        renderAdvanced()
+        assertTrue(routeButton().text.endsWith(activity.getString(R.string.settings_cluster_route_adb)))
+
+        pick(0)
+        assertFalse(AirPlayPersistence.loadDiLink4ClusterRouteEnabled(activity))
+        assertTrue(AirPlayPersistence.loadClusterMapEnabled(activity))
+    }
+
+    private fun pick(index: Int) {
+        routeButton().performClick()
+        val dialog = org.robolectric.shadows.ShadowAlertDialog.getLatestAlertDialog()
+        dialog.listView.performItemClick(null, index, index.toLong())
+        dialog.getButton(android.app.AlertDialog.BUTTON_POSITIVE).performClick()
+        shadowOf(Looper.getMainLooper()).idle()
+    }
+
+    private fun routeButton() = views(page).filterIsInstance<Button>()
+        .single { it.text.startsWith(activity.getString(R.string.settings_cluster_route)) }
+
+    private fun offersRoutes() = views(page).filterIsInstance<Button>()
+        .any { it.text.startsWith(activity.getString(R.string.settings_cluster_route)) }
 
     private fun hasText(id: Int) = views(page).filterIsInstance<TextView>().any { it.text.toString() == activity.getString(id) }
 

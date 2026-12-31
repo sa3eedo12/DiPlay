@@ -9,7 +9,6 @@
     <string name="existing_wifi_password">Harici Wi-Fi parolası</string>
     <string name="existing_wifi_attaching">Mevcut Wi-Fi ağına bağlanılıyor</string>
     <string name="existing_wifi_ready">Mevcut Wi-Fi hazır: %1$s · %2$s · kanal %3$d · %4$s</string>
-    <string name="built_in_car_hotspot">Aracın dahili erişim noktası</string>
     <string name="settings_built_in_car_hotspot_recommended">Aracın dahili erişim noktası (önerilen)</string>
     <string name="wifi_direct_channel_title">Tercih edilen Wi-Fi Direct kanalı</string>
     <string name="wifi_direct_channel_summary">Tercih edilen kanal: %1$s</string>
@@ -79,7 +78,6 @@
     <string name="msg_car_hotspot_off">“%1$s” araç erişim noktası kapalı. Bağlanmadan önce araç ayarlarından açın.</string>
     <string name="home_public_preview">GENEL ÖNİZLEME\u0020·\u0020%1$s</string>
     <string name="choose_iphone_prefix">iPhone seçin ·\u0020</string>
-    <string name="audio_saved_value">Kaydedilen: %1$d</string>
     <string name="about_public_preview_prefix">Genel önizleme\u0020·\u0020%1$s</string>
     <string name="msg_car_hotspot_connect">DiPlay, “%1$s” araç erişim noktası üzerinden bağlanır. Araç ayarlarından açın ve ardından bağlanın.</string>
     <string name="edit_saved_hotspot_prefix">Kaydedilen erişim noktasını düzenle ·\u0020</string>
@@ -160,7 +158,6 @@
     <string name="choose_iphone">iPhone seç</string>
     <string name="choose_location">Konum seç</string>
     <string name="choose_save_location">Kayıt konumunu seç</string>
-    <string name="choose_where_to_save_your_report">Raporunuzun nereye kaydedileceğini seçin. Dosya seçici kullanılamıyorsa DiPlay bunu uygulama içine kaydeder.\u0020</string>
     <string name="choose_your_iphone">iPhone\'unuzu seçin</string>
     <string name="close">Kapat</string>
     <string name="cluster_map_size">Gösterge paneli harita boyutu</string>
@@ -188,7 +185,6 @@
     <string name="could_not_start_carplay_return_to_diplay_and_check_app_per">CarPlay başlatılamadı. DiPlay\'e dönün ve uygulama izinlerini kontrol edin.</string>
     <string name="debug_logs">Hata ayıklama günlükleri</string>
     <string name="default_icon">Varsayılan simge</string>
-    <string name="default_placeholder_icon">Varsayılan yer tutucu simge</string>
     <string name="diagnostic_report_saved">Teşhis raporu kaydedildi</string>
     <string name="diagnostics">Teşhis</string>
     <string name="discard_changes_and_exit_settings">Değişiklikleri iptal et ve ayarlardan çık</string>
@@ -218,12 +214,10 @@
     <string name="handshake_resolution_waiting_for_display">El sıkışma çözünürlüğü: ekran bekleniyor</string>
     <string name="hevc_h_265_video_transport">HEVC H.265 video aktarımı</string>
     <string name="hevc_software_decoder">HEVC yazılımsal kod çözücü</string>
-    <string name="hide_bottom_bar">Alt çubuğu gizle</string>
     <string name="hide_keyboard">Klavyeyi gizle</string>
     <string name="hide_the_car_s_system_bars_while_carplay_is_open">DiPlay ve CarPlay\'de seçilen sistem çubuğunu gizleyin.</string>
     <string name="hide_the_navigation_bar">Navigasyon çubuğunu gizle</string>
     <string name="hide_the_status_bar">Durum çubuğunu gizle</string>
-    <string name="hide_top_bar">Üst çubuğu gizle</string>
     <string name="hotspot_name">Erişim noktası adı</string>
     <string name="hotspot_password">Erişim noktası parolası</string>
     <string name="hotspot_password_contains_u_0000">Erişim noktası parolası U+0000 içeriyor</string>
@@ -237,7 +231,6 @@
     <string name="i2c_device_path_contains_u_0000">I2C cihaz yolu U+0000 içeriyor</string>
     <string name="i2c_device_path_is_required">I2C cihaz yolu gereklidir</string>
     <string name="image_is_not_ready">Görsel hazır değil</string>
-    <string name="in_carplay_swipe_down_with_three_fingers_to_open_diplay_se">CarPlay\'de, DiPlay ayarlarını açmak için üç parmağınızla aşağı kaydırın.</string>
     <string name="instrument_contrast">Gösterge kontrastı</string>
     <string name="instrument_theme">Gösterge teması</string>
     <string name="keep_bluetooth_and_wi_fi_on_your_iphone_pair_with_the_car">iPhone\'unuzda Bluetooth ve Wi-Fi\'ı açık tutun. Aracın Bluetooth\'u ile eşleştirin, ardından iPhone\'unuzu buradan seçin. Sorulduğunda Yakındaki cihazlara izin verin.</string>
@@ -258,7 +251,6 @@
     <string name="mfi_authentication_ready">MFi kimlik doğrulaması hazır</string>
     <string name="mfi_certificate_signing_target">MFi sertifikası ve imzalama hedefi</string>
     <string name="model">Model</string>
-    <string name="resolution_native">Doğal çözünürlük</string>
     <string name="navigation_on_hud_and_instrument_cluster">HUD ve gösterge panelinde navigasyon</string>
     <string name="navigation_stream_type">Navigasyon akış türü</string>
     <string name="nearby_devices">Yakındaki cihazlar</string>
@@ -306,7 +298,6 @@
     <string name="remote_token_contains_u_0000">Uzak belirteç U+0000 içeriyor</string>
     <string name="report_android_location_to_the_iphone">Android konumunu iPhone\'a bildir</string>
     <string name="report_location_to_iphone">Konumu iPhone\'a bildir</string>
-    <string name="report_saved_open_it_from_your_file_manager_to_share_it">Rapor kaydedildi. Paylaşmak için dosya yöneticinizden açın.</string>
     <string name="reports_save_to_downloads_diplay">Raporlar İndirilenler/DiPlay klasörüne kaydedilir.\u0020</string>
     <string name="requesting_iphone_usb_permission">iPhone USB izni isteniyor</string>
     <string name="requesting_mfi_usb_permission">MFi USB izni isteniyor</string>
@@ -320,9 +311,7 @@
     <string name="review_app_permissions">Uygulama izinlerini incele</string>
     <string name="right_hand_drive">Sağdan direksiyon</string>
     <string name="running">Çalışıyor</string>
-    <string name="s_0_3x">0,3 kat</string>
     <string name="s_1000_ms_most_stable">1000 ms · en kararlı</string>
-    <string name="s_1_0x">1,0 kat</string>
     <string name="s_1_choose_your_connection">1 · Bağlantınızı seçin</string>
     <string name="s_1_connect_a_computer_with_adb_installed_to_the_car_using">1. Mevcut USB veya kablosuz hata ayıklama bağlantınızı kullanarak ADB yüklü bir bilgisayarı araca bağlayın. Sorulursa araçta hata ayıklamayı onaylayın.\n\n2. Bu komutu bilgisayarın terminalinde çalıştırın:</string>
     <string name="s_1_open_car_hotspot_settings_turn_the_hotspot_on_and_sele">1. Araç erişim noktası ayarlarını açın, erişim noktasını açın ve varsa 5 GHz\'i seçin.\n2. Aşağıya adını ve parolasını tam olarak kopyalayın.\n3. Bağlanırken araç erişim noktasını açık bırakın. DiPlay ayrıntıları Bluetooth üzerinden gönderir; iPhone\'unuz otomatik olarak katılır.</string>
@@ -336,8 +325,6 @@
     <string name="settings_music_buffer_wireless">Müzik arabelleği (kablosuz CarPlay)</string>
     <string name="settings_music_buffer_wired">Müzik arabelleği (USB kablosu)</string>
     <string name="s_60_fps_smoother_motion">60 fps · daha akıcı hareket</string>
-    <string name="s_60_lightest_load" formatted="false">%%60 · en hafif yük</string>
-    <string name="s_80_lighter_load" formatted="false">%%80 · daha hafif yük</string>
     <string name="safe_area">Güvenli alan</string>
     <string name="safe_area_waiting_for_activity_size">Güvenli alan: pencere boyutu bekleniyor</string>
     <string name="save">Kaydet</string>
@@ -408,13 +395,10 @@
     <string name="starting_airplay_service">AirPlay hizmeti başlatılıyor</string>
     <string name="starting_wireless_hotspot">Kablosuz erişim noktası başlatılıyor</string>
     <string name="still_waiting_for_usage_access_check_that_the_command_ran">Hala Kullanım Erişimi bekleniyor. Komutun bu araç için başarıyla çalıştığını kontrol edin ve tekrar deneyin.</string>
-    <string name="tap_a_number_to_test_14_driver_speaker_on_byd">Test etmek için bir numaraya dokunun. 14 = BYD\'de sürücü hoparlörü.</string>
     <string name="the_head_unit_couldn_t_start_carplay_wi_fi_check_wi_fi_and">Ana ünite CarPlay Wi-Fi\'ını başlatamadı. Wi-Fi\'ı kontrol edin ve diğer yansıtma uygulamalarını kapatın. Yeniden deneniyor…</string>
     <string name="this_ends_the_existing_wi_fi_direct_connection_including_o">Bu işlem, yeniden yüklemeden sonra kalanlar dahil olmak üzere mevcut Wi-Fi Direct bağlantısını sonlandırır. Önce diğer yansıtma uygulamalarını kapatın. Aracınızın internet Wi-Fi\'ı açık kalır.</string>
     <string name="this_head_unit_cannot_use_the_smaller_size_at_this_resolut">Bu ana ünite bu çözünürlükte daha küçük boyutu kullanamaz. Varsayılan kullanılıyor.</string>
-    <string name="this_head_unit_could_not_open_a_save_location_please_try_s">Bu ana ünite bir kaydetme konumu açamadı. Lütfen tekrar İndirilenler\'e kaydetmeyi deneyin.</string>
     <string name="this_head_unit_does_not_support_wi_fi_direct">Bu ana ünite Wi-Fi Direct\'i desteklemiyor.</string>
-    <string name="this_head_unit_has_no_available_file_picker_to_save_the_re">Bu ana ünitede raporu kaydetmek için kullanılabilir dosya seçici yok.</string>
     <string name="this_head_unit_may_not_support_wireless_carplay_try_a_usb">Bu ana ünite kablosuz CarPlay\'i desteklemeyebilir. USB bağlantısını deneyin.</string>
     <string name="token_optional">Belirteç (isteğe bağlı)</string>
     <string name="transport_error_reconnecting">Aktarım hatası; yeniden bağlanılıyor</string>
@@ -432,7 +416,6 @@
     <string name="use_hevc_leave_off_for_the_widest_head_unit_compatibility">HEVC kullanın. En geniş ana ünite uyumluluğu için kapalı bırakın.</string>
     <string name="use_software_hevc_decoder">Yazılımsal HEVC kod çözücü kullan</string>
     <string name="use_usage_content_type_routing_instead_of_stream_type">Akış türü yerine kullanım / içerik türü yönlendirmesini kullan</string>
-    <string name="use_your_last_connection_type_and_selected_iphone">Son bağlantı türünüzü ve seçilen iPhone\'u kullanın.</string>
     <string name="vpn_authorization_unavailable">Bu ana ünite VPN yetkilendirmesini açamıyor. Bağlantı izinlerini kontrol etmek için DiPlay\'e dönün veya kablosuz kullanın.</string>
     <string name="vpn_consent_was_denied">VPN onayı reddedildi</string>
     <string name="waiting_for_iphone_over_usb">USB üzerinden iPhone bekleniyor</string>
@@ -490,9 +473,6 @@
     <string name="turn_card_info_km">%1$.1f km</string>
     <string name="turn_card_overlay_horizontal">Özel dönüş kartı · sol / sağ</string>
     <string name="turn_card_overlay_vertical">Özel dönüş kartı · yukarı / aşağı</string>
-    <string name="turn_card_overlay_small">Küçük</string>
-    <string name="turn_card_overlay_medium">Orta</string>
-    <string name="turn_card_overlay_large">Büyük</string>
     <string name="reset_turn_card_overlay">Özel dönüş kartı konumunu sıfırla</string>
     <string name="turn_card_overlay_note">DiPlay bu kartı harita üzerine çizer. %%2 adımlarla taşıyın. iOS cam kartı tek başına taşınamaz. Değişiklikler yeniden bağlanmadan uygulanır. Özel kart hem dönüşlerde hem de düz gidişlerde açık kalır.</string>
     <string name="turn_card_now">Şimdi</string>
@@ -520,8 +500,6 @@
     <string name="adb_checking_may_ask">ADB erişimi kontrol ediliyor… Araç sorarsa DiPlay\'e izin verin ve “Her zaman izin ver”i işaretleyin.</string>
     <string name="adb_check_failed">ADB kontrolü başarısız oldu. Tekrar deneyin.</string>
     <string name="adb_access_ready">ADB erişimi hazır.</string>
-    <string name="adb_dashboard_sends_map">Gösterge paneli: %1$s, bu nedenle iPhone haritayı gönderir.</string>
-    <string name="adb_dashboard_does_not_send_map">Gösterge paneli: %1$s, bu nedenle iPhone haritayı göndermez.</string>
     <string name="adb_not_approved">DiPlay henüz onaylanmadı. ADB erişimini kontrol et\'e dokunun, ardından araç ekranında DiPlay\'e izin verin.</string>
     <string name="adb_off">Ağ üzerinden ADB kapalı. Ana ünitenin geliştirici seçeneklerinden açın.</string>
     <string name="adb_pairing_only">Bu ana ünite yalnızca eşleştirmeli kablosuz hata ayıklama sunuyor ve DiPlay bunu henüz desteklemiyor.</string>
@@ -529,7 +507,6 @@
     <string name="navi_mode_turn_on_by_navi">Navigasyonla aç</string>
     <string name="navi_mode_small">Küçük ekran navigasyon</string>
     <string name="navi_mode_full">Tam ekran navigasyon</string>
-    <string name="navi_mode_unknown">bilinmeyen mod</string>
     <string name="car_battery_for_the_iphone">iPhone için araç bataryası</string>
     <string name="car_battery_for_the_iphone_description">DiPlay, aracın şarjını ve menzilini iPhone\'a bildirir, böylece Apple Haritalar düşük şarj konusunda uyarabilir ve yol üstünde şarj istasyonları önerebilir. iPhone\'a elektrikli araç bilgisi yalnızca DiPlay bataryayı okuyabildiği sürece verilir. CarPlay\'i yeniden bağlar. Ana ünitede ağ üzerinden ADB gerektirir.</string>
     <string name="charging_connectors">Şarj konektörleri</string>
@@ -574,7 +551,6 @@
     <string name="vehicle_field_gear">Vites</string>
     <string name="vehicle_field_battery">Batarya durumu</string>
     <string name="vehicle_field_charging">Şarj durumu</string>
-    <string name="adb_battery_reconnect">CarPlay batarya hazır olmadan önce bağlandıysa, batarya bildirimini etkinleştirmek için Uygula ve yeniden bağlan\'ı kullanın.</string>
     <string name="wheel_speed_for_tunnels">Tüneller için tekerlek hızı</string>
     <string name="wheel_speed_for_tunnels_description">Konumu iPhone\'a bildir açıkken, DiPlay aracın tekerlek hızını ve vitesini de gönderir, böylece Apple Haritalar tünellerde ve otoparklarda konumunuzu ilerletmeye devam edebilir. CarPlay\'i yeniden bağlar. Ana ünitede ağ üzerinden ADB gerektirir.</string>
     <string name="video_while_parked">Park halindeyken video</string>
@@ -611,8 +587,6 @@
     <string name="center_map_card_description">DiPlay arka plandayken, gösterge haritası ana ekranda bir kart olarak da gösterilir: BYD ana ekranı, harita ana ekranı veya varsayılan başlatıcınız. CarPlay\'i açmak için karta dokunun, taşımak için sürükleyin ve yeniden boyutlandırmak için kıstırın. Gösterge haritasını korur. Diğer uygulamaların üzerine çizim yapma izni gerektirir.</string>
     <string name="center_map_overlay_allowed">Diğer uygulamaların üzerinde görüntüleme: izin verildi</string>
     <string name="center_map_overlay_missing">Diğer uygulamaların üzerinde görüntüleme: izin verilmedi. Uygulama ayarlarından veya ADB üzerinden izin verin: adb shell appops set %1$s SYSTEM_ALERT_WINDOW allow</string>
-    <string name="center_map_usage_allowed">Kullanım Erişimi: izin verildi, kart yalnızca ana ekranda görünür</string>
-    <string name="center_map_usage_missing">Kullanım Erişimi: izin verilmedi, bu nedenle kart her uygulamanın üzerinde görünür. ADB üzerinden: adb shell appops set %1$s GET_USAGE_STATS allow</string>
     <string name="center_map_no_permission_screen">Bu ana ünitede bu izin için bir ayar ekranı yok. ADB üzerinden izin verin.</string>
     <string name="launcher_map_sharing">Canlı haritayı diğer başlatıcılarla paylaş</string>
     <string name="launcher_map_sharing_description">DiPlay\'i destekleyen başlatıcılar, canlı gösterge haritasını kendi ana ekranlarında gösterebilir. Varsayılan olarak kapalıdır, çünkü o zaman ana ünitedeki herhangi bir uygulama haritayı isteyebilir. Bkz. docs/LAUNCHER_INTEGRATION.md.</string>
@@ -620,15 +594,11 @@
     <string name="usb_auto_confirm_dialog_msg">Otomatik onay, Erişilebilirlik Hizmeti gerektirir. Birçok araç ana ünitesi sistem erişilebilirlik ayarlarını göstermez.\n\nBu kurulum ayrıca ana ekran haritası için Kullanım Erişimi ve diğer uygulamaların üzerine çizim izni ister. Mevcut erişilebilirlik hizmetleri korunur.\n\nBu üç izin yerel ADB aracılığıyla uygulansın mı?</string>
     <string name="usb_auto_confirm_active_hint">✓ Erişilebilirlik Hizmeti etkin (USB istemi otomatik onaylanacak)</string>
     <string name="btn_auto_apply_permissions">USB ve harita izinlerini ayarla</string>
-    <string name="btn_permissions_ready">USB, kullanım ve yer paylaşımı izinleri doğrulandı ✓</string>
     <string name="auto_grant_title">Yerel ADB Üzerinden İzinler Yapılandırılıyor...</string>
     <string name="auto_grant_msg">Yerel ADB üzerinden USB erişilebilirliği, Kullanım Erişimi ve yer paylaşımı izni isteniyor. Gösterilirse sistem hata ayıklama istemini onaylayın. İptal, sonraki istekleri durdurur; önceden verilen izinler etkin kalır.</string>
     <string name="auto_grant_success_title">Otomatik Yetkilendirme Başarılı!</string>
     <string name="auto_grant_success_msg">Başarıyla yapılandırıldı:\n✓ Erişilebilirlik Hizmeti (USB otomatik onayı)\n✓ Ön Plan Algılama (Ana ekrandan ayrılırken yüzen haritayı otomatik gizleme)\n✓ Sistem Uyarı Penceresi</string>
-    <string name="auto_grant_confirm_title">Lütfen Ekranda ADB\'yi Onaylayın</string>
     <string name="auto_grant_confirm_msg">ADB yetkilendirmesi onaylanmadı. Araç “USB hata ayıklamasına izin verilsin mi?” istemi gösterirse onaylayın.\n\nLütfen “Her zaman izin ver”i işaretleyin ve Tamam\'a dokunun, ardından kurulumu tamamlamak için bu düğmeye tekrar dokunun!</string>
-    <string name="retry_auto_grant">Otomatik Yetkilendirmeyi Yeniden Dene</string>
-    <string name="manual_grant_reason_adboff">Bu ana ünitede yerel ADB (bağlantı noktası 5555) etkin değil.\nErişilebilirliği sistem ayarlarından manuel olarak etkinleştirebilir veya ağ üzerinden ADB\'yi açabilirsiniz.</string>
     <string name="btn_open_accessibility_setting">Sistem Erişilebilirlik Ayarlarını Aç</string>
     <string name="btn_open_overlay_setting">Sistem Yer Paylaşımı Ayarlarını Aç</string>
     <string name="manual_grant_cmd_hint">Veya bu ADB komutunu bilgisayarınızdan çalıştırın:</string>
@@ -636,10 +606,7 @@
     <string name="adb_cluster_activity_mode">ADB ile DiLink 4 gösterge videosu (deneysel)</string>
     <string name="adb_cluster_activity_description">Haritayı doğrudan doğrulanmış gösterge ekranında dahili ADB üzerinden başlatın. ADB\'yi yetkilendirin, ardından iPhone\'u yeniden bağlayın.</string>
     <string name="adb_cluster_authorize">ADB\'yi yetkilendir / gösterge yönlendirmesini yeniden dene</string>
-    <string name="adb_cluster_open">Gösterge haritasını yeniden dene</string>
-    <string name="adb_cluster_routing">Gösterge haritası ADB üzerinden başlatılıyor…</string>
     <string name="adb_cluster_routed">Gösterge görevi yönlendirildi; iPhone haritası bekleniyor</string>
-    <string name="adb_cluster_route_failed">Gösterge başlatma başarısız oldu; teşhis raporunu dışa aktarın.</string>
     <string name="open_diplay_settings_hint">CarPlay\'de, hızlı menüyü açmak için %1$d parmağınızla aşağı kaydırın.</string>
     <string name="carplay_controls">CarPlay denetimleri</string>
     <string name="settings_gesture_fingers">Hızlı menü · %1$d parmakla kaydırma (değiştirmek için dokunun)</string>
@@ -769,7 +736,6 @@
     <string name="call_echo_cancellation_description">CarPlay aramaları sırasında karşı tarafa gönderilen hoparlör yankısını azaltmaya çalışır. Sonuçlar ana üniteye bağlıdır. Bir sonraki CarPlay bağlantısında geçerli olur.</string>
     <string name="call_voice_filter">Daha net arama sesleri (deneysel)</string>
     <string name="call_voice_filter_description">CarPlay arama sesindeki basları keser. Bu, seslerin tonunu değiştirebilir. Sonraki CarPlay bağlantısında geçerli olur.</string>
-    <string name="phone_audio_route">CarPlay aramaları için araç telefon sesi (deneysel)</string>
     <string name="phone_audio_route_description">CarPlay aramaları sırasında bir Telekom aramasını tutar, böylece araç telefon sesi durumuna geçer ve kendi yankı engellemesi çalışır. DiPlay\'in yankı engelleyicisi bu aramalardan uzak durur. Sesiniz daha yüksek veya bozuk çıkabilir. Varsayılan olarak kapalıdır; sonraki aramada geçerli olur.</string>
     <string name="phone_audio_route_apps">Diğer uygulamalardaki VoIP aramaları için araç telefon sesi (deneysel)</string>
     <string name="phone_audio_route_apps_description">WhatsApp, Telegram veya Zoom gibi başka bir uygulama sesli veya görüntülü aramadayken aynısını yapar. Sesli notlar ve düz kayıtlar kendi haline bırakılır çünkü araç bu durumda düz mikrofonu sessize alır. DiPlay\'in çalışmasını gerektirir, bu nedenle direksiyon tuşu erişilebilirlik hizmetini de açar. Varsayılan olarak kapalıdır.</string>
@@ -957,16 +923,12 @@
     <string name="settings_cluster_speedometer_vertical">Hız göstergesi dikey konumu</string>
     <string name="settings_cluster_speedometer_size">Hız göstergesi boyutu</string>
     <string name="settings_cluster_speedometer_opacity">Hız göstergesi opaklığı</string>
-    <string name="settings_harman_fullscreen_experimental">Harman ana ünitesi tam ekran (deneysel)</string>
-    <string name="settings_harman_fullscreen_experimental_description">Desteklenen Harman ana ünitelerinde CarPlay\'in OEM yan panel alanını kaplamasına izin verin. CarPlay penceresi bir sonraki açılışında geçerli olur; diğer donanım yazılımları hatalı görüntülenebilir.</string>
     <string name="settings_hotspot_name_non_english">Çince veya diğer İngilizce olmayan karakterler içeren adlar CarPlay\'i “CarPlay hazırlanıyor…” ekranında bırakabilir: bazı ana üniteler bunları iPhone\'un bulamadığı bir biçimde yayınlar. Bu gerçekleşirse araç erişim noktasını İngilizce harf ve rakamlarla yeniden adlandırın.</string>
     <string name="settings_speech_without_low_rates">USB üzerinden daha net navigasyon sesi (deneysel)</string>
     <string name="settings_speech_without_low_rates_description">USB üzerinden iPhone navigasyon istemlerini ve Siri\'nin sesli yanıtlarını 8 kHz telefon kalitesinde ses olarak gönderebilir. Bu ayar o ses için 8 ve 16 kHz sunmayı durdurur, böylece iPhone daha yüksek bir oran seçer. İstemler sessiz kalırsa kapatın. Sonraki bağlantıda uygulanır.</string>
     <string name="bluetooth_connections_not_real">Bu ana ünitenin Android Bluetooth\'u bir bağlantı bildiriyor ancak iPhone\'a hiçbir şey ulaşmıyor: var olmayan bir hizmete bağlantı bile başarılı oluyor. Buradaki Bluetooth üreticinin kendi modülü tarafından yönetilir ve uygulamalar bunu kullanamaz; bu nedenle kablosuz CarPlay bu ana ünitede çalışamaz. USB bağlantısını deneyin.</string>
     <string name="bluetooth_cannot_open_connections">Bu ana ünitenin Android Bluetooth\'u uygulamalar için bağlantı açamıyor: donanım yazılımı uygulamaların bağlandığı kısmı dışarıda bırakıyor. Aracın kendi Bluetooth\'u üzerinden yapılan aramalar ve müzik etkilenmez ancak kablosuz CarPlay bu ana ünitede çalışamaz. USB bağlantısını deneyin.</string>
     <string name="bluetooth_will_not_stay_on_hint">Bluetooth orada açık kalmıyorsa, bu ana ünite Bluetooth\'u kendi aramaları ve müziği için saklıyordur ve uygulamalar bunu kullanamaz. Bu durumda kablosuz CarPlay çalışamaz: USB kablosu kullanın.</string>
-    <string name="settings_fce_cluster_guidance">FCE gösterge panelinde rehberlik (deneysel)</string>
-    <string name="settings_fce_cluster_guidance_description">Ana ünitenin araç servisine yazarak FCE ana ünitelerinde gösterge panelinin navigasyon görünümünde CarPlay oklarını ve bir sonraki dönüş mesafesini gösterir. Yalnızca bir araçta test edilmiştir; gösterge paneli beklenmedik şekilde davranırsa kapatın.</string>
     <string name="settings_cluster_music">Göstergede müzik (deneysel)</string>
     <string name="settings_cluster_music_description">Gösterge haritasının üzerinde kare bir albüm kapağı gösterin. Geçici (8 saniye) veya kalıcı kapağı seçin; şarkı değiştiğinde başlık ve sanatçı her zaman kapağın üzerinde 8 saniye boyunca görünür. Konum ve boyut hemen geçerli olur. Gösterge yansıtması ve iPhone meta verisi gerektirir.</string>
     <string name="settings_cluster_music_mode">Albüm kapağı görünürlüğü</string>
@@ -989,9 +951,6 @@
     <string name="settings_report_on_phone">Raporu telefondan alın</string>
     <string name="settings_report_on_phone_hint">Bu sayfayı tarayıcısında açmak için telefon kamerasıyla kodu tarayın, ardından Raporu indir\'i seçin. İndirme bitene kadar bu ekranı açık tutun.</string>
     <string name="settings_mfi_target_description">Yalnızca ana üniteye bir CH341 kimlik doğrulama adaptörü bağlıyken USB/CH341\'i seçin. Adaptör yoksa Yerel çevrimdışı\'nı seçin. Sonraki bağlantıda geçerli olur.</string>
-    <string name="settings_call_speakerphone">Hoparlörden aramalar</string>
-    <string name="settings_call_speakerphone_description">Ana ünite olarak kullanılan bir Android telefon veya tablet içindir: CarPlay aramalarını ahize yerine hoparlörden oynatır ve eller serbest mikrofonunu kullanır. Araç ana ünitesinde kapalı bırakın. Sonraki aramadan itibaren geçerli olur.</string>
-    <string name="settings_call_media_output">Medya çıkışından aramalar (deneysel)</string>
     <string name="settings_call_media_output_description">Müziğin çaldığı ama CarPlay aramalarının sessiz kaldığı ana üniteler içindir: aramaları müzik gibi, Android\'in arama modu olmadan oynatır ve normal mikrofonla kaydeder. Android\'in aramalar için yankı ve gürültü azaltması çalışmaz; karşı taraf yankı duyarsa arama yankı engellemeyi açın. Arama, medya ses düzeyini izler. CarPlay aramaları için araç telefon sesi açıkken etkisi yoktur. Aramalarda zaten ses varsa kapalı bırakın. Sonraki aramadan itibaren geçerli olur.</string>
     <string name="settings_navigation_attenuation">Navigasyon yönlendirme ses düzeyi</string>
     <string name="settings_navigation_attenuation_value">%1$d dB</string>
@@ -1039,7 +998,7 @@
     <string name="settings_launcher_bubble_hold_to_lock">Kilitlemek için basılı tutun</string>
     <string name="settings_launcher_bubble_hold_to_unlock">Kilidi açmak için basılı tutun</string>
     <string name="settings_hotspot_interface">Erişim noktası arayüzü (isteğe bağlı)</string>
-    <string name="settings_hotspot_interface_description">Yalnızca erişim noktasını Android\'in Wi-Fi erişim noktası olarak bildirmediği bir ağ arayüzünde (örneğin bazı Geely, Lynk &amp; Co ve diğer Qualcomm ünitelerinde eth0.3) çalıştıran ana üniteler içindir. Otomatik bulmak için boş bırakın.</string>
+    <string name="settings_hotspot_interface_description">Yalnızca erişim noktasını Android\'in Wi-Fi erişim noktası olarak bildirmediği bir ağ arayüzünde (örneğin bazı Qualcomm ünitelerinde eth0.3) çalıştıran ana üniteler içindir. Otomatik bulmak için boş bırakın.</string>
     <string name="wifi_direct_refused_beside_hotspot">Araç erişim noktası açık ve Wi-Fi Direct onun yanında başlatılamıyor</string>
     <string name="connection_help_wifi_direct_beside_hotspot">Araç erişim noktasını kapatıp tekrar deneyin veya Bağlantı kurulumunda Aracın dahili erişim noktası\'nı seçip adını ve parolasını kaydedin.</string>
     <string name="adb_network_not_answering">USB hata ayıklama açık, ancak ağ üzerinden ADB yanıt vermiyor. Ana ünitenin geliştirici seçeneklerinden ağ üzerinden ADB\'yi açın. Zaten açıksa, kapatıp tekrar açın. Böyle bir seçenek yoksa USB ile bağlı bir bilgisayardan “adb tcpip 5555” komutunu çalıştırın; ana ünite her yeniden başlatıldığında tekrarlayın.</string>
@@ -1080,8 +1039,6 @@
     <string name="settings_declare_automatic_appearance_description">iPhone bağlandığında ona CarPlay\'in ve haritasının açık veya koyu görünümü otomatik seçtiğini bildirir; DiPlay 0.2.16\'dan beri böyle yapıyor. CarPlay, CarPlay gündüz/gece modu ayarını takip etmiyorsa bu ayarı kapatın. Sonraki bağlantıda geçerli olur.</string>
     <string name="settings_carplay_same_task">CarPlay\'i başlatıcı kartında tut (deneysel)</string>
     <string name="settings_carplay_same_task_description">BYD\'nin DiYou masaüstü gibi DiPlay\'i bir kartta veya pencere içinde pencere görünümünde gösteren başlatıcılar içindir. CarPlay, ayrı bir tam ekran pencere yerine 0.2.11 ve önceki sürümlerdeki gibi DiPlay\'in kendi penceresinde açılır. Bağlantıyı kesmeden, CarPlay\'in bir sonraki açılışında geçerli olur.</string>
-    <string name="settings_cluster_speedometer_album_color">Hız göstergesi arka planı için albüm rengini kullan</string>
-    <string name="settings_cluster_speedometer_album_color_description">Yumuşak geçişlerle albüm çerçevesi rengiyle eşleştirir. Seçilen opaklığı korur.</string>
     <string name="settings_navigation_prompt_audio_focus">Navigasyon komutları ses odağı istesin</string>
     <string name="settings_navigation_prompt_audio_focus_description">Her CarPlay navigasyon komutu sırasında DiPlay, diğer seslerin kısılmasını sağlayan geçici bir ses odağı talep eder ve komuttan sonra serbest bırakır. Müzik çalana kadar komutlar sessiz kalıyorsa veya komutlar sırasında müziğin kısılması gerekiyorsa bunu deneyin. Ana ünitenin kendi sesi komutlar sırasında kısılabilir veya duraklayabilir. Bir sonraki CarPlay bağlantısında geçerli olur.</string>
     <string name="setup_features_description_unknown">İstediğiniz özellikleri şimdi açın; her şey Ayarlar\'da kalır ve daha sonra değiştirilebilir.</string>
@@ -1128,4 +1085,16 @@
     <string name="settings_adas_scene_unsupported">Yapılmadı: bu gösterge panelinin dosyaları DiPlay\'in beklediğiyle eşleşmiyor. Hiçbir şey değiştirilmedi.</string>
     <string name="settings_adas_scene_no_cluster">Yapılmadı: gösterge paneli yanıt vermedi. Hiçbir şey değiştirilmedi.</string>
     <string name="settings_adas_scene_failed">Yapılamadı. Gösterge panelinin şu anda ne kullandığını yukarıdaki durum gösterir.</string>
+    <string name="settings_call_audio">CarPlay arama sesi (deneysel)</string>
+    <string name="settings_call_audio_standard">Standart</string>
+    <string name="settings_call_audio_car_phone">Araç telefon sesi</string>
+    <string name="settings_call_audio_media">Medya çıkışı</string>
+    <string name="settings_cluster_route">DiLink 4 gösterge paneli yolu (deneysel)</string>
+    <string name="settings_cluster_route_automatic">Otomatik</string>
+    <string name="settings_cluster_route_adb">ADB ile gösterge paneli videosu</string>
+    <string name="settings_cluster_route_platform21">Platform 21 gösterge paneli görevi</string>
+    <string name="settings_speedometer_background">Hız göstergesi arka planı</string>
+    <string name="settings_speedometer_background_black">Siyah</string>
+    <string name="settings_speedometer_background_album_color">Albüm rengi</string>
+    <string name="settings_speedometer_background_gradient">Albüm kapağı gradyanı</string>
 </resources>

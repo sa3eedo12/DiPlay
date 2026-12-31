@@ -1,6 +1,5 @@
 plugins {
     alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin.compose)
 }
 
 // Optional local-only input. CI and ordinary source builds contain no accessory identity.
@@ -22,6 +21,18 @@ android {
 
     }
 
+
+    // Libraries ship about 80 languages; keep only the ones DiPlay itself is translated into.
+    androidResources {
+        localeFilters += "en"
+        localeFilters += rootProject.file("common/src/main/res").list().orEmpty()
+            .filter { it.startsWith("values-") }.map { it.removePrefix("values-") }.sorted()
+    }
+
+    // DiPlay uses BouncyCastle's lightweight Ed25519, X25519 and ChaCha20 only.
+    packaging {
+        resources.excludes += setOf("/org/bouncycastle/pqc/**", "/org/bouncycastle/x509/**")
+    }
 
     localAuthenticationAssets?.let { sourceSets.getByName("main").assets.srcDir(it) }
 
@@ -52,24 +63,14 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
-    buildFeatures {
-        compose = true
-    }
 }
 
 dependencies {
-    implementation(platform(libs.androidx.compose.bom))
     implementation(project(":common"))
     implementation(project(":shared"))
-    implementation(libs.androidx.activity.compose)
-    implementation(libs.androidx.app.projected)
-    implementation(libs.androidx.compose.material3)
-    implementation(libs.androidx.compose.ui)
-    implementation(libs.androidx.compose.ui.graphics)
-    implementation(libs.androidx.compose.ui.tooling.preview)
+    implementation(libs.androidx.activity)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
-    debugImplementation(libs.androidx.compose.ui.tooling)
 }
 
 // No implicit import. Only the two explicitly selected local runtime assets are allowed.

@@ -5,6 +5,7 @@ import android.os.Looper
 import android.view.Surface
 import android.view.View
 import android.view.ViewGroup
+import android.widget.Button
 import android.widget.Switch
 import com.shilapi.xcertplay.host.R
 import com.shilapi.xcertplay.media.AndroidMediaSink
@@ -79,7 +80,7 @@ class ClusterSettingsConsentTest {
     }
 
     @Test fun cancellingAdbRoutingKeepsTheSessionAndItsClusterLease() {
-        setting(R.string.adb_cluster_activity_mode).performClick()
+        pickAdbRoute()
         assertCurrentSessionUnchanged()
         assertFalse(AirPlayPersistence.loadAdbClusterEnabled(screen))
         assertFalse(AirPlayPersistence.loadClusterMapEnabled(screen))
@@ -87,7 +88,7 @@ class ClusterSettingsConsentTest {
         dialog().getButton(AlertDialog.BUTTON_NEGATIVE).performClick()
         shadowOf(Looper.getMainLooper()).idle()
 
-        assertFalse(setting(R.string.adb_cluster_activity_mode).isChecked)
+        assertTrue(routeButton().text.endsWith(screen.getString(R.string.settings_cluster_route_automatic)))
         assertFalse(AirPlayPersistence.loadClusterMapEnabled(screen))
         assertCurrentSessionUnchanged()
     }
@@ -108,7 +109,7 @@ class ClusterSettingsConsentTest {
     }
 
     @Test fun applyingAdbRoutingReleasesItsOldLeaseAndReconnectsOnlyAfterConsent() {
-        setting(R.string.adb_cluster_activity_mode).performClick()
+        pickAdbRoute()
         assertCurrentSessionUnchanged()
         assertFalse(AirPlayPersistence.loadAdbClusterEnabled(screen))
         assertEquals(screen.getString(R.string.apply_and_reconnect),
@@ -153,6 +154,15 @@ class ClusterSettingsConsentTest {
     private fun render() = ReflectionHelpers.callInstanceMethod<Unit>(screen, "render")
 
     private fun dialog() = requireNotNull(ShadowAlertDialog.getLatestAlertDialog())
+
+    /** Chooses the ADB route in its dialog, up to the consent button. */
+    private fun pickAdbRoute() {
+        routeButton().performClick()
+        dialog().listView.performItemClick(null, 1, 1L)
+    }
+
+    private fun routeButton() = views(screen.window.decorView).filterIsInstance<Button>()
+        .single { it.text.startsWith(screen.getString(R.string.settings_cluster_route)) }
 
     private fun setting(title: Int) = views(screen.window.decorView).filterIsInstance<Switch>()
         .single { it.contentDescription == screen.getString(title) }
